@@ -1,1 +1,74 @@
-aW1wb3J0IGl0ZXJ0b29scwppbXBvcnQgdW5pdHRlc3QKCmZyb20gYmF5ZXNfZW5naW5lIGltcG9ydCBCVUlMVElOX05FVFdPUktTLCBCYXllc2lhbk5ldHdvcmssIG1haW4KCgpjbGFzcyBUZXN0QmF5ZXNpYW5FbmdpbmUodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3RfZXhhY3RfdmVfbWF0Y2hlc19icnV0ZV9mb3JjZV9lbnVtZXJhdGlvbihzZWxmKToKICAgICAgICBibiA9IEJheWVzaWFuTmV0d29yayhCVUlMVElOX05FVFdPUktTWyJtaWNyb3NlcnZpY2VfY2FzY2FkZSJdKQogICAgICAgIGV2aWRlbmNlID0geyJQYWdlckFsZXJ0IjogIlRyaWdnZXJlZCIsICJEQlBvb2xFeGhhdXN0ZWQiOiAiTm8ifQogICAgICAgIHZlX3JlcyA9IGJuLnZhcmlhYmxlX2VsaW1pbmF0aW9uKCJNZW1vcnlMZWFrIiwgZXZpZGVuY2U9ZXZpZGVuY2UpWyJwb3N0ZXJpb3IiXQoKICAgICAgICAjIEJydXRlLWZvcmNlIGZ1bGwgam9pbnQgZGlzdHJpYnV0aW9uIGVudW1lcmF0aW9uCiAgICAgICAgdG90YWxzID0geyJZZXMiOiAwLjAsICJObyI6IDAuMH0KICAgICAgICBvcmRlciA9IGJuLm5vZGVzCiAgICAgICAgZm9yIGNvbWJvIGluIGl0ZXJ0b29scy5wcm9kdWN0KCooYm4uZG9tYWluc1t2XSBmb3IgdiBpbiBvcmRlcikpOgogICAgICAgICAgICBhc3NpZ24gPSBkaWN0KHppcChvcmRlciwgY29tYm8pKQogICAgICAgICAgICBpZiBhbnkoYXNzaWduW2tdICE9IHYgZm9yIGssIHYgaW4gZXZpZGVuY2UuaXRlbXMoKSk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBwID0gMS4wCiAgICAgICAgICAgIGZvciBuaWQgaW4gb3JkZXI6CiAgICAgICAgICAgICAgICBwdCA9IHR1cGxlKGFzc2lnbltwYXJdIGZvciBwYXIgaW4gYm4ucGFyZW50c1tuaWRdKQogICAgICAgICAgICAgICAgcCAqPSBibi5jcHRzW25pZF1bcHRdW2Fzc2lnbltuaWRdXQogICAgICAgICAgICB0b3RhbHNbYXNzaWduWyJNZW1vcnlMZWFrIl1dICs9IHAKCiAgICAgICAgeiA9IHN1bSh0b3RhbHMudmFsdWVzKCkpCiAgICAgICAgYnJ1dGUgPSB7azogdiAvIHogZm9yIGssIHYgaW4gdG90YWxzLml0ZW1zKCl9CiAgICAgICAgZm9yIHN0IGluICgiWWVzIiwgIk5vIik6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0QWxtb3N0RXF1YWwodmVfcmVzW3N0XSwgYnJ1dGVbc3RdLCBwbGFjZXM9NykKCiAgICBkZWYgdGVzdF9zaW1wc29uX3BhcmFkb3hfb2JzZXJ2YXRpb25hbF92c19kb19pbnRlcnZlbnRpb24oc2VsZik6CiAgICAgICAgYm4gPSBCYXllc2lhbk5ldHdvcmsoQlVJTFRJTl9ORVRXT1JLU1sic2ltcHNvbl9wYXJhZG94Il0pCiAgICAgICAgIyBPYnNlcnZhdGlvbmFsIGNvbmRpdGlvbmluZyByZXZlcnNlcyBkaXJlY3Rpb24gZHVlIHRvIFNldmVyaXR5IGNvbmZvdW5kZXI6CiAgICAgICAgb2JzX2RydWcgPSBibi52YXJpYWJsZV9lbGltaW5hdGlvbigiUmVjb3ZlcnkiLCBldmlkZW5jZT17IlRyZWF0bWVudCI6ICJEcnVnIn0pWyJwb3N0ZXJpb3IiXVsiWWVzIl0KICAgICAgICBvYnNfY3RybCA9IGJuLnZhcmlhYmxlX2VsaW1pbmF0aW9uKCJSZWNvdmVyeSIsIGV2aWRlbmNlPXsiVHJlYXRtZW50IjogIkNvbnRyb2wifSlbInBvc3RlcmlvciJdWyJZZXMiXQogICAgICAgIHNlbGYuYXNzZXJ0TGVzcyhvYnNfZHJ1Zywgb2JzX2N0cmwpCgogICAgICAgICMgUGVhcmwgZG8oVHJlYXRtZW50KSBncmFwaCBzdXJnZXJ5IGN1dHMgU2V2ZXJpdHkgLT4gVHJlYXRtZW50IGFuZCByZXZlYWxzIHRydWUgcG9zaXRpdmUgY2F1c2FsIGVmZmVjdDoKICAgICAgICBkb19kcnVnID0gYm4udmFyaWFibGVfZWxpbWluYXRpb24oIlJlY292ZXJ5IiwgaW50ZXJ2ZW50aW9ucz17IlRyZWF0bWVudCI6ICJEcnVnIn0pWyJwb3N0ZXJpb3IiXVsiWWVzIl0KICAgICAgICBkb19jdHJsID0gYm4udmFyaWFibGVfZWxpbWluYXRpb24oIlJlY292ZXJ5IiwgaW50ZXJ2ZW50aW9ucz17IlRyZWF0bWVudCI6ICJDb250cm9sIn0pWyJwb3N0ZXJpb3IiXVsiWWVzIl0KICAgICAgICBzZWxmLmFzc2VydEdyZWF0ZXIoZG9fZHJ1ZywgZG9fY3RybCkKICAgICAgICAjIEFuYWx5dGljYWwgQUNFID0gMC41KigwLjkzKzAuNzMpIC0gMC41KigwLjg3KzAuNjkpID0gMC44MyAtIDAuNzggPSArMC4wNQogICAgICAgIHNlbGYuYXNzZXJ0QWxtb3N0RXF1YWwoZG9fZHJ1ZyAtIGRvX2N0cmwsIDAuMDUsIHBsYWNlcz02KQoKICAgIGRlZiB0ZXN0X2RvX2ludGVydmVudGlvbl9sZWF2ZXNfdXBzdHJlYW1fY2F1c2VfaW52YXJpYW50KHNlbGYpOgogICAgICAgIGJuID0gQmF5ZXNpYW5OZXR3b3JrKEJVSUxUSU5fTkVUV09SS1NbIm1pY3Jvc2VydmljZV9jYXNjYWRlIl0pCiAgICAgICAgcHJpb3Jfc3Bpa2UgPSBibi52YXJpYWJsZV9lbGltaW5hdGlvbigiVHJhZmZpY1NwaWtlIilbInBvc3RlcmlvciJdWyJIaWdoIl0KICAgICAgICBvYnNfc3Bpa2UgPSBibi52YXJpYWJsZV9lbGltaW5hdGlvbigiVHJhZmZpY1NwaWtlIiwgZXZpZGVuY2U9eyJBdXRoTGF0ZW5jeSI6ICJIaWdoIn0pWyJwb3N0ZXJpb3IiXVsiSGlnaCJdCiAgICAgICAgZG9fc3Bpa2UgPSBibi52YXJpYWJsZV9lbGltaW5hdGlvbigiVHJhZmZpY1NwaWtlIiwgaW50ZXJ2ZW50aW9ucz17IkF1dGhMYXRlbmN5IjogIkhpZ2gifSlbInBvc3RlcmlvciJdWyJIaWdoIl0KCiAgICAgICAgc2VsZi5hc3NlcnRHcmVhdGVyKG9ic19zcGlrZSwgcHJpb3Jfc3Bpa2UpCiAgICAgICAgc2VsZi5hc3NlcnRBbG1vc3RFcXVhbChkb19zcGlrZSwgcHJpb3Jfc3Bpa2UsIHBsYWNlcz03KQoKICAgIGRlZiB0ZXN0X2JheWVzX2JhbGxfY29sbGlkZXJfYW5kX2Zvcmsoc2VsZik6CiAgICAgICAgYm4gPSBCYXllc2lhbk5ldHdvcmsoQlVJTFRJTl9ORVRXT1JLU1sicmVzcGlyYXRvcnlfdHJpYWdlIl0pCiAgICAgICAgIyBNYXJnaW5hbCBpbmRlcGVuZGVuY2Ugb2YgdHdvIHJvb3QgY2F1c2VzIGJlZm9yZSBvYnNlcnZpbmcgY29sbGlkZXIgTmFzYWxDb25nZXN0aW9uCiAgICAgICAgcjEgPSBibi5kX3NlcGFyYXRlZCgiU2Vhc29uYWxGbHUiLCAiQWxsZXJnaWNSaGluaXRpcyIsIGdpdmVuPVtdKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShyMVsiaW5kZXBlbmRlbnQiXSkKCiAgICAgICAgIyBPYnNlcnZpbmcgY29sbGlkZXIgTmFzYWxDb25nZXN0aW9uIGFjdGl2YXRlcyBFeHBsYWluaW5nLUF3YXkgdHJhaWwKICAgICAgICByMiA9IGJuLmRfc2VwYXJhdGVkKCJTZWFzb25hbEZsdSIsICJBbGxlcmdpY1JoaW5pdGlzIiwgZ2l2ZW49WyJOYXNhbENvbmdlc3Rpb24iXSkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHIyWyJpbmRlcGVuZGVudCJdKQoKICAgICAgICAjIEZvcmsgRmV2ZXIgPC0gU2Vhc29uYWxGbHUgLT4gUmFwaWRBbnRpZ2VuIGJsb2NrZWQgd2hlbiBTZWFzb25hbEZsdSBpcyBvYnNlcnZlZAogICAgICAgIHIzID0gYm4uZF9zZXBhcmF0ZWQoIkZldmVyIiwgIlJhcGlkQW50aWdlbiIsIGdpdmVuPVsiU2Vhc29uYWxGbHUiXSkKICAgICAgICBzZWxmLmFzc2VydFRydWUocjNbImluZGVwZW5kZW50Il0pCgogICAgZGVmIHRlc3RfY2xpX2Vhc3Rlcl9hbmRfbGlzdChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1haW4oWyItLWVhc3RlciJdKSwgMCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1haW4oWyItLWxpc3QiXSksIDApCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+import itertools
+import unittest
+
+from bayes_engine import BUILTIN_NETWORKS, BayesianNetwork, main
+
+
+class TestBayesianEngine(unittest.TestCase):
+    def test_exact_ve_matches_brute_force_enumeration(self):
+        bn = BayesianNetwork(BUILTIN_NETWORKS["microservice_cascade"])
+        evidence = {"PagerAlert": "Triggered", "DBPoolExhausted": "No"}
+        ve_res = bn.variable_elimination("MemoryLeak", evidence=evidence)["posterior"]
+
+        # Brute-force full joint distribution enumeration
+        totals = {"Yes": 0.0, "No": 0.0}
+        order = bn.nodes
+        for combo in itertools.product(*(bn.domains[v] for v in order)):
+            assign = dict(zip(order, combo))
+            if any(assign[k] != v for k, v in evidence.items()):
+                continue
+            p = 1.0
+            for nid in order:
+                pt = tuple(assign[par] for par in bn.parents[nid])
+                p *= bn.cpts[nid][pt][assign[nid]]
+            totals[assign["MemoryLeak"]] += p
+
+        z = sum(totals.values())
+        brute = {k: v / z for k, v in totals.items()}
+        for st in ("Yes", "No"):
+            self.assertAlmostEqual(ve_res[st], brute[st], places=7)
+
+    def test_simpson_paradox_observational_vs_do_intervention(self):
+        bn = BayesianNetwork(BUILTIN_NETWORKS["simpson_paradox"])
+        # Observational conditioning reverses direction due to Severity confounder:
+        obs_drug = bn.variable_elimination("Recovery", evidence={"Treatment": "Drug"})["posterior"]["Yes"]
+        obs_ctrl = bn.variable_elimination("Recovery", evidence={"Treatment": "Control"})["posterior"]["Yes"]
+        self.assertLess(obs_drug, obs_ctrl)
+
+        # Pearl do(Treatment) graph surgery cuts Severity -> Treatment and reveals true positive causal effect:
+        do_drug = bn.variable_elimination("Recovery", interventions={"Treatment": "Drug"})["posterior"]["Yes"]
+        do_ctrl = bn.variable_elimination("Recovery", interventions={"Treatment": "Control"})["posterior"]["Yes"]
+        self.assertGreater(do_drug, do_ctrl)
+        # Analytical ACE = 0.5*(0.93+0.73) - 0.5*(0.87+0.69) = 0.83 - 0.78 = +0.05
+        self.assertAlmostEqual(do_drug - do_ctrl, 0.05, places=6)
+
+    def test_do_intervention_leaves_upstream_cause_invariant(self):
+        bn = BayesianNetwork(BUILTIN_NETWORKS["microservice_cascade"])
+        prior_spike = bn.variable_elimination("TrafficSpike")["posterior"]["High"]
+        obs_spike = bn.variable_elimination("TrafficSpike", evidence={"AuthLatency": "High"})["posterior"]["High"]
+        do_spike = bn.variable_elimination("TrafficSpike", interventions={"AuthLatency": "High"})["posterior"]["High"]
+
+        self.assertGreater(obs_spike, prior_spike)
+        self.assertAlmostEqual(do_spike, prior_spike, places=7)
+
+    def test_bayes_ball_collider_and_fork(self):
+        bn = BayesianNetwork(BUILTIN_NETWORKS["respiratory_triage"])
+        # Marginal independence of two root causes before observing collider NasalCongestion
+        r1 = bn.d_separated("SeasonalFlu", "AllergicRhinitis", given=[])
+        self.assertTrue(r1["independent"])
+
+        # Observing collider NasalCongestion activates Explaining-Away trail
+        r2 = bn.d_separated("SeasonalFlu", "AllergicRhinitis", given=["NasalCongestion"])
+        self.assertFalse(r2["independent"])
+
+        # Fork Fever <- SeasonalFlu -> RapidAntigen blocked when SeasonalFlu is observed
+        r3 = bn.d_separated("Fever", "RapidAntigen", given=["SeasonalFlu"])
+        self.assertTrue(r3["independent"])
+
+    def test_cli_easter_and_list(self):
+        self.assertEqual(main(["--easter"]), 0)
+        self.assertEqual(main(["--list"]), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

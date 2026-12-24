@@ -1,1 +1,19 @@
-W2J1aWxkLXN5c3RlbV0KcmVxdWlyZXMgPSBbInNldHVwdG9vbHM+PTY0Il0KYnVpbGQtYmFja2VuZCA9ICJzZXR1cHRvb2xzLmJ1aWxkX21ldGEiCgpbcHJvamVjdF0KbmFtZSA9ICJzb2xjYXQta2ItYXVkaXQiCnZlcnNpb24gPSAiMS4wLjAiCmRlc2NyaXB0aW9uID0gIlN0YXRpYyBjb25zaXN0ZW5jeSBhbmFseXplciBhbmQgZGVwZW5kZW5jeSBncmFwaCB2ZXJpZmllciBmb3IgU09MQ0FUIHByb2R1Y3Rpb24tcnVsZSBrbm93bGVkZ2UgYmFzZXMiCnJlYWRtZSA9ICJSRUFETUUubWQiCmxpY2Vuc2UgPSB7IHRleHQgPSAiTUlUIiB9CnJlcXVpcmVzLXB5dGhvbiA9ICI+PTMuOSIKYXV0aG9ycyA9IFt7IG5hbWUgPSAiU09MQ0FUIiB9XQprZXl3b3JkcyA9IFsiZXhwZXJ0LXN5c3RlbSIsICJzdGF0aWMtYW5hbHlzaXMiLCAicnVsZS1lbmdpbmUiLCAibXljaW4iLCAidmVyaWZpY2F0aW9uIiwgImRhZyJdCgpbcHJvamVjdC5zY3JpcHRzXQpzb2xjYXQta2ItYXVkaXQgPSAia2JfYXVkaXQ6bWFpbiIKClt0b29sLnNldHVwdG9vbHNdCnB5LW1vZHVsZXMgPSBbImtiX2F1ZGl0Il0K
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solcat-kb-audit"
+version = "1.0.0"
+description = "Static consistency analyzer and dependency graph verifier for SOLCAT production-rule knowledge bases"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "SOLCAT" }]
+keywords = ["expert-system", "static-analysis", "rule-engine", "mycin", "verification", "dag"]
+
+[project.scripts]
+solcat-kb-audit = "kb_audit:main"
+
+[tool.setuptools]
+py-modules = ["kb_audit"]

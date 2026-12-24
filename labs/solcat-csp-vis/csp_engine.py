@@ -1,1 +1,399 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIKU09MQ0FUIENTUCBWaXMg4oCUIOmbtuS+nei1luaciemZkOWfn+e6puadn+a7oei2s+mXrumimCAoQ1NQKSDmsYLop6PlvJXmk44K5a6M5pW05a6e546w77yaCjEuIE1hY2t3b3J0aCBBQy0zIOW8p+ebuOWuuemYn+WIl+S8oOaSreS4juWAmemAieWfn+WJquaenei9qOi/ueiusOW9lQoyLiBNUlYgKOacgOWwj+WJqeS9meWAvCkgKyBEZWdyZWUgKOacgOWkp+W6puaJk+egtOW5s+WxgCkg5Y+Y6YeP6YCJ5oup5ZCv5Y+R5byPCjMuIExDViAo5pyA5bCR57qm5p2f5YC8KSDlj5blgLzmjpLluo/lkK/lj5HlvI8KNC4gTUFDICjmkJzntKLkuK3nu7TmiqTlvKfnm7jlrrkpIHZzIOactOe0oOWbnua6r+aQnOe0ouagkeiKgueCueaVsOWvueaLjeWfuuWHhgoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQganNvbgppbXBvcnQgc3lzCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IGRlcXVlCmZyb20gdHlwaW5nIGltcG9ydCBDYWxsYWJsZSwgRGljdCwgTGlzdCwgT3B0aW9uYWwsIFNlcXVlbmNlLCBTZXQsIFR1cGxlCgpTT0xDQVRfQVNDSUkgPSByIiIiCiAgIF9fX18gICBfX18gIF8gICAgIF9fX18gICAgXyAgX19fX18KICAvIF9fX3wgLyBfIFx8IHwgICAvIF9fX3wgIC8gXHxfICAgX3wKICBcX19fIFx8IHwgfCB8IHwgIHwgfCAgICAgLyBfIFwgfCB8CiAgIF9fXykgfCB8X3wgfCB8X198IHxfX18gLyBfX18gXHwgfAogIHxfX19fLyBcX19fL3xfX19fX1xfX19fL18vICAgXF9cX3wgICA6OiBDU1AgQUMtMyAmIE1BQyBTT0xWRVIgdjEuMCA6OgoiIiIKClZhbHVlID0gb2JqZWN0ClByZWRpY2F0ZSA9IENhbGxhYmxlW1tWYWx1ZSwgVmFsdWVdLCBib29sXQoKCmNsYXNzIENTUDoKICAgICIiIumAmueUqOS6jOWFg+aciemZkOWfn+e6puadn+a7oei2s+mXrumimOaooeWeiyIiIgoKICAgIGRlZiBfX2luaXRfXygKICAgICAgICBzZWxmLAogICAgICAgIHByb2JsZW1faWQ6IHN0ciwKICAgICAgICBuYW1lOiBzdHIsCiAgICAgICAgdmFyaWFibGVzOiBTZXF1ZW5jZVtzdHJdLAogICAgICAgIGRvbWFpbnM6IERpY3Rbc3RyLCBTZXF1ZW5jZVtWYWx1ZV1dLAogICAgKSAtPiBOb25lOgogICAgICAgIHNlbGYuaWQgPSBwcm9ibGVtX2lkCiAgICAgICAgc2VsZi5uYW1lID0gbmFtZQogICAgICAgIHNlbGYudmFyaWFibGVzOiBMaXN0W3N0cl0gPSBsaXN0KHZhcmlhYmxlcykKICAgICAgICBzZWxmLmluaXRpYWxfZG9tYWluczogRGljdFtzdHIsIExpc3RbVmFsdWVdXSA9IHt2OiBsaXN0KGRvbWFpbnNbdl0pIGZvciB2IGluIHNlbGYudmFyaWFibGVzfQogICAgICAgIHNlbGYubmVpZ2hib3JzOiBEaWN0W3N0ciwgU2V0W3N0cl1dID0ge3Y6IHNldCgpIGZvciB2IGluIHNlbGYudmFyaWFibGVzfQogICAgICAgIHNlbGYuY29uc3RyYWludHM6IERpY3RbVHVwbGVbc3RyLCBzdHJdLCBMaXN0W1ByZWRpY2F0ZV1dID0ge30KCiAgICBkZWYgYWRkX2NvbnN0cmFpbnQoc2VsZiwgdTogc3RyLCB2OiBzdHIsIHByZWRfdXY6IFByZWRpY2F0ZSwgcHJlZF92dTogT3B0aW9uYWxbUHJlZGljYXRlXSA9IE5vbmUpIC0+IE5vbmU6CiAgICAgICAgaWYgdSA9PSB2OgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLm5laWdoYm9yc1t1XS5hZGQodikKICAgICAgICBzZWxmLm5laWdoYm9yc1t2XS5hZGQodSkKICAgICAgICBzZWxmLmNvbnN0cmFpbnRzLnNldGRlZmF1bHQoKHUsIHYpLCBbXSkuYXBwZW5kKHByZWRfdXYpCiAgICAgICAgcmV2ID0gcHJlZF92dSBpZiBwcmVkX3Z1IGlzIG5vdCBOb25lIGVsc2UgKGxhbWJkYSBiLCBhLCBmPXByZWRfdXY6IGYoYSwgYikpCiAgICAgICAgc2VsZi5jb25zdHJhaW50cy5zZXRkZWZhdWx0KCh2LCB1KSwgW10pLmFwcGVuZChyZXYpCgogICAgZGVmIGFkZF9ub3RfZXF1YWwoc2VsZiwgdTogc3RyLCB2OiBzdHIpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5hZGRfY29uc3RyYWludCh1LCB2LCBsYW1iZGEgYSwgYjogYSAhPSBiLCBsYW1iZGEgYiwgYTogYiAhPSBhKQoKICAgIGRlZiBwYWlyX2NvbnNpc3RlbnQoc2VsZiwgdTogc3RyLCB2YWxfdTogVmFsdWUsIHY6IHN0ciwgdmFsX3Y6IFZhbHVlKSAtPiBib29sOgogICAgICAgIGZvciBwcmVkIGluIHNlbGYuY29uc3RyYWludHMuZ2V0KCh1LCB2KSwgKCkpOgogICAgICAgICAgICBpZiBub3QgcHJlZCh2YWxfdSwgdmFsX3YpOgogICAgICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgcmV0dXJuIFRydWUKCiAgICBkZWYgaXNfbG9jYWxseV9jb25zaXN0ZW50KHNlbGYsIHZhcjogc3RyLCB2YWw6IFZhbHVlLCBhc3NpZ25tZW50OiBEaWN0W3N0ciwgVmFsdWVdKSAtPiBib29sOgogICAgICAgIGZvciBuYiBpbiBzZWxmLm5laWdoYm9yc1t2YXJdOgogICAgICAgICAgICBpZiBuYiBpbiBhc3NpZ25tZW50IGFuZCBub3Qgc2VsZi5wYWlyX2NvbnNpc3RlbnQodmFyLCB2YWwsIG5iLCBhc3NpZ25tZW50W25iXSk6CiAgICAgICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICByZXR1cm4gVHJ1ZQoKICAgIGRlZiBhYzMoCiAgICAgICAgc2VsZiwKICAgICAgICBkb21haW5zOiBEaWN0W3N0ciwgTGlzdFtWYWx1ZV1dLAogICAgICAgIGluaXRpYWxfcXVldWU6IE9wdGlvbmFsW1NlcXVlbmNlW1R1cGxlW3N0ciwgc3RyXV1dID0gTm9uZSwKICAgICAgICByZWNvcmRfdHJhY2U6IGJvb2wgPSBGYWxzZSwKICAgICkgLT4gVHVwbGVbYm9vbCwgaW50LCBMaXN0W3N0cl1dOgogICAgICAgICIiIgogICAgICAgIE1hY2t3b3J0aCBBQy0zIOW8p+ebuOWuueS8oOaSre+8jOWOn+WcsOWOn+WcsOS/ruWJqiBkb21haW5zIOWJr+acrOOAggogICAgICAgIOi/lOWbnjogKOaYr+WQpuebuOWuueacquepuuWfnywg57Sv6K6h5Ymq6Zmk5YCZ6YCJ5YC85pWw6YePLCDliarmnp3ml6Xlv5cpCiAgICAgICAgIiIiCiAgICAgICAgcTogZGVxdWVbVHVwbGVbc3RyLCBzdHJdXSA9IGRlcXVlKAogICAgICAgICAgICBpbml0aWFsX3F1ZXVlCiAgICAgICAgICAgIGlmIGluaXRpYWxfcXVldWUgaXMgbm90IE5vbmUKICAgICAgICAgICAgZWxzZSBbKHUsIHYpIGZvciB1IGluIHNlbGYudmFyaWFibGVzIGZvciB2IGluIHNlbGYubmVpZ2hib3JzW3VdXQogICAgICAgICkKICAgICAgICBpbl9xdWV1ZSA9IHNldChxKQogICAgICAgIHBydW5lZF9jb3VudCA9IDAKICAgICAgICB0cmFjZTogTGlzdFtzdHJdID0gW10KCiAgICAgICAgd2hpbGUgcToKICAgICAgICAgICAgeGksIHhqID0gcS5wb3BsZWZ0KCkKICAgICAgICAgICAgaW5fcXVldWUuZGlzY2FyZCgoeGksIHhqKSkKICAgICAgICAgICAgcmVtb3ZlZDogTGlzdFtWYWx1ZV0gPSBbXQogICAgICAgICAgICBkb21faiA9IGRvbWFpbnNbeGpdCiAgICAgICAgICAgIGZvciB4IGluIGxpc3QoZG9tYWluc1t4aV0pOgogICAgICAgICAgICAgICAgaWYgbm90IGFueShzZWxmLnBhaXJfY29uc2lzdGVudCh4aSwgeCwgeGosIHkpIGZvciB5IGluIGRvbV9qKToKICAgICAgICAgICAgICAgICAgICBkb21haW5zW3hpXS5yZW1vdmUoeCkKICAgICAgICAgICAgICAgICAgICByZW1vdmVkLmFwcGVuZCh4KQogICAgICAgICAgICAgICAgICAgIHBydW5lZF9jb3VudCArPSAxCiAgICAgICAgICAgIGlmIHJlbW92ZWQ6CiAgICAgICAgICAgICAgICBpZiByZWNvcmRfdHJhY2UgYW5kIGxlbih0cmFjZSkgPCA0MDoKICAgICAgICAgICAgICAgICAgICB0cmFjZS5hcHBlbmQoZiJBQy0zIOW8pyAoe3hpfSAtPiB7eGp9KTog5Ymq6ZmkIHt4aX0g5YCZ6YCJ5YC8IHtyZW1vdmVkfSAtPiDliankvZkge2RvbWFpbnNbeGldfSIpCiAgICAgICAgICAgICAgICBpZiBub3QgZG9tYWluc1t4aV06CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEZhbHNlLCBwcnVuZWRfY291bnQsIHRyYWNlCiAgICAgICAgICAgICAgICBmb3IgeGsgaW4gc2VsZi5uZWlnaGJvcnNbeGldOgogICAgICAgICAgICAgICAgICAgIGlmIHhrICE9IHhqIGFuZCAoeGssIHhpKSBub3QgaW4gaW5fcXVldWU6CiAgICAgICAgICAgICAgICAgICAgICAgIHEuYXBwZW5kKCh4aywgeGkpKQogICAgICAgICAgICAgICAgICAgICAgICBpbl9xdWV1ZS5hZGQoKHhrLCB4aSkpCgogICAgICAgIHJldHVybiBUcnVlLCBwcnVuZWRfY291bnQsIHRyYWNlCgogICAgZGVmIHZlcmlmeV9zb2x1dGlvbihzZWxmLCBhc3NpZ25tZW50OiBEaWN0W3N0ciwgVmFsdWVdKSAtPiBib29sOgogICAgICAgIGlmIHNldChhc3NpZ25tZW50LmtleXMoKSkgIT0gc2V0KHNlbGYudmFyaWFibGVzKToKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgZm9yIHUgaW4gc2VsZi52YXJpYWJsZXM6CiAgICAgICAgICAgIGlmIGFzc2lnbm1lbnRbdV0gbm90IGluIHNlbGYuaW5pdGlhbF9kb21haW5zW3VdOgogICAgICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgICAgIGZvciB2IGluIHNlbGYubmVpZ2hib3JzW3VdOgogICAgICAgICAgICAgICAgaWYgbm90IHNlbGYucGFpcl9jb25zaXN0ZW50KHUsIGFzc2lnbm1lbnRbdV0sIHYsIGFzc2lnbm1lbnRbdl0pOgogICAgICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCgogICAgZGVmIHNvbHZlKAogICAgICAgIHNlbGYsCiAgICAgICAgdXNlX2FjM19wcmVwcm9jZXNzOiBib29sID0gVHJ1ZSwKICAgICAgICB1c2VfbXJ2OiBib29sID0gVHJ1ZSwKICAgICAgICB1c2VfbGN2OiBib29sID0gVHJ1ZSwKICAgICAgICB1c2VfbWFjOiBib29sID0gVHJ1ZSwKICAgICAgICBub2RlX2J1ZGdldDogaW50ID0gMTAwMDAwLAogICAgKSAtPiBkaWN0OgogICAgICAgIGRvbWFpbnM6IERpY3Rbc3RyLCBMaXN0W1ZhbHVlXV0gPSB7djogbGlzdChkKSBmb3IgdiwgZCBpbiBzZWxmLmluaXRpYWxfZG9tYWlucy5pdGVtcygpfQogICAgICAgIGluaXRpYWxfdG90YWxfdmFscyA9IHN1bShsZW4oZCkgZm9yIGQgaW4gZG9tYWlucy52YWx1ZXMoKSkKICAgICAgICBwcmVfcHJ1bmVkID0gMAogICAgICAgIHRyYWNlOiBMaXN0W3N0cl0gPSBbXQoKICAgICAgICBpZiB1c2VfYWMzX3ByZXByb2Nlc3M6CiAgICAgICAgICAgIG9rLCBwcmVfcHJ1bmVkLCB0cmFjZSA9IHNlbGYuYWMzKGRvbWFpbnMsIHJlY29yZF90cmFjZT1UcnVlKQogICAgICAgICAgICBpZiBub3Qgb2s6CiAgICAgICAgICAgICAgICByZXR1cm4gewogICAgICAgICAgICAgICAgICAgICJzYXRpc2ZpYWJsZSI6IEZhbHNlLAogICAgICAgICAgICAgICAgICAgICJzb2x1dGlvbiI6IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgIm5vZGVzX2V4cGFuZGVkIjogMCwKICAgICAgICAgICAgICAgICAgICAiYmFja3RyYWNrcyI6IDAsCiAgICAgICAgICAgICAgICAgICAgImFjM19pbml0aWFsX3BydW5lZCI6IHByZV9wcnVuZWQsCiAgICAgICAgICAgICAgICAgICAgImluaXRpYWxfZG9tYWluX3N1bSI6IGluaXRpYWxfdG90YWxfdmFscywKICAgICAgICAgICAgICAgICAgICAicG9zdF9hYzNfZG9tYWluX3N1bSI6IHN1bShsZW4oZCkgZm9yIGQgaW4gZG9tYWlucy52YWx1ZXMoKSksCiAgICAgICAgICAgICAgICAgICAgInRyYWNlIjogdHJhY2UsCiAgICAgICAgICAgICAgICB9CgogICAgICAgIHBvc3RfYWMzX3ZhbHMgPSBzdW0obGVuKGQpIGZvciBkIGluIGRvbWFpbnMudmFsdWVzKCkpCiAgICAgICAgbm9kZXNfZXhwYW5kZWQgPSAwCiAgICAgICAgYmFja3RyYWNrcyA9IDAKCiAgICAgICAgZGVmIHNlbGVjdF91bmFzc2lnbmVkKGFzc2lnbm1lbnQ6IERpY3Rbc3RyLCBWYWx1ZV0sIGN1cl9kb21zOiBEaWN0W3N0ciwgTGlzdFtWYWx1ZV1dKSAtPiBzdHI6CiAgICAgICAgICAgIHVuYXNzaWduZWQgPSBbdiBmb3IgdiBpbiBzZWxmLnZhcmlhYmxlcyBpZiB2IG5vdCBpbiBhc3NpZ25tZW50XQogICAgICAgICAgICBpZiBub3QgdXNlX21ydjoKICAgICAgICAgICAgICAgIHJldHVybiB1bmFzc2lnbmVkWzBdCiAgICAgICAgICAgICMgTVJWIOS8mOWFiOmAieWJqeS9meWAmemAieacgOWwke+8m+W5s+WxgOaXtuaMieacqui1i+WAvOmCu+WxheW6puacgOWkpyAoRGVncmVlIEhldXJpc3RpYykKICAgICAgICAgICAgcmV0dXJuIG1pbigKICAgICAgICAgICAgICAgIHVuYXNzaWduZWQsCiAgICAgICAgICAgICAgICBrZXk9bGFtYmRhIHY6ICgKICAgICAgICAgICAgICAgICAgICBsZW4oY3VyX2RvbXNbdl0pLAogICAgICAgICAgICAgICAgICAgIC1zdW0oMSBmb3IgbmIgaW4gc2VsZi5uZWlnaGJvcnNbdl0gaWYgbmIgbm90IGluIGFzc2lnbm1lbnQpLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKQoKICAgICAgICBkZWYgb3JkZXJfdmFsdWVzKHZhcjogc3RyLCBhc3NpZ25tZW50OiBEaWN0W3N0ciwgVmFsdWVdLCBjdXJfZG9tczogRGljdFtzdHIsIExpc3RbVmFsdWVdXSkgLT4gTGlzdFtWYWx1ZV06CiAgICAgICAgICAgIHZhbHMgPSBsaXN0KGN1cl9kb21zW3Zhcl0pCiAgICAgICAgICAgIGlmIG5vdCB1c2VfbGN2IG9yIGxlbih2YWxzKSA8PSAxOgogICAgICAgICAgICAgICAgcmV0dXJuIHZhbHMKCiAgICAgICAgICAgIGRlZiBjb25mbGljdF9zY29yZSh2YWw6IFZhbHVlKSAtPiBpbnQ6CiAgICAgICAgICAgICAgICBlbGltaW5hdGVkID0gMAogICAgICAgICAgICAgICAgZm9yIG5iIGluIHNlbGYubmVpZ2hib3JzW3Zhcl06CiAgICAgICAgICAgICAgICAgICAgaWYgbmIgbm90IGluIGFzc2lnbm1lbnQ6CiAgICAgICAgICAgICAgICAgICAgICAgIGZvciB5IGluIGN1cl9kb21zW25iXToKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIG5vdCBzZWxmLnBhaXJfY29uc2lzdGVudCh2YXIsIHZhbCwgbmIsIHkpOgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsaW1pbmF0ZWQgKz0gMQogICAgICAgICAgICAgICAgcmV0dXJuIGVsaW1pbmF0ZWQKCiAgICAgICAgICAgIHZhbHMuc29ydChrZXk9Y29uZmxpY3Rfc2NvcmUpCiAgICAgICAgICAgIHJldHVybiB2YWxzCgogICAgICAgICMg5bCG5bey6KKrIEFDLTMg5pS25pWb5Li65Y2V5YWD57Sg5Z+f55qE5Y+Y6YeP6Ieq5Yqo5aGr5YWl5Yid5aeL6LWL5YC85Lul5qOA5p+l5LiA6Ie05oCnCiAgICAgICAgZGVmIHNlYXJjaChhc3NpZ25tZW50OiBEaWN0W3N0ciwgVmFsdWVdLCBjdXJfZG9tczogRGljdFtzdHIsIExpc3RbVmFsdWVdXSkgLT4gT3B0aW9uYWxbRGljdFtzdHIsIFZhbHVlXV06CiAgICAgICAgICAgIG5vbmxvY2FsIG5vZGVzX2V4cGFuZGVkLCBiYWNrdHJhY2tzCiAgICAgICAgICAgIGlmIGxlbihhc3NpZ25tZW50KSA9PSBsZW4oc2VsZi52YXJpYWJsZXMpOgogICAgICAgICAgICAgICAgcmV0dXJuIGRpY3QoYXNzaWdubWVudCkKICAgICAgICAgICAgaWYgbm9kZXNfZXhwYW5kZWQgPj0gbm9kZV9idWRnZXQ6CiAgICAgICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgICAgICAgICAgdmFyID0gc2VsZWN0X3VuYXNzaWduZWQoYXNzaWdubWVudCwgY3VyX2RvbXMpCiAgICAgICAgICAgIG5vZGVzX2V4cGFuZGVkICs9IDEKCiAgICAgICAgICAgIGZvciB2YWwgaW4gb3JkZXJfdmFsdWVzKHZhciwgYXNzaWdubWVudCwgY3VyX2RvbXMpOgogICAgICAgICAgICAgICAgaWYgbm90IHNlbGYuaXNfbG9jYWxseV9jb25zaXN0ZW50KHZhciwgdmFsLCBhc3NpZ25tZW50KToKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgYXNzaWdubWVudFt2YXJdID0gdmFsCiAgICAgICAgICAgICAgICBuZXh0X2RvbXMgPSB7azogbGlzdCh2KSBmb3IgaywgdiBpbiBjdXJfZG9tcy5pdGVtcygpfQogICAgICAgICAgICAgICAgbmV4dF9kb21zW3Zhcl0gPSBbdmFsXQoKICAgICAgICAgICAgICAgIGNvbnNpc3RlbnQgPSBUcnVlCiAgICAgICAgICAgICAgICBpZiB1c2VfbWFjOgogICAgICAgICAgICAgICAgICAgIGFyY3MgPSBbKG5iLCB2YXIpIGZvciBuYiBpbiBzZWxmLm5laWdoYm9yc1t2YXJdIGlmIG5iIG5vdCBpbiBhc3NpZ25tZW50XQogICAgICAgICAgICAgICAgICAgIGNvbnNpc3RlbnQsIF8sIF8gPSBzZWxmLmFjMyhuZXh0X2RvbXMsIGluaXRpYWxfcXVldWU9YXJjcywgcmVjb3JkX3RyYWNlPUZhbHNlKQoKICAgICAgICAgICAgICAgIGlmIGNvbnNpc3RlbnQ6CiAgICAgICAgICAgICAgICAgICAgcmVzID0gc2VhcmNoKGFzc2lnbm1lbnQsIG5leHRfZG9tcykKICAgICAgICAgICAgICAgICAgICBpZiByZXMgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByZXMKCiAgICAgICAgICAgICAgICBkZWwgYXNzaWdubWVudFt2YXJdCiAgICAgICAgICAgICAgICBiYWNrdHJhY2tzICs9IDEKCiAgICAgICAgICAgIHJldHVybiBOb25lCgogICAgICAgIHNvbCA9IHNlYXJjaCh7fSwgZG9tYWlucykKICAgICAgICByZXR1cm4gewogICAgICAgICAgICAic2F0aXNmaWFibGUiOiBzb2wgaXMgbm90IE5vbmUsCiAgICAgICAgICAgICJzb2x1dGlvbiI6IHNvbCwKICAgICAgICAgICAgIm5vZGVzX2V4cGFuZGVkIjogbm9kZXNfZXhwYW5kZWQsCiAgICAgICAgICAgICJiYWNrdHJhY2tzIjogYmFja3RyYWNrcywKICAgICAgICAgICAgImFjM19pbml0aWFsX3BydW5lZCI6IHByZV9wcnVuZWQsCiAgICAgICAgICAgICJpbml0aWFsX2RvbWFpbl9zdW0iOiBpbml0aWFsX3RvdGFsX3ZhbHMsCiAgICAgICAgICAgICJwb3N0X2FjM19kb21haW5fc3VtIjogcG9zdF9hYzNfdmFscywKICAgICAgICAgICAgInRyYWNlIjogdHJhY2UsCiAgICAgICAgfQoKCiMgPT09PT09PT09PT09PT09PT09PT09PT09IEJ1aWx0LWluIEJlbmNobWFyayBDU1AgQnVpbGRlcnMgPT09PT09PT09PT09PT09PT09PT09PT09CgpTVURPS1VfSEFSRF9HUklEID0gKAogICAgIjAwMzAyMDYwMCIKICAgICI5MDAzMDUwMDEiCiAgICAiMDAxODA2NDAwIgogICAgIjAwODEwMjkwMCIKICAgICI3MDAwMDAwMDgiCiAgICAiMDA2NzA4MjAwIgogICAgIjAwMjYwOTUwMCIKICAgICI4MDAyMDMwMDkiCiAgICAiMDA1MDEwMzAwIgopCgpTVURPS1VfRVhQRVJUX0dSSUQgPSAoCiAgICAiODAwMDAwMDAwIgogICAgIjAwMzYwMDAwMCIKICAgICIwNzAwOTAyMDAiCiAgICAiMDUwMDA3MDAwIgogICAgIjAwMDA0NTcwMCIKICAgICIwMDAxMDAwMzAiCiAgICAiMDAxMDAwMDY4IgogICAgIjAwODUwMDAxMCIKICAgICIwOTAwMDA0MDAiCikKCgpkZWYgYnVpbGRfc3Vkb2t1X2NzcChncmlkX3N0cjogc3RyID0gU1VET0tVX0hBUkRfR1JJRCwgcGlkOiBzdHIgPSAic3Vkb2t1X2NsYXNzaWMiLCB0aXRsZTogc3RyID0gIjl4OSDmlbDni6znuqbmnZ/kvKDmkq3kuI7lm57muq8iKSAtPiBDU1A6CiAgICBjbGVhbmVkID0gW2NoIGZvciBjaCBpbiBncmlkX3N0ciBpZiBjaCBpbiAiMDEyMzQ1Njc4OS4iXQogICAgaWYgbGVuKGNsZWFuZWQpICE9IDgxOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIuaVsOeLrOebmOmdouW/hemhu+WMheWQqyA4MSDkuKrmoLzlrZAiKQogICAgdmFyc19saXN0OiBMaXN0W3N0cl0gPSBbXQogICAgZG9tYWluczogRGljdFtzdHIsIExpc3RbaW50XV0gPSB7fQogICAgZm9yIHIgaW4gcmFuZ2UoOSk6CiAgICAgICAgZm9yIGMgaW4gcmFuZ2UoOSk6CiAgICAgICAgICAgIHZpZCA9IGYiUntyKzF9Q3tjKzF9IgogICAgICAgICAgICB2YXJzX2xpc3QuYXBwZW5kKHZpZCkKICAgICAgICAgICAgY2ggPSBjbGVhbmVkW3IgKiA5ICsgY10KICAgICAgICAgICAgaWYgY2ggaW4gIjEyMzQ1Njc4OSI6CiAgICAgICAgICAgICAgICBkb21haW5zW3ZpZF0gPSBbaW50KGNoKV0KICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGRvbWFpbnNbdmlkXSA9IGxpc3QocmFuZ2UoMSwgMTApKQoKICAgIGNzcCA9IENTUChwaWQsIHRpdGxlLCB2YXJzX2xpc3QsIGRvbWFpbnMpCiAgICAjIOihjOOAgeWIl+OAgTN4MyDlrqvkuKTkuKTkuI3nrYnnuqbmnZ8KICAgIGZvciBpIGluIHJhbmdlKDgxKToKICAgICAgICByMSwgYzEgPSBkaXZtb2QoaSwgOSkKICAgICAgICBmb3IgaiBpbiByYW5nZShpICsgMSwgODEpOgogICAgICAgICAgICByMiwgYzIgPSBkaXZtb2QoaiwgOSkKICAgICAgICAgICAgaWYgcjEgPT0gcjIgb3IgYzEgPT0gYzIgb3IgKHIxIC8vIDMgPT0gcjIgLy8gMyBhbmQgYzEgLy8gMyA9PSBjMiAvLyAzKToKICAgICAgICAgICAgICAgIGNzcC5hZGRfbm90X2VxdWFsKHZhcnNfbGlzdFtpXSwgdmFyc19saXN0W2pdKQogICAgcmV0dXJuIGNzcAoKCmRlZiBidWlsZF9jaGluYV9tYXBfY3NwKCkgLT4gQ1NQOgogICAgcHJvdmluY2VzID0gWyLpmZXopb8iLCAi5bGx6KW/IiwgIuays+WNlyIsICLmuZbljJciLCAi5a6J5b69IiwgIuaxn+ilvyIsICLmuZbljZciLCAi6YeN5bqGIiwgIuWbm+W3nSIsICLotLXlt54iXQogICAgY29sb3JzID0gWyLota3nuqIiLCAi6Z2S57u/IiwgIumdm+iTnSIsICLol6Tpu4QiXQogICAgY3NwID0gQ1NQKCJjaGluYV9jZW50cmFsX2NvbG9yaW5nIiwgIuS4reWbveWNgeecgeWMuumCu+aOpeWcsOWbvuWbm+edgOiJsiBDU1AiLCBwcm92aW5jZXMsIHtwOiBjb2xvcnMgZm9yIHAgaW4gcHJvdmluY2VzfSkKICAgIGJvcmRlcnMgPSBbCiAgICAgICAgKCLpmZXopb8iLCAi5bGx6KW/IiksICgi6ZmV6KW/IiwgIuays+WNlyIpLCAoIumZleilvyIsICLmuZbljJciKSwgKCLpmZXopb8iLCAi6YeN5bqGIiksICgi6ZmV6KW/IiwgIuWbm+W3nSIpLAogICAgICAgICgi5bGx6KW/IiwgIuays+WNlyIpLAogICAgICAgICgi5rKz5Y2XIiwgIua5luWMlyIpLCAoIuays+WNlyIsICLlronlvr0iKSwKICAgICAgICAoIua5luWMlyIsICLlronlvr0iKSwgKCLmuZbljJciLCAi5rGf6KW/IiksICgi5rmW5YyXIiwgIua5luWNlyIpLCAoIua5luWMlyIsICLph43luoYiKSwKICAgICAgICAoIuWuieW+vSIsICLmsZ/opb8iKSwKICAgICAgICAoIuaxn+ilvyIsICLmuZbljZciKSwKICAgICAgICAoIua5luWNlyIsICLph43luoYiKSwgKCLmuZbljZciLCAi6LS15beeIiksCiAgICAgICAgKCLph43luoYiLCAi5Zub5bedIiksICgi6YeN5bqGIiwgIui0teW3niIpLAogICAgICAgICgi5Zub5bedIiwgIui0teW3niIpLAogICAgXQogICAgZm9yIHUsIHYgaW4gYm9yZGVyczoKICAgICAgICBjc3AuYWRkX25vdF9lcXVhbCh1LCB2KQogICAgcmV0dXJuIGNzcAoKCmRlZiBidWlsZF9uX3F1ZWVuc19jc3AobjogaW50ID0gOCkgLT4gQ1NQOgogICAgdmFyc19saXN0ID0gW2YiUXtyKzF9IiBmb3IgciBpbiByYW5nZShuKV0KICAgIGRvbWFpbnMgPSB7djogbGlzdChyYW5nZSgxLCBuICsgMSkpIGZvciB2IGluIHZhcnNfbGlzdH0KICAgIGNzcCA9IENTUChmIm5fcXVlZW5zX3tufSIsIGYie259IOeah+WQjuWvueinkue6v+S4juWIl+S6kuaWpSBDU1AiLCB2YXJzX2xpc3QsIGRvbWFpbnMpCiAgICBmb3IgcjEgaW4gcmFuZ2Uobik6CiAgICAgICAgZm9yIHIyIGluIHJhbmdlKHIxICsgMSwgbik6CiAgICAgICAgICAgIGRpZmYgPSByMiAtIHIxCiAgICAgICAgICAgIGNzcC5hZGRfY29uc3RyYWludCgKICAgICAgICAgICAgICAgIHZhcnNfbGlzdFtyMV0sCiAgICAgICAgICAgICAgICB2YXJzX2xpc3RbcjJdLAogICAgICAgICAgICAgICAgbGFtYmRhIGMxLCBjMiwgZD1kaWZmOiBjMSAhPSBjMiBhbmQgYWJzKGludChjMSkgLSBpbnQoYzIpKSAhPSBkLCAgIyB0eXBlOiBpZ25vcmVbYXJnLXR5cGVdCiAgICAgICAgICAgICAgICBsYW1iZGEgYzIsIGMxLCBkPWRpZmY6IGMxICE9IGMyIGFuZCBhYnMoaW50KGMxKSAtIGludChjMikpICE9IGQsICAjIHR5cGU6IGlnbm9yZVthcmctdHlwZV0KICAgICAgICAgICAgKQogICAgcmV0dXJuIGNzcAoKCmRlZiBidWlsZF9leGFtX3NjaGVkdWxlX2NzcCgpIC0+IENTUDoKICAgIGNvdXJzZXMgPSBbIue8luivkeWOn+eQhiIsICLkurrlt6Xmmbrog70iLCAi5pON5L2c57O757ufIiwgIuWIhuW4g+W8j+ezu+e7nyIsICLnprvmlaPmlbDlraYiLCAi6K6h566X5py6572R57ucIiwgIuaVsOaNruW6k+WGheaguCIsICLlvaLlvI/ljJbmlrnms5UiXQogICAgc2xvdHMgPSBbIuWRqOS4gOS4iuWNiCIsICLlkajkuIDkuIvljYgiLCAi5ZGo5LqM5LiK5Y2IIiwgIuWRqOS6jOS4i+WNiCJdCiAgICBkb21haW5zID0ge2M6IGxpc3Qoc2xvdHMpIGZvciBjIGluIGNvdXJzZXN9CiAgICAjIOaVmeW4iC/lrp7pqozlrqTnoazmgKfml7bmrrXpmZDliLYKICAgIGRvbWFpbnNbIue8luivkeWOn+eQhiJdID0gWyLlkajkuIDkuIrljYgiLCAi5ZGo5LqM5LiK5Y2IIl0KICAgIGRvbWFpbnNbIuaTjeS9nOezu+e7nyJdID0gWyLlkajkuIDkuIrljYgiLCAi5ZGo5LiA5LiL5Y2IIl0KICAgIGNzcCA9IENTUCgiZXhhbV90aW1ldGFibGluZyIsICLpq5jmoKEgOCDpl6jmoLjlv4PkuJPkuJror77ml6DlhrLnqoHmjpLogIMgQ1NQIiwgY291cnNlcywgZG9tYWlucykKICAgIGNvbmZsaWN0cyA9IFsKICAgICAgICAoIue8luivkeWOn+eQhiIsICLkurrlt6Xmmbrog70iKSwgKCLnvJbor5Hljp/nkIYiLCAi5pON5L2c57O757ufIiksICgi57yW6K+R5Y6f55CGIiwgIuW9ouW8j+WMluaWueazlSIpLAogICAgICAgICgi5Lq65bel5pm66IO9IiwgIuemu+aVo+aVsOWtpiIpLCAoIuS6uuW3peaZuuiDvSIsICLlvaLlvI/ljJbmlrnms5UiKSwKICAgICAgICAoIuaTjeS9nOezu+e7nyIsICLliIbluIPlvI/ns7vnu58iKSwgKCLmk43kvZzns7vnu58iLCAi6K6h566X5py6572R57ucIiksICgi5pON5L2c57O757ufIiwgIuaVsOaNruW6k+WGheaguCIpLAogICAgICAgICgi5YiG5biD5byP57O757ufIiwgIuiuoeeul+acuue9kee7nCIpLCAoIuWIhuW4g+W8j+ezu+e7nyIsICLmlbDmja7lupPlhoXmoLgiKSwKICAgICAgICAoIuemu+aVo+aVsOWtpiIsICLlvaLlvI/ljJbmlrnms5UiKSwgKCLorqHnrpfmnLrnvZHnu5wiLCAi5pWw5o2u5bqT5YaF5qC4IiksCiAgICBdCiAgICBmb3IgdSwgdiBpbiBjb25mbGljdHM6CiAgICAgICAgY3NwLmFkZF9ub3RfZXF1YWwodSwgdikKICAgIHJldHVybiBjc3AKCgpCVUlMVElOX0NTUFM6IERpY3Rbc3RyLCBDYWxsYWJsZVtbXSwgQ1NQXV0gPSB7CiAgICAic3Vkb2t1X2NsYXNzaWMiOiBsYW1iZGE6IGJ1aWxkX3N1ZG9rdV9jc3AoU1VET0tVX0hBUkRfR1JJRCwgInN1ZG9rdV9jbGFzc2ljIiwgIue7j+WFuCA5eDkg5pWw54usIChBQy0zIOebtOaOpeaUtuaVm+mqjOivgSkiKSwKICAgICJzdWRva3VfaGFyZCI6IGxhbWJkYTogYnVpbGRfc3Vkb2t1X2NzcChTVURPS1VfRVhQRVJUX0dSSUQsICJzdWRva3VfaGFyZCIsICLpq5jpmr4gOXg5IOaVsOeLrCAoTVJWICsgTUFDIOa3seW6puWJquaenSkiKSwKICAgICJjaGluYV9jZW50cmFsX2NvbG9yaW5nIjogYnVpbGRfY2hpbmFfbWFwX2NzcCwKICAgICJleGFtX3RpbWV0YWJsaW5nIjogYnVpbGRfZXhhbV9zY2hlZHVsZV9jc3AsCiAgICAibl9xdWVlbnNfOCI6IGxhbWJkYTogYnVpbGRfbl9xdWVlbnNfY3NwKDgpLAp9CgoKZGVmIG1haW4oYXJndjogT3B0aW9uYWxbU2VxdWVuY2Vbc3RyXV0gPSBOb25lKSAtPiBpbnQ6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj0iU09MQ0FUIOaciemZkOWfn+e6puadn+a7oei2syAoQ1NQKSBBQy0zIOS4jiBNUlYrTUFDIOaxguino+WZqCIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLWVhc3RlciIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9IuaYvuekuiBTT0xDQVQg6ZqQ6JeP572y5ZCN5Y2hIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tbGlzdCIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9IuWIl+WHuuWGhee9riBDU1Ag5Z+65YeG6Zeu6aKYIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tcHJvYmxlbSIsIGRlZmF1bHQ9InN1ZG9rdV9oYXJkIiwgaGVscD0i5YaF572u6Zeu6aKYIElEIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tY29tcGFyZSIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9IuWvueaLjeactOe0oOWbnua6ryB2cyBNUlYrTENWK01BQyDoioLngrnlsZXlvIDmlbAiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1qc29uIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0i6L6T5Ye6IEpTT04iKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKGFyZ3YpCgogICAgaWYgYXJncy5lYXN0ZXI6CiAgICAgICAgcHJpbnQoU09MQ0FUX0FTQ0lJKQogICAgICAgIHByaW50KCIgIFNPTENBVCBFQVNURVIgRUdHIFBST1RPQ09MIDo6IOWFiOeUqOW8p+ebuOWuueWJquWOu+S4gOWIh+S4jeWPr+iDve+8jOWGjeiuqeacgOWwj+WJqeS9meWAvOaMh+W8leWUr+S4gOeahOWHuui3r+OAgiIpCiAgICAgICAgcmV0dXJuIDAKCiAgICBpZiBhcmdzLmxpc3Q6CiAgICAgICAgZm9yIHBpZCwgZm4gaW4gQlVJTFRJTl9DU1BTLml0ZW1zKCk6CiAgICAgICAgICAgIGluc3QgPSBmbigpCiAgICAgICAgICAgIGFyY3MgPSBzdW0obGVuKG5icykgZm9yIG5icyBpbiBpbnN0Lm5laWdoYm9ycy52YWx1ZXMoKSkKICAgICAgICAgICAgcHJpbnQoZiJ7cGlkOjI0c30gfCDlj5jph489e2xlbihpbnN0LnZhcmlhYmxlcyk6MmR9IOacieWQkeW8pz17YXJjczo0ZH0gfCB7aW5zdC5uYW1lfSIpCiAgICAgICAgcmV0dXJuIDAKCiAgICBjc3AgPSBCVUlMVElOX0NTUFNbYXJncy5wcm9ibGVtXSgpCiAgICBzbWFydCA9IGNzcC5zb2x2ZSh1c2VfYWMzX3ByZXByb2Nlc3M9VHJ1ZSwgdXNlX21ydj1UcnVlLCB1c2VfbGN2PVRydWUsIHVzZV9tYWM9VHJ1ZSkKICAgIHBheWxvYWQ6IERpY3Rbc3RyLCBvYmplY3RdID0geyJwcm9ibGVtIjogY3NwLmlkLCAibmFtZSI6IGNzcC5uYW1lLCAibXJ2X21hYyI6IHNtYXJ0fQoKICAgIGlmIGFyZ3MuY29tcGFyZToKICAgICAgICBuYWl2ZSA9IGNzcC5zb2x2ZSh1c2VfYWMzX3ByZXByb2Nlc3M9RmFsc2UsIHVzZV9tcnY9RmFsc2UsIHVzZV9sY3Y9RmFsc2UsIHVzZV9tYWM9RmFsc2UsIG5vZGVfYnVkZ2V0PTI1MDAwKQogICAgICAgIHBheWxvYWRbIm5haXZlX2JhY2t0cmFja2luZyJdID0gewogICAgICAgICAgICAic2F0aXNmaWFibGUiOiBuYWl2ZVsic2F0aXNmaWFibGUiXSwKICAgICAgICAgICAgIm5vZGVzX2V4cGFuZGVkIjogbmFpdmVbIm5vZGVzX2V4cGFuZGVkIl0sCiAgICAgICAgICAgICJiYWNrdHJhY2tzIjogbmFpdmVbImJhY2t0cmFja3MiXSwKICAgICAgICB9CgogICAgaWYgYXJncy5qc29uOgogICAgICAgIHByaW50KGpzb24uZHVtcHMocGF5bG9hZCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikpCiAgICBlbHNlOgogICAgICAgIHByaW50KGYiPT09IHtjc3AubmFtZX0gPT09IikKICAgICAgICBwcmludCgKICAgICAgICAgICAgZiJNUlYrTENWK01BQzog5Y+v5ruh6LazPXtzbWFydFsnc2F0aXNmaWFibGUnXX0gfCBBQy0zIOmihOWJqumZpOWAmemAieWAvD17c21hcnRbJ2FjM19pbml0aWFsX3BydW5lZCddfSAiCiAgICAgICAgICAgIGYiKHtzbWFydFsnaW5pdGlhbF9kb21haW5fc3VtJ119IC0+IHtzbWFydFsncG9zdF9hYzNfZG9tYWluX3N1bSddfSkgfCDlsZXlvIDoioLngrk9e3NtYXJ0Wydub2Rlc19leHBhbmRlZCddfSB8IOWbnua6rz17c21hcnRbJ2JhY2t0cmFja3MnXX0iCiAgICAgICAgKQogICAgICAgIGlmIGFyZ3MuY29tcGFyZSBhbmQgIm5haXZlX2JhY2t0cmFja2luZyIgaW4gcGF5bG9hZDoKICAgICAgICAgICAgbmIgPSBwYXlsb2FkWyJuYWl2ZV9iYWNrdHJhY2tpbmciXSAgIyB0eXBlOiBpZ25vcmVbYXNzaWdubWVudF0KICAgICAgICAgICAgcHJpbnQoZiLmnLTntKDpobrluo/lm57muq86IOWxleW8gOiKgueCuT17bmJbJ25vZGVzX2V4cGFuZGVkJ119IHwg5Zue5rqvPXtuYlsnYmFja3RyYWNrcyddfSIpICAjIHR5cGU6IGlnbm9yZVtpbmRleF0KICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+SOLCAT CSP Vis — 零依赖有限域约束满足问题 (CSP) 求解引擎
+完整实现：
+1. Mackworth AC-3 弧相容队列传播与候选域剪枝轨迹记录
+2. MRV (最小剩余值) + Degree (最大度打破平局) 变量选择启发式
+3. LCV (最少约束值) 取值排序启发式
+4. MAC (搜索中维护弧相容) vs 朴素回溯搜索树节点数对拍基准
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections import deque
+from typing import Callable, Dict, List, Optional, Sequence, Set, Tuple
+
+SOLCAT_ASCII = r"""
+   ____   ___  _     ____    _  _____
+  / ___| / _ \| |   / ___|  / \|_   _|
+  \___ \| | | | |  | |     / _ \ | |
+   ___) | |_| | |__| |___ / ___ \| |
+  |____/ \___/|_____\____/_/   \_\_|   :: CSP AC-3 & MAC SOLVER v1.0 ::
+"""
+
+Value = object
+Predicate = Callable[[Value, Value], bool]
+
+
+class CSP:
+    """通用二元有限域约束满足问题模型"""
+
+    def __init__(
+        self,
+        problem_id: str,
+        name: str,
+        variables: Sequence[str],
+        domains: Dict[str, Sequence[Value]],
+    ) -> None:
+        self.id = problem_id
+        self.name = name
+        self.variables: List[str] = list(variables)
+        self.initial_domains: Dict[str, List[Value]] = {v: list(domains[v]) for v in self.variables}
+        self.neighbors: Dict[str, Set[str]] = {v: set() for v in self.variables}
+        self.constraints: Dict[Tuple[str, str], List[Predicate]] = {}
+
+    def add_constraint(self, u: str, v: str, pred_uv: Predicate, pred_vu: Optional[Predicate] = None) -> None:
+        if u == v:
+            return
+        self.neighbors[u].add(v)
+        self.neighbors[v].add(u)
+        self.constraints.setdefault((u, v), []).append(pred_uv)
+        rev = pred_vu if pred_vu is not None else (lambda b, a, f=pred_uv: f(a, b))
+        self.constraints.setdefault((v, u), []).append(rev)
+
+    def add_not_equal(self, u: str, v: str) -> None:
+        self.add_constraint(u, v, lambda a, b: a != b, lambda b, a: b != a)
+
+    def pair_consistent(self, u: str, val_u: Value, v: str, val_v: Value) -> bool:
+        for pred in self.constraints.get((u, v), ()):
+            if not pred(val_u, val_v):
+                return False
+        return True
+
+    def is_locally_consistent(self, var: str, val: Value, assignment: Dict[str, Value]) -> bool:
+        for nb in self.neighbors[var]:
+            if nb in assignment and not self.pair_consistent(var, val, nb, assignment[nb]):
+                return False
+        return True
+
+    def ac3(
+        self,
+        domains: Dict[str, List[Value]],
+        initial_queue: Optional[Sequence[Tuple[str, str]]] = None,
+        record_trace: bool = False,
+    ) -> Tuple[bool, int, List[str]]:
+        """
+        Mackworth AC-3 弧相容传播，原地原地修剪 domains 副本。
+        返回: (是否相容未空域, 累计剪除候选值数量, 剪枝日志)
+        """
+        q: deque[Tuple[str, str]] = deque(
+            initial_queue
+            if initial_queue is not None
+            else [(u, v) for u in self.variables for v in self.neighbors[u]]
+        )
+        in_queue = set(q)
+        pruned_count = 0
+        trace: List[str] = []
+
+        while q:
+            xi, xj = q.popleft()
+            in_queue.discard((xi, xj))
+            removed: List[Value] = []
+            dom_j = domains[xj]
+            for x in list(domains[xi]):
+                if not any(self.pair_consistent(xi, x, xj, y) for y in dom_j):
+                    domains[xi].remove(x)
+                    removed.append(x)
+                    pruned_count += 1
+            if removed:
+                if record_trace and len(trace) < 40:
+                    trace.append(f"AC-3 弧 ({xi} -> {xj}): 剪除 {xi} 候选值 {removed} -> 剩余 {domains[xi]}")
+                if not domains[xi]:
+                    return False, pruned_count, trace
+                for xk in self.neighbors[xi]:
+                    if xk != xj and (xk, xi) not in in_queue:
+                        q.append((xk, xi))
+                        in_queue.add((xk, xi))
+
+        return True, pruned_count, trace
+
+    def verify_solution(self, assignment: Dict[str, Value]) -> bool:
+        if set(assignment.keys()) != set(self.variables):
+            return False
+        for u in self.variables:
+            if assignment[u] not in self.initial_domains[u]:
+                return False
+            for v in self.neighbors[u]:
+                if not self.pair_consistent(u, assignment[u], v, assignment[v]):
+                    return False
+        return True
+
+    def solve(
+        self,
+        use_ac3_preprocess: bool = True,
+        use_mrv: bool = True,
+        use_lcv: bool = True,
+        use_mac: bool = True,
+        node_budget: int = 100000,
+    ) -> dict:
+        domains: Dict[str, List[Value]] = {v: list(d) for v, d in self.initial_domains.items()}
+        initial_total_vals = sum(len(d) for d in domains.values())
+        pre_pruned = 0
+        trace: List[str] = []
+
+        if use_ac3_preprocess:
+            ok, pre_pruned, trace = self.ac3(domains, record_trace=True)
+            if not ok:
+                return {
+                    "satisfiable": False,
+                    "solution": None,
+                    "nodes_expanded": 0,
+                    "backtracks": 0,
+                    "ac3_initial_pruned": pre_pruned,
+                    "initial_domain_sum": initial_total_vals,
+                    "post_ac3_domain_sum": sum(len(d) for d in domains.values()),
+                    "trace": trace,
+                }
+
+        post_ac3_vals = sum(len(d) for d in domains.values())
+        nodes_expanded = 0
+        backtracks = 0
+
+        def select_unassigned(assignment: Dict[str, Value], cur_doms: Dict[str, List[Value]]) -> str:
+            unassigned = [v for v in self.variables if v not in assignment]
+            if not use_mrv:
+                return unassigned[0]
+            # MRV 优先选剩余候选最少；平局时按未赋值邻居度最大 (Degree Heuristic)
+            return min(
+                unassigned,
+                key=lambda v: (
+                    len(cur_doms[v]),
+                    -sum(1 for nb in self.neighbors[v] if nb not in assignment),
+                ),
+            )
+
+        def order_values(var: str, assignment: Dict[str, Value], cur_doms: Dict[str, List[Value]]) -> List[Value]:
+            vals = list(cur_doms[var])
+            if not use_lcv or len(vals) <= 1:
+                return vals
+
+            def conflict_score(val: Value) -> int:
+                eliminated = 0
+                for nb in self.neighbors[var]:
+                    if nb not in assignment:
+                        for y in cur_doms[nb]:
+                            if not self.pair_consistent(var, val, nb, y):
+                                eliminated += 1
+                return eliminated
+
+            vals.sort(key=conflict_score)
+            return vals
+
+        # 将已被 AC-3 收敛为单元素域的变量自动填入初始赋值以检查一致性
+        def search(assignment: Dict[str, Value], cur_doms: Dict[str, List[Value]]) -> Optional[Dict[str, Value]]:
+            nonlocal nodes_expanded, backtracks
+            if len(assignment) == len(self.variables):
+                return dict(assignment)
+            if nodes_expanded >= node_budget:
+                return None
+
+            var = select_unassigned(assignment, cur_doms)
+            nodes_expanded += 1
+
+            for val in order_values(var, assignment, cur_doms):
+                if not self.is_locally_consistent(var, val, assignment):
+                    continue
+                assignment[var] = val
+                next_doms = {k: list(v) for k, v in cur_doms.items()}
+                next_doms[var] = [val]
+
+                consistent = True
+                if use_mac:
+                    arcs = [(nb, var) for nb in self.neighbors[var] if nb not in assignment]
+                    consistent, _, _ = self.ac3(next_doms, initial_queue=arcs, record_trace=False)
+
+                if consistent:
+                    res = search(assignment, next_doms)
+                    if res is not None:
+                        return res
+
+                del assignment[var]
+                backtracks += 1
+
+            return None
+
+        sol = search({}, domains)
+        return {
+            "satisfiable": sol is not None,
+            "solution": sol,
+            "nodes_expanded": nodes_expanded,
+            "backtracks": backtracks,
+            "ac3_initial_pruned": pre_pruned,
+            "initial_domain_sum": initial_total_vals,
+            "post_ac3_domain_sum": post_ac3_vals,
+            "trace": trace,
+        }
+
+
+# ======================== Built-in Benchmark CSP Builders ========================
+
+SUDOKU_HARD_GRID = (
+    "003020600"
+    "900305001"
+    "001806400"
+    "008102900"
+    "700000008"
+    "006708200"
+    "002609500"
+    "800203009"
+    "005010300"
+)
+
+SUDOKU_EXPERT_GRID = (
+    "800000000"
+    "003600000"
+    "070090200"
+    "050007000"
+    "000045700"
+    "000100030"
+    "001000068"
+    "008500010"
+    "090000400"
+)
+
+
+def build_sudoku_csp(grid_str: str = SUDOKU_HARD_GRID, pid: str = "sudoku_classic", title: str = "9x9 数独约束传播与回溯") -> CSP:
+    cleaned = [ch for ch in grid_str if ch in "0123456789."]
+    if len(cleaned) != 81:
+        raise ValueError("数独盘面必须包含 81 个格子")
+    vars_list: List[str] = []
+    domains: Dict[str, List[int]] = {}
+    for r in range(9):
+        for c in range(9):
+            vid = f"R{r+1}C{c+1}"
+            vars_list.append(vid)
+            ch = cleaned[r * 9 + c]
+            if ch in "123456789":
+                domains[vid] = [int(ch)]
+            else:
+                domains[vid] = list(range(1, 10))
+
+    csp = CSP(pid, title, vars_list, domains)
+    # 行、列、3x3 宫两两不等约束
+    for i in range(81):
+        r1, c1 = divmod(i, 9)
+        for j in range(i + 1, 81):
+            r2, c2 = divmod(j, 9)
+            if r1 == r2 or c1 == c2 or (r1 // 3 == r2 // 3 and c1 // 3 == c2 // 3):
+                csp.add_not_equal(vars_list[i], vars_list[j])
+    return csp
+
+
+def build_china_map_csp() -> CSP:
+    provinces = ["陕西", "山西", "河南", "湖北", "安徽", "江西", "湖南", "重庆", "四川", "贵州"]
+    colors = ["赭红", "青绿", "靛蓝", "藤黄"]
+    csp = CSP("china_central_coloring", "中国十省区邻接地图四着色 CSP", provinces, {p: colors for p in provinces})
+    borders = [
+        ("陕西", "山西"), ("陕西", "河南"), ("陕西", "湖北"), ("陕西", "重庆"), ("陕西", "四川"),
+        ("山西", "河南"),
+        ("河南", "湖北"), ("河南", "安徽"),
+        ("湖北", "安徽"), ("湖北", "江西"), ("湖北", "湖南"), ("湖北", "重庆"),
+        ("安徽", "江西"),
+        ("江西", "湖南"),
+        ("湖南", "重庆"), ("湖南", "贵州"),
+        ("重庆", "四川"), ("重庆", "贵州"),
+        ("四川", "贵州"),
+    ]
+    for u, v in borders:
+        csp.add_not_equal(u, v)
+    return csp
+
+
+def build_n_queens_csp(n: int = 8) -> CSP:
+    vars_list = [f"Q{r+1}" for r in range(n)]
+    domains = {v: list(range(1, n + 1)) for v in vars_list}
+    csp = CSP(f"n_queens_{n}", f"{n} 皇后对角线与列互斥 CSP", vars_list, domains)
+    for r1 in range(n):
+        for r2 in range(r1 + 1, n):
+            diff = r2 - r1
+            csp.add_constraint(
+                vars_list[r1],
+                vars_list[r2],
+                lambda c1, c2, d=diff: c1 != c2 and abs(int(c1) - int(c2)) != d,  # type: ignore[arg-type]
+                lambda c2, c1, d=diff: c1 != c2 and abs(int(c1) - int(c2)) != d,  # type: ignore[arg-type]
+            )
+    return csp
+
+
+def build_exam_schedule_csp() -> CSP:
+    courses = ["编译原理", "人工智能", "操作系统", "分布式系统", "离散数学", "计算机网络", "数据库内核", "形式化方法"]
+    slots = ["周一上午", "周一下午", "周二上午", "周二下午"]
+    domains = {c: list(slots) for c in courses}
+    # 教师/实验室硬性时段限制
+    domains["编译原理"] = ["周一上午", "周二上午"]
+    domains["操作系统"] = ["周一上午", "周一下午"]
+    csp = CSP("exam_timetabling", "高校 8 门核心专业课无冲突排考 CSP", courses, domains)
+    conflicts = [
+        ("编译原理", "人工智能"), ("编译原理", "操作系统"), ("编译原理", "形式化方法"),
+        ("人工智能", "离散数学"), ("人工智能", "形式化方法"),
+        ("操作系统", "分布式系统"), ("操作系统", "计算机网络"), ("操作系统", "数据库内核"),
+        ("分布式系统", "计算机网络"), ("分布式系统", "数据库内核"),
+        ("离散数学", "形式化方法"), ("计算机网络", "数据库内核"),
+    ]
+    for u, v in conflicts:
+        csp.add_not_equal(u, v)
+    return csp
+
+
+BUILTIN_CSPS: Dict[str, Callable[[], CSP]] = {
+    "sudoku_classic": lambda: build_sudoku_csp(SUDOKU_HARD_GRID, "sudoku_classic", "经典 9x9 数独 (AC-3 直接收敛验证)"),
+    "sudoku_hard": lambda: build_sudoku_csp(SUDOKU_EXPERT_GRID, "sudoku_hard", "高难 9x9 数独 (MRV + MAC 深度剪枝)"),
+    "china_central_coloring": build_china_map_csp,
+    "exam_timetabling": build_exam_schedule_csp,
+    "n_queens_8": lambda: build_n_queens_csp(8),
+}
+
+
+def main(argv: Optional[Sequence[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description="SOLCAT 有限域约束满足 (CSP) AC-3 与 MRV+MAC 求解器")
+    parser.add_argument("--easter", action="store_true", help="显示 SOLCAT 隐藏署名卡")
+    parser.add_argument("--list", action="store_true", help="列出内置 CSP 基准问题")
+    parser.add_argument("--problem", default="sudoku_hard", help="内置问题 ID")
+    parser.add_argument("--compare", action="store_true", help="对拍朴素回溯 vs MRV+LCV+MAC 节点展开数")
+    parser.add_argument("--json", action="store_true", help="输出 JSON")
+    args = parser.parse_args(argv)
+
+    if args.easter:
+        print(SOLCAT_ASCII)
+        print("  SOLCAT EASTER EGG PROTOCOL :: 先用弧相容剪去一切不可能，再让最小剩余值指引唯一的出路。")
+        return 0
+
+    if args.list:
+        for pid, fn in BUILTIN_CSPS.items():
+            inst = fn()
+            arcs = sum(len(nbs) for nbs in inst.neighbors.values())
+            print(f"{pid:24s} | 变量={len(inst.variables):2d} 有向弧={arcs:4d} | {inst.name}")
+        return 0
+
+    csp = BUILTIN_CSPS[args.problem]()
+    smart = csp.solve(use_ac3_preprocess=True, use_mrv=True, use_lcv=True, use_mac=True)
+    payload: Dict[str, object] = {"problem": csp.id, "name": csp.name, "mrv_mac": smart}
+
+    if args.compare:
+        naive = csp.solve(use_ac3_preprocess=False, use_mrv=False, use_lcv=False, use_mac=False, node_budget=25000)
+        payload["naive_backtracking"] = {
+            "satisfiable": naive["satisfiable"],
+            "nodes_expanded": naive["nodes_expanded"],
+            "backtracks": naive["backtracks"],
+        }
+
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+    else:
+        print(f"=== {csp.name} ===")
+        print(
+            f"MRV+LCV+MAC: 可满足={smart['satisfiable']} | AC-3 预剪除候选值={smart['ac3_initial_pruned']} "
+            f"({smart['initial_domain_sum']} -> {smart['post_ac3_domain_sum']}) | 展开节点={smart['nodes_expanded']} | 回溯={smart['backtracks']}"
+        )
+        if args.compare and "naive_backtracking" in payload:
+            nb = payload["naive_backtracking"]  # type: ignore[assignment]
+            print(f"朴素顺序回溯: 展开节点={nb['nodes_expanded']} | 回溯={nb['backtracks']}")  # type: ignore[index]
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

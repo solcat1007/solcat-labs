@@ -1,1 +1,74 @@
-IyBTT0xDQVQgRXhwZXJ0IE1DUCBTZXJ2ZXIg4oCUIOS6p+eUn+W8j+aOqOeQhuW8leaTjumbtuS+nei1liBNQ1Ag5pyN5Yqh56uvCgpbIVtDSV0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LWV4cGVydC1tY3AvYWN0aW9ucy93b3JrZmxvd3MvY2kueW1sL2JhZGdlLnN2ZyldKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L3NvbGNhdC1leHBlcnQtbWNwL2FjdGlvbnMvd29ya2Zsb3dzL2NpLnltbCkKIVtNQ1BdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvTUNQLUpTT04tLVJQQyUyMDIuMC1iNDUzMDkpCiFbUHl0aG9uXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL3B5dGhvbi0zLjklMkItMzc3NkFCP2xvZ289cHl0aG9uJmxvZ29Db2xvcj13aGl0ZSkKIVtaZXJvIERlcGVuZGVuY2llc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9kZXBlbmRlbmNpZXMtemVyby1zdWNjZXNzKQohW0xpY2Vuc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvbGljZW5zZS1NSVQtZ3JlZW4pCgo+ICoq6K6p5aSn5qih5Z6L6LSf6LSj55CG6Kej6Ieq54S26K+t6KiA77yM6K6p56ym5Y+35o6o55CG5py66LSf6LSj5Lil5a+G5ryU57uO5LiO572u5L+h5bqm5ZCI5oiQ44CCKioKCmBzb2xjYXQtZXhwZXJ0LW1jcGAg5piv5LiA5LiqKirpm7bnrKzkuInmlrnov5DooYzml7bkvp3otZYqKueahCBNb2RlbCBDb250ZXh0IFByb3RvY29sIChgc3RkaW9gIEpTT04tUlBDIDIuMCkg5pyN5Yqh56uv5LiOIEFnZW50IFNraWxs44CC5a6D5bCGIFNPTENBVCDkuqfnlJ/lvI/kuJPlrrbns7vnu5/lhoXmoLjvvIjmraPlkJHpk77jgIHlj43lkJHpk74gREZT44CBTVlDSU4g56Gu5a6a5oCn5Zug5a2Q5Luj5pWw44CB5Zug5p6c6Kej6YeK6L+96Liq77yJ5LiOIGBzb2xjYXQta2ItYXVkaXRgIDcg6aG55b2i5byP5YyW6Z2Z5oCB5LiA6Ie05oCn6aqM6K+B55u05o6l5oyC6L2957uZICoqQ2xhdWRlIENvZGXjgIFDdXJzb3LjgIFBbnRpZ3Jhdml0eSoqIOetiSBBSSBBZ2VudO+8jOWPr+ebtOaOpeWKoOi9vSBTT0xDQVQg55Sf5oCB5Lit5YWo6YOoIDM0KyDkuKogYGtiLmpzb25gIOmihuWfn+inhOWImeW6k+OAggoKIyMg5Li65LuA5LmI6ZyA6KaB56ym5Y+35o6o55CGIE1DUAoK5aSn6K+t6KiA5qih5Z6L5Zyo6Z2i5a+5IDIw4oCTMzAg5p2h5a2Y5Zyo5aSa57qn5L6d6LWW44CB5LyY5YWI57qn5Yay56qB5raI6Kej5LiOIE1ZQ0lOIOaVsOWAvOehruWumuaAp+WboOWtkOWQiOaIkO+8iCRDRl8xICsgQ0ZfMigxIC0gQ0ZfMSkk77yJ55qE5Lil5qC85Lia5Yqh6KeE5YiZ5pe277yM5p6B5piT5ryP566X5YmN5o+Q5oiW5o2P6YCg5pWw5YC844CC6YCa6L+H5pysIE1DUCDmnI3liqHvvIxBZ2VudCDlj6rpnIDmiornlKjmiLfoh6rnhLbor63oqIDmj5Dlj5bkuLrnu5PmnoTljJbkuovlrp7lrZflhbjvvIzljbPlj6/osIPnlKjnoa7lrprmgKfmjqjnkIblvJXmk47ojrflvpcqKjEwMCUg5Y+v5aSN546w44CB5bim6YCQ5q2l6Kem5Y+R6L2o6L+555qE5o6o55CG57uT5p6cKirjgIIKCiMjIOaatOmcsueahCA1IOS4qiBNQ1Ag5bel5YW3Cgp8IOW3peWFt+WQjSB8IOiBjOi0oyB8CnwgOi0tLSB8IDotLS0gfAp8IGBsaXN0X2tub3dsZWRnZV9iYXNlc2AgfCDliJflh7rlhoXnva7lj4ogYFNPTENBVF9LQl9ESVJgIOWklumDqOebruW9leS4i+eahOWFqOmDqCBga2IuanNvbmAg5Y+K5YW26L6T5YWl5LqL5a6e6ZSu44CB6KeE5YiZ5pWwIHwKfCBgZm9yd2FyZF9pbmZlcmAgfCDmiafooYzmraPlkJHpk77mlbDmja7pqbHliqjmjqjnkIbkuI4gTVlDSU4g572u5L+h5bqm5ZCI5oiQ77yI5pSv5oyBIGBwcmlvcml0eWAgLyBgc3BlY2lmaWNpdHlgIC8gYHJlY2VuY3lgIOa2iOino++8iSB8CnwgYGJhY2t3YXJkX3Byb3ZlYCB8IOaJp+ihjOW4pueOr+S/neaKpOeahOWPjeWQkemTvuebruagh+ivgeaYju+8jOWIpOaWree7meWumuS6i+WunumbhuiDveWQpuaOqOWHuuebruagh+WBh+iuviB8CnwgYGV4cGxhaW5fY29uY2x1c2lvbmAgfCDmn6Xor6Lmn5DkuKrnu5PorrrplK7kuLrkvZXmiJDnq4vvvIhgd2h5YO+8ieS7peWPiuafkOadoeinhOWImeWmguS9leinpuWPke+8iGBob3dg77yJIHwKfCBgYXVkaXRfa25vd2xlZGdlX2Jhc2VgIHwg5a+55Lu75oSPIGBrYi5qc29uYCDmiJblhoXogZTop4TliJkgSlNPTiDmiafooYwgNyDpobnpnZnmgIHlrqHorqHvvIjlvqrnjq/kvp3otZbnjq/jgIHnn5vnm77mrbvop4TliJnjgIFDRiDotornlYznrYnvvIkgfAoKIyMg5b+r6YCf5o6l5YWlCgojIyMgMS4g5a6J6KOFCgpgYGBiYXNoCmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vc29sY2F0MTAwNy9zb2xjYXQtZXhwZXJ0LW1jcC5naXQKY2Qgc29sY2F0LWV4cGVydC1tY3AKcGlwIGluc3RhbGwgLWUgLgpgYGAKCiMjIyAyLiDphY3nva7liLAgQ2xhdWRlIENvZGUgLyBDdXJzb3IgLyBEZXNrdG9wIChgLm1jcC5qc29uYCkKCmBgYGpzb24KewogICJtY3BTZXJ2ZXJzIjogewogICAgInNvbGNhdC1leHBlcnQiOiB7CiAgICAgICJjb21tYW5kIjogInNvbGNhdC1leHBlcnQtbWNwIiwKICAgICAgImVudiI6IHsKICAgICAgICAiU09MQ0FUX0tCX0RJUiI6ICIvcGF0aC90by95b3VyL2tiLWZvbGRlciIKICAgICAgfQogICAgfQogIH0KfQpgYGAKCiMjIyAzLiDmnKzlnLDpqozor4HkuI7ljZXlhYPmtYvor5UKCmBgYGJhc2gKIyDmn6XnnIvlt6XlhbcgSlNPTiBTY2hlbWEKc29sY2F0LWV4cGVydC1tY3AgLS1saXN0LXRvb2xzCgojIOi/kOihjOWMheWQq+ecn+WuniBzdGRpbyDlrZDov5vnqIsgSlNPTi1SUEMg5o+h5omL55qE56uv5Yiw56uv5rWL6K+VCnB5dGhvbjMgLW0gdW5pdHRlc3QgZGlzY292ZXIgLXMgdGVzdHMgLXAgInRlc3RfKi5weSIgLXYKCiMg6ZqQ6JeP572y5ZCN5b2p6JuLCnNvbGNhdC1leHBlcnQtbWNwIC0tZWFzdGVyCmBgYAoKIyMg5aeK5aa56aG555uuCgotICoqW2V4cGVydC1zeXN0ZW1dKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L2V4cGVydC1zeXN0ZW0pKiog4oCUIFNPTENBVCBQeXRob24g5o6o55CG5byV5pOO5YaF5qC4Ci0gKipbZXhwZXJ0LXN0dWRpb10oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvZXhwZXJ0LXN0dWRpbykqKiDigJQg5rWP6KeI5Zmo56uv5LiT5a6257O757uf5Y+v6KeG5YyW5bel5L2c5Y+wIElERQotICoqW3NvbGNhdC1rYi1hdWRpdF0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LWtiLWF1ZGl0KSoqIOKAlCDkuqfnlJ/lvI/nn6Xor4blupPpnZnmgIHkuIDoh7TmgKflrqHorqHlmagKLSAqKltTT0xDQVQg5o6o55CG5bel5Z2K5oC76Zeo5oi3XShodHRwczovL3NvbGNhdDEwMDcuZ2l0aHViLmlvLykqKiDigJQg5YWo6YOo5YWs5byA5L2c5ZOB5Zyo57q/5oC76KeICgojIyDorrjlj6/ljY/orq4KCk1JVCDCqSAyMDI2IFNPTENBVCAoYHNvbGNhdDEwMDdgKQo=
+# SOLCAT Expert MCP Server — 产生式推理引擎零依赖 MCP 服务端
+
+[![CI](https://github.com/solcat1007/solcat-expert-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-expert-mcp/actions/workflows/ci.yml)
+![MCP](https://img.shields.io/badge/MCP-JSON--RPC%202.0-b45309)
+![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **让大模型负责理解自然语言，让符号推理机负责严密演绎与置信度合成。**
+
+`solcat-expert-mcp` 是一个**零第三方运行时依赖**的 Model Context Protocol (`stdio` JSON-RPC 2.0) 服务端与 Agent Skill。它将 SOLCAT 产生式专家系统内核（正向链、反向链 DFS、MYCIN 确定性因子代数、因果解释追踪）与 `solcat-kb-audit` 7 项形式化静态一致性验证直接挂载给 **Claude Code、Cursor、Antigravity** 等 AI Agent，可直接加载 SOLCAT 生态中全部 34+ 个 `kb.json` 领域规则库。
+
+## 为什么需要符号推理 MCP
+
+大语言模型在面对 20–30 条存在多级依赖、优先级冲突消解与 MYCIN 数值确定性因子合成（$CF_1 + CF_2(1 - CF_1)$）的严格业务规则时，极易漏算前提或捏造数值。通过本 MCP 服务，Agent 只需把用户自然语言提取为结构化事实字典，即可调用确定性推理引擎获得**100% 可复现、带逐步触发轨迹的推理结果**。
+
+## 暴露的 5 个 MCP 工具
+
+| 工具名 | 职责 |
+| :--- | :--- |
+| `list_knowledge_bases` | 列出内置及 `SOLCAT_KB_DIR` 外部目录下的全部 `kb.json` 及其输入事实键、规则数 |
+| `forward_infer` | 执行正向链数据驱动推理与 MYCIN 置信度合成（支持 `priority` / `specificity` / `recency` 消解） |
+| `backward_prove` | 执行带环保护的反向链目标证明，判断给定事实集能否推出目标假设 |
+| `explain_conclusion` | 查询某个结论键为何成立（`why`）以及某条规则如何触发（`how`） |
+| `audit_knowledge_base` | 对任意 `kb.json` 或内联规则 JSON 执行 7 项静态审计（循环依赖环、矛盾死规则、CF 越界等） |
+
+## 快速接入
+
+### 1. 安装
+
+```bash
+git clone https://github.com/solcat1007/solcat-expert-mcp.git
+cd solcat-expert-mcp
+pip install -e .
+```
+
+### 2. 配置到 Claude Code / Cursor / Desktop (`.mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "solcat-expert": {
+      "command": "solcat-expert-mcp",
+      "env": {
+        "SOLCAT_KB_DIR": "/path/to/your/kb-folder"
+      }
+    }
+  }
+}
+```
+
+### 3. 本地验证与单元测试
+
+```bash
+# 查看工具 JSON Schema
+solcat-expert-mcp --list-tools
+
+# 运行包含真实 stdio 子进程 JSON-RPC 握手的端到端测试
+python3 -m unittest discover -s tests -p "test_*.py" -v
+
+# 隐藏署名彩蛋
+solcat-expert-mcp --easter
+```
+
+## 姊妹项目
+
+- **[expert-system](https://github.com/solcat1007/expert-system)** — SOLCAT Python 推理引擎内核
+- **[expert-studio](https://github.com/solcat1007/expert-studio)** — 浏览器端专家系统可视化工作台 IDE
+- **[solcat-kb-audit](https://github.com/solcat1007/solcat-kb-audit)** — 产生式知识库静态一致性审计器
+- **[SOLCAT 推理工坊总门户](https://solcat1007.github.io/)** — 全部公开作品在线总览
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

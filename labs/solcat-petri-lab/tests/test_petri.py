@@ -1,1 +1,73 @@
-aW1wb3J0IHVuaXR0ZXN0Cgpmcm9tIHBldHJpX2VuZ2luZSBpbXBvcnQgQlVJTFRJTl9NT0RFTFMsIFBldHJpTmV0LCBtYWluCgoKY2xhc3MgVGVzdFBldHJpVmVyaWZpZXIodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3RfZGluaW5nX3BoaWxvc29waGVyc19zeW1tZXRyeV9kZWFkbG9ja19jb3VudGVyZXhhbXBsZShzZWxmKToKICAgICAgICBuZXQgPSBQZXRyaU5ldChCVUlMVElOX01PREVMU1siZGluaW5nX3BoaWxvc29waGVyc19kZWFkbG9jayJdKQogICAgICAgIHJlcCA9IG5ldC52ZXJpZnkoKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVwWyJkZWFkbG9ja19mcmVlIl0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXBbImRlYWRsb2NrX2NvdW50Il0sIDEpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4ocmVwWyJmaXJzdF9kZWFkbG9ja190cmFjZSJdKSwgMykKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVwWyJpbnZhcmlhbnRzX2hvbGQiXSkKCiAgICAgICAgIyBSZXBsYXkgY291bnRlcmV4YW1wbGUgdHJhY2UgZnJvbSBNXzAgYW5kIGNvbmZpcm0gdGVybWluYWwgbWFya2luZyBoYXMgMCBlbmFibGVkIHRyYW5zaXRpb25zCiAgICAgICAgbSA9IG5ldC5pbml0aWFsX21hcmtpbmcKICAgICAgICBmb3IgdGlkIGluIHJlcFsiZmlyc3RfZGVhZGxvY2tfdHJhY2UiXToKICAgICAgICAgICAgbSA9IG5ldC5maXJlKG0sIHRpZCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG5ldC5lbmFibGVkX3RyYW5zaXRpb25zKG0pLCBbXSkKCiAgICBkZWYgdGVzdF9kaW5pbmdfcGhpbG9zb3BoZXJzX3Jlc291cmNlX2hpZXJhcmNoeV9pc19kZWFkbG9ja19mcmVlKHNlbGYpOgogICAgICAgIG5ldCA9IFBldHJpTmV0KEJVSUxUSU5fTU9ERUxTWyJkaW5pbmdfcGhpbG9zb3BoZXJzX2ZpeGVkIl0pCiAgICAgICAgcmVwID0gbmV0LnZlcmlmeSgpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJlcFsiZGVhZGxvY2tfZnJlZSJdKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVwWyJkZWFkbG9ja19jb3VudCJdLCAwKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShyZXBbImFsbF90cmFuc2l0aW9uc19xdWFzaV9saXZlIl0pCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJlcFsiaW52YXJpYW50c19ob2xkIl0pCgogICAgZGVmIHRlc3RfYm91bmRlZF9wcm9kdWNlcl9jb25zdW1lcl9tdXR1YWxfZXhjbHVzaW9uX2FuZF9ib3VuZHMoc2VsZik6CiAgICAgICAgbmV0ID0gUGV0cmlOZXQoQlVJTFRJTl9NT0RFTFNbImJvdW5kZWRfcHJvZHVjZXJfY29uc3VtZXIiXSkKICAgICAgICByZXAgPSBuZXQudmVyaWZ5KCkKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVwWyJkZWFkbG9ja19mcmVlIl0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXBbImtfYm91bmQiXSwgMykKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlcFsicGxhY2VfYm91bmRzIl1bIk11dGV4Il0sIDEpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXBbInBsYWNlX2JvdW5kcyJdWyJQcm9kV3JpdGluZyJdLCAxKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVwWyJwbGFjZV9ib3VuZHMiXVsiQ29uc1JlYWRpbmciXSwgMSkKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVwWyJpbnZhcmlhbnRzX2hvbGQiXSkKCiAgICBkZWYgdGVzdF9pbmhpYml0b3JfYXJjX3plcm9fdGVzdF9zZW1hbnRpY3Moc2VsZik6CiAgICAgICAgc3BlYyA9IHsKICAgICAgICAgICAgImlkIjogImluaGliaXRvcl9wcmlvcml0eSIsCiAgICAgICAgICAgICJuYW1lIjogIuaKkeWItuW8p+mrmOS8mOaKouWNoOa1i+ivlSIsCiAgICAgICAgICAgICJwbGFjZXMiOiBbCiAgICAgICAgICAgICAgICB7ImlkIjogIkhpZ2hRIiwgInRva2VucyI6IDF9LAogICAgICAgICAgICAgICAgeyJpZCI6ICJMb3dRIiwgInRva2VucyI6IDF9LAogICAgICAgICAgICAgICAgeyJpZCI6ICJEb25lIiwgInRva2VucyI6IDB9LAogICAgICAgICAgICBdLAogICAgICAgICAgICAidHJhbnNpdGlvbnMiOiBbCiAgICAgICAgICAgICAgICB7ImlkIjogIlJ1bkhpZ2gifSwKICAgICAgICAgICAgICAgIHsiaWQiOiAiUnVuTG93In0sCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJhcmNzIjogWwogICAgICAgICAgICAgICAgeyJmcm9tIjogIkhpZ2hRIiwgInRvIjogIlJ1bkhpZ2gifSwKICAgICAgICAgICAgICAgIHsiZnJvbSI6ICJSdW5IaWdoIiwgInRvIjogIkRvbmUifSwKICAgICAgICAgICAgICAgIHsiZnJvbSI6ICJMb3dRIiwgInRvIjogIlJ1bkxvdyJ9LAogICAgICAgICAgICAgICAgeyJmcm9tIjogIkhpZ2hRIiwgInRvIjogIlJ1bkxvdyIsICJ0eXBlIjogImluaGliaXRvciJ9LAogICAgICAgICAgICAgICAgeyJmcm9tIjogIlJ1bkxvdyIsICJ0byI6ICJEb25lIn0sCiAgICAgICAgICAgIF0sCiAgICAgICAgfQogICAgICAgIG5ldCA9IFBldHJpTmV0KHNwZWMpCiAgICAgICAgIyBXaGlsZSBIaWdoUSA+IDAsIFJ1bkxvdyBNVVNUIGJlIGJsb2NrZWQgYnkgaW5oaWJpdG9yIGFyYwogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobmV0LmVuYWJsZWRfdHJhbnNpdGlvbnMobmV0LmluaXRpYWxfbWFya2luZyksIFsiUnVuSGlnaCJdKQogICAgICAgIG0xID0gbmV0LmZpcmUobmV0LmluaXRpYWxfbWFya2luZywgIlJ1bkhpZ2giKQogICAgICAgICMgT25jZSBIaWdoUSA9PSAwLCBSdW5Mb3cgYmVjb21lcyBlbmFibGVkCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChuZXQuZW5hYmxlZF90cmFuc2l0aW9ucyhtMSksIFsiUnVuTG93Il0pCgogICAgZGVmIHRlc3RfY2xpX2Vhc3Rlcl9hbmRfbGlzdChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1haW4oWyItLWVhc3RlciJdKSwgMCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1haW4oWyItLWxpc3QiXSksIDApCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+import unittest
+
+from petri_engine import BUILTIN_MODELS, PetriNet, main
+
+
+class TestPetriVerifier(unittest.TestCase):
+    def test_dining_philosophers_symmetry_deadlock_counterexample(self):
+        net = PetriNet(BUILTIN_MODELS["dining_philosophers_deadlock"])
+        rep = net.verify()
+        self.assertFalse(rep["deadlock_free"])
+        self.assertEqual(rep["deadlock_count"], 1)
+        self.assertEqual(len(rep["first_deadlock_trace"]), 3)
+        self.assertTrue(rep["invariants_hold"])
+
+        # Replay counterexample trace from M_0 and confirm terminal marking has 0 enabled transitions
+        m = net.initial_marking
+        for tid in rep["first_deadlock_trace"]:
+            m = net.fire(m, tid)
+        self.assertEqual(net.enabled_transitions(m), [])
+
+    def test_dining_philosophers_resource_hierarchy_is_deadlock_free(self):
+        net = PetriNet(BUILTIN_MODELS["dining_philosophers_fixed"])
+        rep = net.verify()
+        self.assertTrue(rep["deadlock_free"])
+        self.assertEqual(rep["deadlock_count"], 0)
+        self.assertTrue(rep["all_transitions_quasi_live"])
+        self.assertTrue(rep["invariants_hold"])
+
+    def test_bounded_producer_consumer_mutual_exclusion_and_bounds(self):
+        net = PetriNet(BUILTIN_MODELS["bounded_producer_consumer"])
+        rep = net.verify()
+        self.assertTrue(rep["deadlock_free"])
+        self.assertEqual(rep["k_bound"], 3)
+        self.assertEqual(rep["place_bounds"]["Mutex"], 1)
+        self.assertEqual(rep["place_bounds"]["ProdWriting"], 1)
+        self.assertEqual(rep["place_bounds"]["ConsReading"], 1)
+        self.assertTrue(rep["invariants_hold"])
+
+    def test_inhibitor_arc_zero_test_semantics(self):
+        spec = {
+            "id": "inhibitor_priority",
+            "name": "抑制弧高优抢占测试",
+            "places": [
+                {"id": "HighQ", "tokens": 1},
+                {"id": "LowQ", "tokens": 1},
+                {"id": "Done", "tokens": 0},
+            ],
+            "transitions": [
+                {"id": "RunHigh"},
+                {"id": "RunLow"},
+            ],
+            "arcs": [
+                {"from": "HighQ", "to": "RunHigh"},
+                {"from": "RunHigh", "to": "Done"},
+                {"from": "LowQ", "to": "RunLow"},
+                {"from": "HighQ", "to": "RunLow", "type": "inhibitor"},
+                {"from": "RunLow", "to": "Done"},
+            ],
+        }
+        net = PetriNet(spec)
+        # While HighQ > 0, RunLow MUST be blocked by inhibitor arc
+        self.assertEqual(net.enabled_transitions(net.initial_marking), ["RunHigh"])
+        m1 = net.fire(net.initial_marking, "RunHigh")
+        # Once HighQ == 0, RunLow becomes enabled
+        self.assertEqual(net.enabled_transitions(m1), ["RunLow"])
+
+    def test_cli_easter_and_list(self):
+        self.assertEqual(main(["--easter"]), 0)
+        self.assertEqual(main(["--list"]), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,1 +1,439 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIKU09MQ0FUIEtCIEF1ZGl0IOKAlCDkuqfnlJ/lvI/nn6Xor4blupPpnZnmgIHkuIDoh7TmgKflrqHorqHlmagKPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQrpm7bkvp3otZbpnZnmgIHliIbmnpAgU09MQ0FUIOS4k+Wutuezu+e7n+efpeivhuW6kyAoa2IuanNvbinvvIzmiafooYwgNyDpobnlvaLlvI/ljJbkuIDoh7TmgKfmo4Dmn6XvvJoKICAxLiBEVVBfUlVMRV9JRCAgICAgICAgICAgIOmHjeWkjeinhOWImSBJRAogIDIuIEVNUFRZX1JVTEUgICAgICAgICAgICAg56m65YmN5o+Q5oiW56m65Yqo5L2c6KeE5YiZCiAgMy4gQ0ZfT1VUX09GX1JBTkdFICAgICAgICDop4TliJnmiJbliqjkvZwgQ0Yg6LaK55WMIC8g6Zu25by65bqm5aSx5pWICiAgNC4gQ09OVFJBRElDVE9SWV9QUkVNSVNFICDljZXmnaHop4TliJnlhoXpg6jmnaHku7boh6rnm7jnn5vnm77vvIjmsLjkuI3lj6/op6blj5Hmrbvop4TliJnvvIkKICA1LiBSVUxFX0NZQ0xFICAgICAgICAgICAgIOinhOWImS3kuovlrp7kvp3otZbmnInlkJHlm77lrZjlnKjlvqrnjq/mjqjlr7znjq8KICA2LiBTSEFET1dFRF9SVUxFICAgICAgICAgIOWujOWFqOWQjOWJjeaPkOeahOmHjeWkjeaWreiogOaIluWQjOS8mOWFiOe6p+atp+S5ieWGsueqgQogIDcuIFVOQ09OU1VNRURfRkFDVCAgICAgICAg6Z2e57uI56uv5Lit6Ze057uT6K665pyq6KKr5Lu75L2V5LiL5ri46KeE5YiZ5raI6LS5CgrmlK/mjIHovpPlh7rmoLzlvI/vvJp0ZXh0IC8ganNvbiAvIG1hcmtkb3duIC8gbWVybWFpZAoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBzeXMKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgZGVmYXVsdGRpY3QKZnJvbSBkYXRhY2xhc3NlcyBpbXBvcnQgZGF0YWNsYXNzLCBhc2RpY3QKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBBbnksIERpY3QsIExpc3QsIE9wdGlvbmFsLCBTZXQsIFR1cGxlCgpFR0dfQkFOTkVSID0gciIiIgogIF9fX18gICBfX18gIF8gICAgIF9fX18gICAgXyAgX19fX18gICBfICBfX19fXwogLyBfX198IC8gXyBcfCB8ICAgLyBfX198ICAvIFx8XyAgIF98IHwgfC8gLyBfXyApCiBcX19fIFx8IHwgfCB8IHwgIHwgfCAgICAgLyBfIFwgfCB8ICAgfCAnIC98ICBfIFwKICBfX18pIHwgfF98IHwgfF9ffCB8X19fIC8gX19fIFx8IHwgICB8IC4gXHwgfF8pIHwKIHxfX19fLyBcX19fL3xfX19fX1xfX19fL18vICAgXF9cX3wgICB8X3xcX1xfX19fLwogICBTT0xDQVQgS0IgQVVESVQgdjEuMCDCtyDkuqfnlJ/lvI/op4TliJnpnZnmgIHpqozor4HlmagKICAgIuacque7j+agoemqjOeahOefpeivhuW6k++8jOWPquaYr+eMnOaDs+eahOWghuegjOOAgiIKIiIiCgpURVJNSU5BTF9QUkVGSVhFUyA9ICgKICAgICLlu7rorq4iLCAi5pWF6Zqc5Y6f5ZugIiwgIuiviuaWrSIsICLnu5PorroiLCAi5o6o6I2QIiwgIumjjumZqSIsICLmlrnmoYgiLCAi5a6a5oCnIiwgIuivhOS8sCIsICLmraXpqqQiLCAi5o+Q56S6IiwgIuetiee6pyIKKQoKCkBkYXRhY2xhc3MKY2xhc3MgRmluZGluZzoKICAgIHNldmVyaXR5OiBzdHIgICAgICAgIyAiRVJST1IiIHwgIldBUk4iIHwgIklORk8iCiAgICBjb2RlOiBzdHIKICAgIHJ1bGVfaWQ6IHN0cgogICAgbWVzc2FnZTogc3RyCgoKQGRhdGFjbGFzcwpjbGFzcyBBdWRpdFJlcG9ydDoKICAgIGtiX25hbWU6IHN0cgogICAgcnVsZV9jb3VudDogaW50CiAgICBpbnB1dF9mYWN0czogTGlzdFtzdHJdCiAgICBkZXJpdmVkX2ZhY3RzOiBMaXN0W3N0cl0KICAgIG1heF9jaGFpbl9kZXB0aDogaW50CiAgICBhdmdfY2Y6IGZsb2F0CiAgICBmaW5kaW5nczogTGlzdFtGaW5kaW5nXQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGVycm9yX2NvdW50KHNlbGYpIC0+IGludDoKICAgICAgICByZXR1cm4gc3VtKDEgZm9yIGYgaW4gc2VsZi5maW5kaW5ncyBpZiBmLnNldmVyaXR5ID09ICJFUlJPUiIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgd2Fybl9jb3VudChzZWxmKSAtPiBpbnQ6CiAgICAgICAgcmV0dXJuIHN1bSgxIGZvciBmIGluIHNlbGYuZmluZGluZ3MgaWYgZi5zZXZlcml0eSA9PSAiV0FSTiIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgcGFzc2VkKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYuZXJyb3JfY291bnQgPT0gMAoKCmRlZiBfaXNfdGVybWluYWxfa2V5KGtleTogc3RyLCBhY3Rpb25fdHlwZTogc3RyID0gImFzc2VydCIpIC0+IGJvb2w6CiAgICBpZiBhY3Rpb25fdHlwZSA9PSAicmVjb21tZW5kIjoKICAgICAgICByZXR1cm4gVHJ1ZQogICAgcmV0dXJuIGFueShrZXkuc3RhcnRzd2l0aChwKSBvciAoIjoiIGluIGtleSkgZm9yIHAgaW4gVEVSTUlOQUxfUFJFRklYRVMpCgoKZGVmIF9jaGVja19jb250cmFkaWN0b3J5X2NvbmRpdGlvbnMoY29uZGl0aW9uczogTGlzdFtEaWN0W3N0ciwgQW55XV0pIC0+IE9wdGlvbmFsW3N0cl06CiAgICAiIiLmo4DmtYvlkIzkuIDmnaHop4TliJnlhoXpg6jmmK/lkKblrZjlnKjmmI7mmL7kupLmlqXnmoTliY3mj5DmnaHku7bjgIIiIiIKICAgIGVxX3ZhbHM6IERpY3Rbc3RyLCBTZXRbc3RyXV0gPSBkZWZhdWx0ZGljdChzZXQpCiAgICBuZXFfdmFsczogRGljdFtzdHIsIFNldFtzdHJdXSA9IGRlZmF1bHRkaWN0KHNldCkKICAgIGxvd2VyX2JvdW5kczogRGljdFtzdHIsIExpc3RbVHVwbGVbZmxvYXQsIGJvb2xdXV0gPSBkZWZhdWx0ZGljdChsaXN0KSAgIyAodmFsLCBzdHJpY3QpCiAgICB1cHBlcl9ib3VuZHM6IERpY3Rbc3RyLCBMaXN0W1R1cGxlW2Zsb2F0LCBib29sXV1dID0gZGVmYXVsdGRpY3QobGlzdCkKCiAgICBmb3IgYyBpbiBjb25kaXRpb25zOgogICAgICAgIGtleSA9IHN0cihjLmdldCgia2V5IiwgIiIpKS5zdHJpcCgpCiAgICAgICAgb3AgPSBzdHIoYy5nZXQoIm9wIiwgIj09IikpLnN0cmlwKCkKICAgICAgICBuZWcgPSBib29sKGMuZ2V0KCJuZWdhdGUiLCBGYWxzZSkpCiAgICAgICAgdmFsID0gYy5nZXQoInZhbHVlIikKICAgICAgICBpZiBub3Qga2V5OgogICAgICAgICAgICBjb250aW51ZQoKICAgICAgICBlZmZfb3AgPSBvcAogICAgICAgIGlmIG5lZzoKICAgICAgICAgICAgaW52ZXJ0ID0geyI9PSI6ICIhPSIsICIhPSI6ICI9PSIsICI+IjogIjw9IiwgIj49IjogIjwiLCAiPCI6ICI+PSIsICI8PSI6ICI+In0KICAgICAgICAgICAgZWZmX29wID0gaW52ZXJ0LmdldChvcCwgZiIhe29wfSIpCgogICAgICAgIHN2YWwgPSBqc29uLmR1bXBzKHZhbCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBzb3J0X2tleXM9VHJ1ZSkKICAgICAgICBpZiBlZmZfb3AgPT0gIj09IjoKICAgICAgICAgICAgZXFfdmFsc1trZXldLmFkZChzdmFsKQogICAgICAgIGVsaWYgZWZmX29wID09ICIhPSI6CiAgICAgICAgICAgIG5lcV92YWxzW2tleV0uYWRkKHN2YWwpCgogICAgICAgIGlmIGlzaW5zdGFuY2UodmFsLCAoaW50LCBmbG9hdCkpIGFuZCBub3QgaXNpbnN0YW5jZSh2YWwsIGJvb2wpOgogICAgICAgICAgICBmdmFsID0gZmxvYXQodmFsKQogICAgICAgICAgICBpZiBlZmZfb3AgPT0gIj4iOgogICAgICAgICAgICAgICAgbG93ZXJfYm91bmRzW2tleV0uYXBwZW5kKChmdmFsLCBUcnVlKSkKICAgICAgICAgICAgZWxpZiBlZmZfb3AgPT0gIj49IjoKICAgICAgICAgICAgICAgIGxvd2VyX2JvdW5kc1trZXldLmFwcGVuZCgoZnZhbCwgRmFsc2UpKQogICAgICAgICAgICBlbGlmIGVmZl9vcCA9PSAiPCI6CiAgICAgICAgICAgICAgICB1cHBlcl9ib3VuZHNba2V5XS5hcHBlbmQoKGZ2YWwsIFRydWUpKQogICAgICAgICAgICBlbGlmIGVmZl9vcCA9PSAiPD0iOgogICAgICAgICAgICAgICAgdXBwZXJfYm91bmRzW2tleV0uYXBwZW5kKChmdmFsLCBGYWxzZSkpCiAgICAgICAgICAgIGVsaWYgZWZmX29wID09ICI9PSI6CiAgICAgICAgICAgICAgICBsb3dlcl9ib3VuZHNba2V5XS5hcHBlbmQoKGZ2YWwsIEZhbHNlKSkKICAgICAgICAgICAgICAgIHVwcGVyX2JvdW5kc1trZXldLmFwcGVuZCgoZnZhbCwgRmFsc2UpKQoKICAgIGZvciBrZXksIHZhbHMgaW4gZXFfdmFscy5pdGVtcygpOgogICAgICAgIGlmIGxlbih2YWxzKSA+IDE6CiAgICAgICAgICAgIHJldHVybiBmIuS6i+WunumUriAne2tleX0nIOWQjOaXtuimgeaxguetieS6juWkmuS4quS6kuaWpeWAvDoge3NvcnRlZCh2YWxzKX0iCiAgICAgICAgb25seSA9IG5leHQoaXRlcih2YWxzKSkKICAgICAgICBpZiBvbmx5IGluIG5lcV92YWxzLmdldChrZXksIHNldCgpKToKICAgICAgICAgICAgcmV0dXJuIGYi5LqL5a6e6ZSuICd7a2V5fScg5ZCM5pe26KaB5rGCID09IHtvbmx5fSDkuJQgIT0ge29ubHl9IgoKICAgIGZvciBrZXkgaW4gc2V0KGxvd2VyX2JvdW5kcy5rZXlzKCkpICYgc2V0KHVwcGVyX2JvdW5kcy5rZXlzKCkpOgogICAgICAgIG1heF9sbywgbG9fc3RyaWN0ID0gbWF4KGxvd2VyX2JvdW5kc1trZXldLCBrZXk9bGFtYmRhIHg6ICh4WzBdLCB4WzFdKSkKICAgICAgICBtaW5faGksIGhpX3N0cmljdCA9IG1pbih1cHBlcl9ib3VuZHNba2V5XSwga2V5PWxhbWJkYSB4OiAoeFswXSwgbm90IHhbMV0pKQogICAgICAgIGlmIG1heF9sbyA+IG1pbl9oaSBvciAobWF4X2xvID09IG1pbl9oaSBhbmQgKGxvX3N0cmljdCBvciBoaV9zdHJpY3QpKToKICAgICAgICAgICAgcmV0dXJuIGYi5LqL5a6e6ZSuICd7a2V5fScg5pWw5YC85Yy66Ze05Li656m66ZuG77yI5LiL55WMIHttYXhfbG99IOS4juS4iueVjCB7bWluX2hpfSDkupLmlqXvvIkiCgogICAgcmV0dXJuIE5vbmUKCgpkZWYgYXVkaXRfa2IoZGF0YTogRGljdFtzdHIsIEFueV0pIC0+IEF1ZGl0UmVwb3J0OgogICAga2JfbmFtZSA9IHN0cihkYXRhLmdldCgibmFtZSIsICLmnKrlkb3lkI3nn6Xor4blupMiKSkKICAgIHJ1bGVzID0gZGF0YS5nZXQoInJ1bGVzIiwgW10pCiAgICBpZiBub3QgaXNpbnN0YW5jZShydWxlcywgbGlzdCk6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigi55+l6K+G5bqTIEpTT04g5qC85byP6ZSZ6K+v77yaJ3J1bGVzJyDlv4XpobvkuLrmlbDnu4QiKQoKICAgIGZpbmRpbmdzOiBMaXN0W0ZpbmRpbmddID0gW10KICAgIHNlZW5faWRzOiBTZXRbc3RyXSA9IHNldCgpCiAgICBjb25kX2tleXNfYWxsOiBTZXRbc3RyXSA9IHNldCgpCiAgICBhY3Rfa2V5c19hbGw6IFNldFtzdHJdID0gc2V0KCkKICAgIG5vbl90ZXJtaW5hbF9wcm9kdWNlZDogRGljdFtzdHIsIExpc3Rbc3RyXV0gPSBkZWZhdWx0ZGljdChsaXN0KQoKICAgICMgUnVsZSBkZXBlbmRlbmN5IGdyYXBoOiBwcm9kdWNlcnNfb2ZbZmFjdF9rZXldIC0+IFtydWxlX2lkXSwgY29uc3VtZXJzX29mW2ZhY3Rfa2V5XSAtPiBbcnVsZV9pZF0KICAgIHByb2R1Y2Vyc19vZjogRGljdFtzdHIsIExpc3Rbc3RyXV0gPSBkZWZhdWx0ZGljdChsaXN0KQogICAgcnVsZV9jb25kX2tleXM6IERpY3Rbc3RyLCBTZXRbc3RyXV0gPSB7fQogICAgcHJlbWlzZV9zaWduYXR1cmVzOiBEaWN0W1R1cGxlW1R1cGxlW3N0ciwgc3RyLCBzdHIsIGJvb2xdLCAuLi5dLCBMaXN0W0RpY3Rbc3RyLCBBbnldXV0gPSBkZWZhdWx0ZGljdChsaXN0KQoKICAgIGNmczogTGlzdFtmbG9hdF0gPSBbXQoKICAgIGZvciBpZHgsIHIgaW4gZW51bWVyYXRlKHJ1bGVzKToKICAgICAgICByaWQgPSBzdHIoci5nZXQoImlkIiwgZiIjaWR4LXtpZHh9IikpLnN0cmlwKCkgb3IgZiIjaWR4LXtpZHh9IgogICAgICAgIGNvbmRzID0gci5nZXQoImNvbmRpdGlvbnMiKSBvciBbXQogICAgICAgIGFjdHMgPSByLmdldCgiYWN0aW9ucyIpIG9yIFtdCiAgICAgICAgY2YgPSByLmdldCgiY2YiLCAxLjApCiAgICAgICAgZW5hYmxlZCA9IHIuZ2V0KCJlbmFibGVkIiwgVHJ1ZSkKCiAgICAgICAgaWYgcmlkIGluIHNlZW5faWRzOgogICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygiRVJST1IiLCAiRFVQX1JVTEVfSUQiLCByaWQsIGYi6YeN5aSN55qE6KeE5YiZIElEICd7cmlkfSciKSkKICAgICAgICBzZWVuX2lkcy5hZGQocmlkKQoKICAgICAgICBpZiBub3QgZW5hYmxlZDoKICAgICAgICAgICAgZmluZGluZ3MuYXBwZW5kKEZpbmRpbmcoIklORk8iLCAiRElTQUJMRURfUlVMRSIsIHJpZCwgIuinhOWImeWkhOS6juemgeeUqOeKtuaAgSAoZW5hYmxlZD1mYWxzZSkiKSkKCiAgICAgICAgaWYgbm90IGNvbmRzIG9yIG5vdCBhY3RzOgogICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygiRVJST1IiLCAiRU1QVFlfUlVMRSIsIHJpZCwgIuinhOWImee8uuWwkeWJjeaPkOadoeS7tiAoY29uZGl0aW9ucykg5oiW57uT6K665Yqo5L2cIChhY3Rpb25zKSIpKQoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGNmX3ZhbCA9IGZsb2F0KGNmKQogICAgICAgICAgICBjZnMuYXBwZW5kKGNmX3ZhbCkKICAgICAgICAgICAgaWYgbm90ICgtMS4wIDw9IGNmX3ZhbCA8PSAxLjApOgogICAgICAgICAgICAgICAgZmluZGluZ3MuYXBwZW5kKEZpbmRpbmcoIkVSUk9SIiwgIkNGX09VVF9PRl9SQU5HRSIsIHJpZCwgZiLop4TliJkgQ0Y9e2NmX3ZhbH0g6LaF5Ye65ZCI5rOV5Yy66Ze0IFstMS4wLCAxLjBdIikpCiAgICAgICAgICAgIGVsaWYgYWJzKGNmX3ZhbCkgPCAxZS05OgogICAgICAgICAgICAgICAgZmluZGluZ3MuYXBwZW5kKEZpbmRpbmcoIldBUk4iLCAiWkVST19DRl9SVUxFIiwgcmlkLCAi6KeE5YiZIENGPTDvvIzop6blj5HlkI7kuI3kvJrkuqfnlJ/ku7vkvZXmnInmlYjnva7kv6HluqYiKSkKICAgICAgICBleGNlcHQgKFR5cGVFcnJvciwgVmFsdWVFcnJvcik6CiAgICAgICAgICAgIGZpbmRpbmdzLmFwcGVuZChGaW5kaW5nKCJFUlJPUiIsICJDRl9PVVRfT0ZfUkFOR0UiLCByaWQsIGYi6KeE5YiZIENGPSd7Y2Z9JyDkuI3mmK/lkIjms5XmlbDlgLwiKSkKCiAgICAgICAgZm9yIGEgaW4gYWN0czoKICAgICAgICAgICAgYWNmID0gYS5nZXQoImNmIiwgMS4wKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBhY2ZfdmFsID0gZmxvYXQoYWNmKQogICAgICAgICAgICAgICAgaWYgbm90ICgtMS4wIDw9IGFjZl92YWwgPD0gMS4wKToKICAgICAgICAgICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygiRVJST1IiLCAiQ0ZfT1VUX09GX1JBTkdFIiwgcmlkLCBmIuWKqOS9nCAne2EuZ2V0KCdrZXknKX0nIOeahCBDRj17YWNmX3ZhbH0g6LaF5Ye6IFstMS4wLCAxLjBdIikpCiAgICAgICAgICAgIGV4Y2VwdCAoVHlwZUVycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICAgICAgICAgIGZpbmRpbmdzLmFwcGVuZChGaW5kaW5nKCJFUlJPUiIsICJDRl9PVVRfT0ZfUkFOR0UiLCByaWQsIGYi5Yqo5L2cIENGPSd7YWNmfScg5LiN5piv5ZCI5rOV5pWw5YC8IikpCgogICAgICAgIGNvbnRyYSA9IF9jaGVja19jb250cmFkaWN0b3J5X2NvbmRpdGlvbnMoY29uZHMpCiAgICAgICAgaWYgY29udHJhOgogICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygiRVJST1IiLCAiQ09OVFJBRElDVE9SWV9QUkVNSVNFIiwgcmlkLCBmIuawuOecn+atu+inhOWIme+8iOWJjeaPkOiHquebuOefm+ebvu+8ie+8mntjb250cmF9IikpCgogICAgICAgIHJfY2tleXM6IFNldFtzdHJdID0gc2V0KCkKICAgICAgICBzaWdfaXRlbXMgPSBbXQogICAgICAgIGZvciBjIGluIGNvbmRzOgogICAgICAgICAgICBrID0gc3RyKGMuZ2V0KCJrZXkiLCAiIikpLnN0cmlwKCkKICAgICAgICAgICAgaWYgazoKICAgICAgICAgICAgICAgIGNvbmRfa2V5c19hbGwuYWRkKGspCiAgICAgICAgICAgICAgICByX2NrZXlzLmFkZChrKQogICAgICAgICAgICAgICAgc2lnX2l0ZW1zLmFwcGVuZCgoCiAgICAgICAgICAgICAgICAgICAgaywKICAgICAgICAgICAgICAgICAgICBzdHIoYy5nZXQoIm9wIiwgIj09IikpLAogICAgICAgICAgICAgICAgICAgIGpzb24uZHVtcHMoYy5nZXQoInZhbHVlIiksIGVuc3VyZV9hc2NpaT1GYWxzZSwgc29ydF9rZXlzPVRydWUpLAogICAgICAgICAgICAgICAgICAgIGJvb2woYy5nZXQoIm5lZ2F0ZSIsIEZhbHNlKSksCiAgICAgICAgICAgICAgICApKQogICAgICAgIHJ1bGVfY29uZF9rZXlzW3JpZF0gPSByX2NrZXlzCiAgICAgICAgaWYgc2lnX2l0ZW1zOgogICAgICAgICAgICBwcmVtaXNlX3NpZ25hdHVyZXNbdHVwbGUoc29ydGVkKHNldChzaWdfaXRlbXMpKSldLmFwcGVuZChyKQoKICAgICAgICBmb3IgYSBpbiBhY3RzOgogICAgICAgICAgICBhayA9IHN0cihhLmdldCgia2V5IiwgIiIpKS5zdHJpcCgpCiAgICAgICAgICAgIGF0eXBlID0gc3RyKGEuZ2V0KCJhY3Rpb25fdHlwZSIsICJhc3NlcnQiKSkuc3RyaXAoKQogICAgICAgICAgICBpZiBhazoKICAgICAgICAgICAgICAgIGFjdF9rZXlzX2FsbC5hZGQoYWspCiAgICAgICAgICAgICAgICBwcm9kdWNlcnNfb2ZbYWtdLmFwcGVuZChyaWQpCiAgICAgICAgICAgICAgICBpZiBub3QgX2lzX3Rlcm1pbmFsX2tleShhaywgYXR5cGUpOgogICAgICAgICAgICAgICAgICAgIG5vbl90ZXJtaW5hbF9wcm9kdWNlZFtha10uYXBwZW5kKHJpZCkKCiAgICAjIDUuIFNoYWRvd2VkIC8gZHVwbGljYXRlIHByZW1pc2UgZGV0ZWN0aW9uIChpZ25vcmUgYXV4aWxpYXJ5IGJ1Y2tldCBrZXlzIGxpa2Ug5YiG57qnIC8gcmVjb21tZW5kKQogICAgZGVmIF9wcmltYXJ5X2FjdGlvbnMocnVsZV9vYmo6IERpY3Rbc3RyLCBBbnldKSAtPiBTZXRbVHVwbGVbc3RyLCBzdHJdXToKICAgICAgICBvdXQ6IFNldFtUdXBsZVtzdHIsIHN0cl1dID0gc2V0KCkKICAgICAgICBmb3IgYSBpbiAocnVsZV9vYmouZ2V0KCJhY3Rpb25zIikgb3IgW10pOgogICAgICAgICAgICBhayA9IHN0cihhLmdldCgia2V5IiwgIiIpKS5zdHJpcCgpCiAgICAgICAgICAgIGF0ID0gc3RyKGEuZ2V0KCJhY3Rpb25fdHlwZSIsICJhc3NlcnQiKSkuc3RyaXAoKQogICAgICAgICAgICBpZiBub3QgYWsgb3IgYXQgPT0gInJlY29tbWVuZCIgb3IgYWsgaW4gKCLliIbnuqciLCAi5b2p6JuLIikgb3IgYWsuc3RhcnRzd2l0aCgi5bu66K6uIik6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBvdXQuYWRkKChhaywganNvbi5kdW1wcyhhLmdldCgidmFsdWUiKSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBzb3J0X2tleXM9VHJ1ZSkpKQogICAgICAgIHJldHVybiBvdXQKCiAgICBmb3Igc2lnLCBncm91cCBpbiBwcmVtaXNlX3NpZ25hdHVyZXMuaXRlbXMoKToKICAgICAgICBpZiBsZW4oZ3JvdXApIDwgMjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmb3IgaSBpbiByYW5nZShsZW4oZ3JvdXApKToKICAgICAgICAgICAgZm9yIGogaW4gcmFuZ2UoaSArIDEsIGxlbihncm91cCkpOgogICAgICAgICAgICAgICAgcjEsIHIyID0gZ3JvdXBbaV0sIGdyb3VwW2pdCiAgICAgICAgICAgICAgICBpZDEsIGlkMiA9IHN0cihyMS5nZXQoImlkIikpLCBzdHIocjIuZ2V0KCJpZCIpKQogICAgICAgICAgICAgICAgYTEgPSBfcHJpbWFyeV9hY3Rpb25zKHIxKQogICAgICAgICAgICAgICAgYTIgPSBfcHJpbWFyeV9hY3Rpb25zKHIyKQogICAgICAgICAgICAgICAgaWYgYTEgJiBhMjoKICAgICAgICAgICAgICAgICAgICBmaW5kaW5ncy5hcHBlbmQoRmluZGluZygiV0FSTiIsICJTSEFET1dFRF9SVUxFIiwgZiJ7aWQxfSx7aWQyfSIsIGYi6KeE5YiZIHtpZDF9IOS4jiB7aWQyfSDliY3mj5Dlrozlhajnm7jlkIzkuJTph43lpI3mlq3oqIDnm7jlkIznu5PorroiKSkKICAgICAgICAgICAgICAgIGVsaWYgcjEuZ2V0KCJwcmlvcml0eSIsIDApID09IHIyLmdldCgicHJpb3JpdHkiLCAwKToKICAgICAgICAgICAgICAgICAgICBrMSA9IHtrIGZvciBrLCBfIGluIGExfQogICAgICAgICAgICAgICAgICAgIGsyID0ge2sgZm9yIGssIF8gaW4gYTJ9CiAgICAgICAgICAgICAgICAgICAgaWYgazEgJiBrMjoKICAgICAgICAgICAgICAgICAgICAgICAgZmluZGluZ3MuYXBwZW5kKEZpbmRpbmcoIldBUk4iLCAiU0hBRE9XRURfUlVMRSIsIGYie2lkMX0se2lkMn0iLCBmIuinhOWImSB7aWQxfSDkuI4ge2lkMn0g5YmN5o+Q55u45ZCM44CB5LyY5YWI57qn55u45ZCM77yM5L2G5a+5IHtzb3J0ZWQoazEgJiBrMil9IOe7meWHuuS4jeWQjOe7k+iuuiIpKQoKICAgICMgNi4gQnVpbGQgUnVsZSAtPiBSdWxlIGFkamFjZW5jeSAmIGRldGVjdCBjeWNsZXMgKyBtYXggY2hhaW4gZGVwdGgKICAgIGFkajogRGljdFtzdHIsIFNldFtzdHJdXSA9IGRlZmF1bHRkaWN0KHNldCkKICAgIGFsbF9yaWRzID0gW3N0cihyLmdldCgiaWQiLCBmIiNpZHgte2l9IikpIGZvciBpLCByIGluIGVudW1lcmF0ZShydWxlcyldCiAgICBmb3IgcmlkLCBja2V5cyBpbiBydWxlX2NvbmRfa2V5cy5pdGVtcygpOgogICAgICAgIGZvciBjayBpbiBja2V5czoKICAgICAgICAgICAgZm9yIHByb2RfcmlkIGluIHByb2R1Y2Vyc19vZi5nZXQoY2ssIFtdKToKICAgICAgICAgICAgICAgIGFkaltwcm9kX3JpZF0uYWRkKHJpZCkgICMgcHJvZF9yaWQgbXVzdCBmaXJlIGJlZm9yZSByaWQKCiAgICAjIEN5Y2xlIGRldGVjdGlvbiAoMy1jb2xvciBERlMpCiAgICBXSElURSwgR1JBWSwgQkxBQ0sgPSAwLCAxLCAyCiAgICBjb2xvcjogRGljdFtzdHIsIGludF0gPSB7cmlkOiBXSElURSBmb3IgcmlkIGluIGFsbF9yaWRzfQogICAgc3RhY2s6IExpc3Rbc3RyXSA9IFtdCiAgICByZXBvcnRlZF9jeWNsZXM6IFNldFtUdXBsZVtzdHIsIC4uLl1dID0gc2V0KCkKCiAgICBkZWYgZGZzKHU6IHN0cikgLT4gTm9uZToKICAgICAgICBjb2xvclt1XSA9IEdSQVkKICAgICAgICBzdGFjay5hcHBlbmQodSkKICAgICAgICBmb3IgdiBpbiBzb3J0ZWQoYWRqLmdldCh1LCAoKSkpOgogICAgICAgICAgICBpZiBjb2xvci5nZXQodiwgV0hJVEUpID09IEdSQVk6CiAgICAgICAgICAgICAgICBpZHggPSBzdGFjay5pbmRleCh2KQogICAgICAgICAgICAgICAgY3ljID0gc3RhY2tbaWR4Ol0gKyBbdl0KICAgICAgICAgICAgICAgIGNhbm9uID0gdHVwbGUoY3ljKQogICAgICAgICAgICAgICAgaWYgY2Fub24gbm90IGluIHJlcG9ydGVkX2N5Y2xlczoKICAgICAgICAgICAgICAgICAgICByZXBvcnRlZF9jeWNsZXMuYWRkKGNhbm9uKQogICAgICAgICAgICAgICAgICAgIGZpbmRpbmdzLmFwcGVuZChGaW5kaW5nKCJFUlJPUiIsICJSVUxFX0NZQ0xFIiwgdiwgIuajgOa1i+WIsOinhOWImeW+queOr+S+nei1lueOrzogIiArICIgLT4gIi5qb2luKGN5YykpKQogICAgICAgICAgICBlbGlmIGNvbG9yLmdldCh2LCBXSElURSkgPT0gV0hJVEU6CiAgICAgICAgICAgICAgICBkZnModikKICAgICAgICBzdGFjay5wb3AoKQogICAgICAgIGNvbG9yW3VdID0gQkxBQ0sKCiAgICBmb3IgcmlkIGluIGFsbF9yaWRzOgogICAgICAgIGlmIGNvbG9yW3JpZF0gPT0gV0hJVEU6CiAgICAgICAgICAgIGRmcyhyaWQpCgogICAgIyBMb25nZXN0IERBRyBjaGFpbiBkZXB0aCAobWVtb2l6ZWQgb24gYWN5Y2xpYyBlZGdlcykKICAgIG1lbW9fZGVwdGg6IERpY3Rbc3RyLCBpbnRdID0ge30KICAgIHZpc2l0aW5nOiBTZXRbc3RyXSA9IHNldCgpCgogICAgZGVmIGRlcHRoKHU6IHN0cikgLT4gaW50OgogICAgICAgIGlmIHUgaW4gbWVtb19kZXB0aDoKICAgICAgICAgICAgcmV0dXJuIG1lbW9fZGVwdGhbdV0KICAgICAgICBpZiB1IGluIHZpc2l0aW5nOgogICAgICAgICAgICByZXR1cm4gMAogICAgICAgIHZpc2l0aW5nLmFkZCh1KQogICAgICAgIGJlc3QgPSAxCiAgICAgICAgZm9yIHYgaW4gYWRqLmdldCh1LCAoKSk6CiAgICAgICAgICAgIGJlc3QgPSBtYXgoYmVzdCwgMSArIGRlcHRoKHYpKQogICAgICAgIHZpc2l0aW5nLnJlbW92ZSh1KQogICAgICAgIG1lbW9fZGVwdGhbdV0gPSBiZXN0CiAgICAgICAgcmV0dXJuIGJlc3QKCiAgICBtYXhfZGVwdGggPSBtYXgoKGRlcHRoKHJpZCkgZm9yIHJpZCBpbiBhbGxfcmlkcyksIGRlZmF1bHQ9MCkKCiAgICAjIDcuIFVuY29uc3VtZWQgbm9uLXRlcm1pbmFsIGZhY3RzCiAgICBmb3IgZmssIHJpZHMgaW4gc29ydGVkKG5vbl90ZXJtaW5hbF9wcm9kdWNlZC5pdGVtcygpKToKICAgICAgICBpZiBmayBub3QgaW4gY29uZF9rZXlzX2FsbDoKICAgICAgICAgICAgZmluZGluZ3MuYXBwZW5kKEZpbmRpbmcoCiAgICAgICAgICAgICAgICAiSU5GTyIsCiAgICAgICAgICAgICAgICAiVU5DT05TVU1FRF9GQUNUIiwKICAgICAgICAgICAgICAgICIsIi5qb2luKHJpZHMpLAogICAgICAgICAgICAgICAgZiLkuK3pl7Tkuovlrp4gJ3tma30nIOeUseinhOWImSB7cmlkc30g5Lqn55Sf77yM5L2G5pyq6KKr5Lu75L2V5LiL5ri46KeE5YiZ5byV55SoIgogICAgICAgICAgICApKQoKICAgIGlucHV0X2ZhY3RzID0gc29ydGVkKGNvbmRfa2V5c19hbGwgLSBhY3Rfa2V5c19hbGwpCiAgICBkZXJpdmVkX2ZhY3RzID0gc29ydGVkKGFjdF9rZXlzX2FsbCkKICAgIGF2Z19jZiA9IHJvdW5kKHN1bShjZnMpIC8gbGVuKGNmcyksIDQpIGlmIGNmcyBlbHNlIDAuMAoKICAgIHJldHVybiBBdWRpdFJlcG9ydCgKICAgICAgICBrYl9uYW1lPWtiX25hbWUsCiAgICAgICAgcnVsZV9jb3VudD1sZW4ocnVsZXMpLAogICAgICAgIGlucHV0X2ZhY3RzPWlucHV0X2ZhY3RzLAogICAgICAgIGRlcml2ZWRfZmFjdHM9ZGVyaXZlZF9mYWN0cywKICAgICAgICBtYXhfY2hhaW5fZGVwdGg9bWF4X2RlcHRoLAogICAgICAgIGF2Z19jZj1hdmdfY2YsCiAgICAgICAgZmluZGluZ3M9ZmluZGluZ3MsCiAgICApCgoKZGVmIHRvX21lcm1haWQoZGF0YTogRGljdFtzdHIsIEFueV0pIC0+IHN0cjoKICAgIGxpbmVzID0gWyJmbG93Y2hhcnQgTFIiXQogICAgcnVsZXMgPSBkYXRhLmdldCgicnVsZXMiLCBbXSkKICAgIG5vZGVfaWRzOiBEaWN0W3N0ciwgc3RyXSA9IHt9CgogICAgZGVmIG5pZChwcmVmaXg6IHN0ciwgbGFiZWw6IHN0cikgLT4gc3RyOgogICAgICAgIGtleSA9IGYie3ByZWZpeH06e2xhYmVsfSIKICAgICAgICBpZiBrZXkgbm90IGluIG5vZGVfaWRzOgogICAgICAgICAgICBzYWZlID0gZiJOe2xlbihub2RlX2lkcykgKyAxfSIKICAgICAgICAgICAgY2xlYW4gPSBsYWJlbC5yZXBsYWNlKCciJywgIiciKQogICAgICAgICAgICBpZiBwcmVmaXggPT0gIlIiOgogICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYnICB7c2FmZX1bWyJ7Y2xlYW59Il1dJykKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmJyAge3NhZmV9KCJ7Y2xlYW59IiknKQogICAgICAgICAgICBub2RlX2lkc1trZXldID0gc2FmZQogICAgICAgIHJldHVybiBub2RlX2lkc1trZXldCgogICAgZm9yIGksIHIgaW4gZW51bWVyYXRlKHJ1bGVzKToKICAgICAgICByaWQgPSBzdHIoci5nZXQoImlkIiwgZiJSe2krMX0iKSkKICAgICAgICByX25vZGUgPSBuaWQoIlIiLCBmIntyaWR9IChDRj17ci5nZXQoJ2NmJywgMS4wKX0pIikKICAgICAgICBmb3IgYyBpbiB7c3RyKHguZ2V0KCJrZXkiLCAiIikpIGZvciB4IGluIChyLmdldCgiY29uZGl0aW9ucyIpIG9yIFtdKSBpZiB4LmdldCgia2V5Iil9OgogICAgICAgICAgICBmX25vZGUgPSBuaWQoIkYiLCBjKQogICAgICAgICAgICBsaW5lcy5hcHBlbmQoZiIgIHtmX25vZGV9IC0tPiB7cl9ub2RlfSIpCiAgICAgICAgZm9yIGEgaW4ge3N0cih4LmdldCgia2V5IiwgIiIpKSBmb3IgeCBpbiAoci5nZXQoImFjdGlvbnMiKSBvciBbXSkgaWYgeC5nZXQoImtleSIpfToKICAgICAgICAgICAgZl9ub2RlID0gbmlkKCJGIiwgYSkKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiICB7cl9ub2RlfSAtLT4ge2Zfbm9kZX0iKQogICAgcmV0dXJuICJcbiIuam9pbihsaW5lcykKCgpkZWYgZm9ybWF0X3JlcG9ydChyZXBvcnQ6IEF1ZGl0UmVwb3J0LCBkYXRhOiBEaWN0W3N0ciwgQW55XSwgZm10OiBzdHIgPSAidGV4dCIpIC0+IHN0cjoKICAgIGlmIGZtdCA9PSAianNvbiI6CiAgICAgICAgcGF5bG9hZCA9IGFzZGljdChyZXBvcnQpCiAgICAgICAgcGF5bG9hZFsicGFzc2VkIl0gPSByZXBvcnQucGFzc2VkCiAgICAgICAgcGF5bG9hZFsiZXJyb3JfY291bnQiXSA9IHJlcG9ydC5lcnJvcl9jb3VudAogICAgICAgIHBheWxvYWRbIndhcm5fY291bnQiXSA9IHJlcG9ydC53YXJuX2NvdW50CiAgICAgICAgcmV0dXJuIGpzb24uZHVtcHMocGF5bG9hZCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKCiAgICBpZiBmbXQgPT0gIm1lcm1haWQiOgogICAgICAgIHJldHVybiB0b19tZXJtYWlkKGRhdGEpCgogICAgaWYgZm10ID09ICJtYXJrZG93biI6CiAgICAgICAgc3RhdHVzID0gIlBBU1MiIGlmIHJlcG9ydC5wYXNzZWQgZWxzZSAiRkFJTCIKICAgICAgICBvdXQgPSBbCiAgICAgICAgICAgIGYiIyMg55+l6K+G5bqT5a6h6K6h5oql5ZGK77yae3JlcG9ydC5rYl9uYW1lfSAoYHtzdGF0dXN9YCkiLAogICAgICAgICAgICAiIiwKICAgICAgICAgICAgZiItICoq6KeE5YiZ5oC75pWwKirvvJpge3JlcG9ydC5ydWxlX2NvdW50fWAgfCAqKuacgOWkp+aOqOeQhumTvua3sSoq77yaYHtyZXBvcnQubWF4X2NoYWluX2RlcHRofWAgfCAqKuW5s+WdhyBDRioq77yaYHtyZXBvcnQuYXZnX2NmOi4zZn1gIiwKICAgICAgICAgICAgZiItICoq5aSW6YOo6L6T5YWl5LqL5a6eKirvvJpge2xlbihyZXBvcnQuaW5wdXRfZmFjdHMpfWAg6aG5IHwgKirmjqjlr7znu5PorrrplK4qKu+8mmB7bGVuKHJlcG9ydC5kZXJpdmVkX2ZhY3RzKX1gIOmhuSIsCiAgICAgICAgICAgIGYiLSAqKumUmeivryAoRVJST1IpKirvvJpge3JlcG9ydC5lcnJvcl9jb3VudH1gIHwgKirorablkYogKFdBUk4pKirvvJpge3JlcG9ydC53YXJuX2NvdW50fWAiLAogICAgICAgICAgICAiIiwKICAgICAgICBdCiAgICAgICAgaWYgcmVwb3J0LmZpbmRpbmdzOgogICAgICAgICAgICBvdXQuZXh0ZW5kKFsifCDnuqfliKsgfCDku6PnoIEgfCDop4TliJkgfCDor7TmmI4gfCIsICJ8IDotLS0gfCA6LS0tIHwgOi0tLSB8IDotLS0gfCJdKQogICAgICAgICAgICBmb3IgZiBpbiByZXBvcnQuZmluZGluZ3M6CiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKGYifCBge2Yuc2V2ZXJpdHl9YCB8IGB7Zi5jb2RlfWAgfCBge2YucnVsZV9pZH1gIHwge2YubWVzc2FnZX0gfCIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgb3V0LmFwcGVuZCgi5pyq5Y+R546w5Lu75L2V5LiA6Ie05oCn57y66Zm344CCIikKICAgICAgICByZXR1cm4gIlxuIi5qb2luKG91dCkKCiAgICAjIERlZmF1bHQgdGV4dCBmb3JtYXQKICAgIHZlcmRpY3QgPSAiUEFTUyAoMCDplJnor68pIiBpZiByZXBvcnQucGFzc2VkIGVsc2UgZiJGQUlMICh7cmVwb3J0LmVycm9yX2NvdW50fSDkuKrplJnor68pIgogICAgbGluZXMgPSBbCiAgICAgICAgIj0iICogNjAsCiAgICAgICAgZiIgIFNPTENBVCDnn6Xor4blupPpnZnmgIHlrqHorqHvvJp7cmVwb3J0LmtiX25hbWV9IiwKICAgICAgICAiPSIgKiA2MCwKICAgICAgICBmIiAg5a6h6K6h57uT6K66ICAgICA6IHt2ZXJkaWN0fSIsCiAgICAgICAgZiIgIOinhOWImeaVsOmHjyAgICAgOiB7cmVwb3J0LnJ1bGVfY291bnR9IiwKICAgICAgICBmIiAg5pyA5aSn5o6o55CG6ZO+5rexIDoge3JlcG9ydC5tYXhfY2hhaW5fZGVwdGh9IiwKICAgICAgICBmIiAg5bmz5Z2H6KeE5YiZIENGICA6IHtyZXBvcnQuYXZnX2NmOi4zZn0iLAogICAgICAgIGYiICDovpPlhaXkuovlrp7plK4gICA6IHtsZW4ocmVwb3J0LmlucHV0X2ZhY3RzKX0g6aG5IiwKICAgICAgICBmIiAg6L6T5Ye657uT6K666ZSuICAgOiB7bGVuKHJlcG9ydC5kZXJpdmVkX2ZhY3RzKX0g6aG5IiwKICAgICAgICBmIiAg5Y+R546w6aG557uf6K6hICAgOiB7cmVwb3J0LmVycm9yX2NvdW50fSBFUlJPUiAvIHtyZXBvcnQud2Fybl9jb3VudH0gV0FSTiIsCiAgICAgICAgIi0iICogNjAsCiAgICBdCiAgICBpZiBub3QgcmVwb3J0LmZpbmRpbmdzOgogICAgICAgIGxpbmVzLmFwcGVuZCgiICBbT0tdIOWFqOmDqCA3IOmhueW9ouW8j+WMluS4gOiHtOaAp+ajgOafpemAmui/h+OAgiIpCiAgICBlbHNlOgogICAgICAgIGZvciBmIGluIHJlcG9ydC5maW5kaW5nczoKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiICBbe2Yuc2V2ZXJpdHk6PDV9XSB7Zi5jb2RlOjwyMX0gKHtmLnJ1bGVfaWR9KSB7Zi5tZXNzYWdlfSIpCiAgICBsaW5lcy5hcHBlbmQoIj0iICogNjApCiAgICByZXR1cm4gIlxuIi5qb2luKGxpbmVzKQoKCmRlZiBtYWluKGFyZ3Y6IE9wdGlvbmFsW0xpc3Rbc3RyXV0gPSBOb25lKSAtPiBpbnQ6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj0iU09MQ0FUIOS6p+eUn+W8j+efpeivhuW6k+mdmeaAgeS4gOiHtOaAp+WuoeiuoeWZqCIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJrYiIsIG5hcmdzPSI/IiwgaGVscD0i5b6F5a6h6K6h55qEIGtiLmpzb24g5paH5Lu26Lev5b6EIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi1mIiwgIi0tZm9ybWF0IiwgY2hvaWNlcz0oInRleHQiLCAianNvbiIsICJtYXJrZG93biIsICJtZXJtYWlkIiksIGRlZmF1bHQ9InRleHQiLCBoZWxwPSLovpPlh7rmoLzlvI8iKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1zdHJpY3QiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSLlsIYgV0FSTiDkuZ/op4bkuLrpnZ7pm7bpgIDlh7rnoIEiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1lYXN0ZXIiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSLmmL7npLogU09MQ0FUIOmakOiXj+e9suWQjSIpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoYXJndikKCiAgICBpZiBhcmdzLmVhc3RlcjoKICAgICAgICBwcmludChFR0dfQkFOTkVSKQogICAgICAgIHJldHVybiAwCgogICAgaWYgbm90IGFyZ3Mua2I6CiAgICAgICAgcGFyc2VyLnByaW50X2hlbHAoKQogICAgICAgIHJldHVybiAxCgogICAgcGF0aCA9IFBhdGgoYXJncy5rYikKICAgIHdpdGggcGF0aC5vcGVuKGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgZGF0YSA9IGpzb24ubG9hZChmKQoKICAgIHJlcG9ydCA9IGF1ZGl0X2tiKGRhdGEpCiAgICBwcmludChmb3JtYXRfcmVwb3J0KHJlcG9ydCwgZGF0YSwgZm10PWFyZ3MuZm9ybWF0KSkKCiAgICBpZiByZXBvcnQuZXJyb3JfY291bnQgPiAwOgogICAgICAgIHJldHVybiAyCiAgICBpZiBhcmdzLnN0cmljdCBhbmQgcmVwb3J0Lndhcm5fY291bnQgPiAwOgogICAgICAgIHJldHVybiAzCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+SOLCAT KB Audit — 产生式知识库静态一致性审计器
+==============================================
+零依赖静态分析 SOLCAT 专家系统知识库 (kb.json)，执行 7 项形式化一致性检查：
+  1. DUP_RULE_ID            重复规则 ID
+  2. EMPTY_RULE             空前提或空动作规则
+  3. CF_OUT_OF_RANGE        规则或动作 CF 越界 / 零强度失效
+  4. CONTRADICTORY_PREMISE  单条规则内部条件自相矛盾（永不可触发死规则）
+  5. RULE_CYCLE             规则-事实依赖有向图存在循环推导环
+  6. SHADOWED_RULE          完全同前提的重复断言或同优先级歧义冲突
+  7. UNCONSUMED_FACT        非终端中间结论未被任何下游规则消费
+
+支持输出格式：text / json / markdown / mermaid
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections import defaultdict
+from dataclasses import dataclass, asdict
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Set, Tuple
+
+EGG_BANNER = r"""
+  ____   ___  _     ____    _  _____   _  _____
+ / ___| / _ \| |   / ___|  / \|_   _| | |/ / __ )
+ \___ \| | | | |  | |     / _ \ | |   | ' /|  _ \
+  ___) | |_| | |__| |___ / ___ \| |   | . \| |_) |
+ |____/ \___/|_____\____/_/   \_\_|   |_|\_\____/
+   SOLCAT KB AUDIT v1.0 · 产生式规则静态验证器
+   "未经校验的知识库，只是猜想的堆砌。"
+"""
+
+TERMINAL_PREFIXES = (
+    "建议", "故障原因", "诊断", "结论", "推荐", "风险", "方案", "定性", "评估", "步骤", "提示", "等级"
+)
+
+
+@dataclass
+class Finding:
+    severity: str       # "ERROR" | "WARN" | "INFO"
+    code: str
+    rule_id: str
+    message: str
+
+
+@dataclass
+class AuditReport:
+    kb_name: str
+    rule_count: int
+    input_facts: List[str]
+    derived_facts: List[str]
+    max_chain_depth: int
+    avg_cf: float
+    findings: List[Finding]
+
+    @property
+    def error_count(self) -> int:
+        return sum(1 for f in self.findings if f.severity == "ERROR")
+
+    @property
+    def warn_count(self) -> int:
+        return sum(1 for f in self.findings if f.severity == "WARN")
+
+    @property
+    def passed(self) -> bool:
+        return self.error_count == 0
+
+
+def _is_terminal_key(key: str, action_type: str = "assert") -> bool:
+    if action_type == "recommend":
+        return True
+    return any(key.startswith(p) or (":" in key) for p in TERMINAL_PREFIXES)
+
+
+def _check_contradictory_conditions(conditions: List[Dict[str, Any]]) -> Optional[str]:
+    """检测同一条规则内部是否存在明显互斥的前提条件。"""
+    eq_vals: Dict[str, Set[str]] = defaultdict(set)
+    neq_vals: Dict[str, Set[str]] = defaultdict(set)
+    lower_bounds: Dict[str, List[Tuple[float, bool]]] = defaultdict(list)  # (val, strict)
+    upper_bounds: Dict[str, List[Tuple[float, bool]]] = defaultdict(list)
+
+    for c in conditions:
+        key = str(c.get("key", "")).strip()
+        op = str(c.get("op", "==")).strip()
+        neg = bool(c.get("negate", False))
+        val = c.get("value")
+        if not key:
+            continue
+
+        eff_op = op
+        if neg:
+            invert = {"==": "!=", "!=": "==", ">": "<=", ">=": "<", "<": ">=", "<=": ">"}
+            eff_op = invert.get(op, f"!{op}")
+
+        sval = json.dumps(val, ensure_ascii=False, sort_keys=True)
+        if eff_op == "==":
+            eq_vals[key].add(sval)
+        elif eff_op == "!=":
+            neq_vals[key].add(sval)
+
+        if isinstance(val, (int, float)) and not isinstance(val, bool):
+            fval = float(val)
+            if eff_op == ">":
+                lower_bounds[key].append((fval, True))
+            elif eff_op == ">=":
+                lower_bounds[key].append((fval, False))
+            elif eff_op == "<":
+                upper_bounds[key].append((fval, True))
+            elif eff_op == "<=":
+                upper_bounds[key].append((fval, False))
+            elif eff_op == "==":
+                lower_bounds[key].append((fval, False))
+                upper_bounds[key].append((fval, False))
+
+    for key, vals in eq_vals.items():
+        if len(vals) > 1:
+            return f"事实键 '{key}' 同时要求等于多个互斥值: {sorted(vals)}"
+        only = next(iter(vals))
+        if only in neq_vals.get(key, set()):
+            return f"事实键 '{key}' 同时要求 == {only} 且 != {only}"
+
+    for key in set(lower_bounds.keys()) & set(upper_bounds.keys()):
+        max_lo, lo_strict = max(lower_bounds[key], key=lambda x: (x[0], x[1]))
+        min_hi, hi_strict = min(upper_bounds[key], key=lambda x: (x[0], not x[1]))
+        if max_lo > min_hi or (max_lo == min_hi and (lo_strict or hi_strict)):
+            return f"事实键 '{key}' 数值区间为空集（下界 {max_lo} 与上界 {min_hi} 互斥）"
+
+    return None
+
+
+def audit_kb(data: Dict[str, Any]) -> AuditReport:
+    kb_name = str(data.get("name", "未命名知识库"))
+    rules = data.get("rules", [])
+    if not isinstance(rules, list):
+        raise ValueError("知识库 JSON 格式错误：'rules' 必须为数组")
+
+    findings: List[Finding] = []
+    seen_ids: Set[str] = set()
+    cond_keys_all: Set[str] = set()
+    act_keys_all: Set[str] = set()
+    non_terminal_produced: Dict[str, List[str]] = defaultdict(list)
+
+    # Rule dependency graph: producers_of[fact_key] -> [rule_id], consumers_of[fact_key] -> [rule_id]
+    producers_of: Dict[str, List[str]] = defaultdict(list)
+    rule_cond_keys: Dict[str, Set[str]] = {}
+    premise_signatures: Dict[Tuple[Tuple[str, str, str, bool], ...], List[Dict[str, Any]]] = defaultdict(list)
+
+    cfs: List[float] = []
+
+    for idx, r in enumerate(rules):
+        rid = str(r.get("id", f"#idx-{idx}")).strip() or f"#idx-{idx}"
+        conds = r.get("conditions") or []
+        acts = r.get("actions") or []
+        cf = r.get("cf", 1.0)
+        enabled = r.get("enabled", True)
+
+        if rid in seen_ids:
+            findings.append(Finding("ERROR", "DUP_RULE_ID", rid, f"重复的规则 ID '{rid}'"))
+        seen_ids.add(rid)
+
+        if not enabled:
+            findings.append(Finding("INFO", "DISABLED_RULE", rid, "规则处于禁用状态 (enabled=false)"))
+
+        if not conds or not acts:
+            findings.append(Finding("ERROR", "EMPTY_RULE", rid, "规则缺少前提条件 (conditions) 或结论动作 (actions)"))
+
+        try:
+            cf_val = float(cf)
+            cfs.append(cf_val)
+            if not (-1.0 <= cf_val <= 1.0):
+                findings.append(Finding("ERROR", "CF_OUT_OF_RANGE", rid, f"规则 CF={cf_val} 超出合法区间 [-1.0, 1.0]"))
+            elif abs(cf_val) < 1e-9:
+                findings.append(Finding("WARN", "ZERO_CF_RULE", rid, "规则 CF=0，触发后不会产生任何有效置信度"))
+        except (TypeError, ValueError):
+            findings.append(Finding("ERROR", "CF_OUT_OF_RANGE", rid, f"规则 CF='{cf}' 不是合法数值"))
+
+        for a in acts:
+            acf = a.get("cf", 1.0)
+            try:
+                acf_val = float(acf)
+                if not (-1.0 <= acf_val <= 1.0):
+                    findings.append(Finding("ERROR", "CF_OUT_OF_RANGE", rid, f"动作 '{a.get('key')}' 的 CF={acf_val} 超出 [-1.0, 1.0]"))
+            except (TypeError, ValueError):
+                findings.append(Finding("ERROR", "CF_OUT_OF_RANGE", rid, f"动作 CF='{acf}' 不是合法数值"))
+
+        contra = _check_contradictory_conditions(conds)
+        if contra:
+            findings.append(Finding("ERROR", "CONTRADICTORY_PREMISE", rid, f"永真死规则（前提自相矛盾）：{contra}"))
+
+        r_ckeys: Set[str] = set()
+        sig_items = []
+        for c in conds:
+            k = str(c.get("key", "")).strip()
+            if k:
+                cond_keys_all.add(k)
+                r_ckeys.add(k)
+                sig_items.append((
+                    k,
+                    str(c.get("op", "==")),
+                    json.dumps(c.get("value"), ensure_ascii=False, sort_keys=True),
+                    bool(c.get("negate", False)),
+                ))
+        rule_cond_keys[rid] = r_ckeys
+        if sig_items:
+            premise_signatures[tuple(sorted(set(sig_items)))].append(r)
+
+        for a in acts:
+            ak = str(a.get("key", "")).strip()
+            atype = str(a.get("action_type", "assert")).strip()
+            if ak:
+                act_keys_all.add(ak)
+                producers_of[ak].append(rid)
+                if not _is_terminal_key(ak, atype):
+                    non_terminal_produced[ak].append(rid)
+
+    # 5. Shadowed / duplicate premise detection (ignore auxiliary bucket keys like 分级 / recommend)
+    def _primary_actions(rule_obj: Dict[str, Any]) -> Set[Tuple[str, str]]:
+        out: Set[Tuple[str, str]] = set()
+        for a in (rule_obj.get("actions") or []):
+            ak = str(a.get("key", "")).strip()
+            at = str(a.get("action_type", "assert")).strip()
+            if not ak or at == "recommend" or ak in ("分级", "彩蛋") or ak.startswith("建议"):
+                continue
+            out.add((ak, json.dumps(a.get("value"), ensure_ascii=False, sort_keys=True)))
+        return out
+
+    for sig, group in premise_signatures.items():
+        if len(group) < 2:
+            continue
+        for i in range(len(group)):
+            for j in range(i + 1, len(group)):
+                r1, r2 = group[i], group[j]
+                id1, id2 = str(r1.get("id")), str(r2.get("id"))
+                a1 = _primary_actions(r1)
+                a2 = _primary_actions(r2)
+                if a1 & a2:
+                    findings.append(Finding("WARN", "SHADOWED_RULE", f"{id1},{id2}", f"规则 {id1} 与 {id2} 前提完全相同且重复断言相同结论"))
+                elif r1.get("priority", 0) == r2.get("priority", 0):
+                    k1 = {k for k, _ in a1}
+                    k2 = {k for k, _ in a2}
+                    if k1 & k2:
+                        findings.append(Finding("WARN", "SHADOWED_RULE", f"{id1},{id2}", f"规则 {id1} 与 {id2} 前提相同、优先级相同，但对 {sorted(k1 & k2)} 给出不同结论"))
+
+    # 6. Build Rule -> Rule adjacency & detect cycles + max chain depth
+    adj: Dict[str, Set[str]] = defaultdict(set)
+    all_rids = [str(r.get("id", f"#idx-{i}")) for i, r in enumerate(rules)]
+    for rid, ckeys in rule_cond_keys.items():
+        for ck in ckeys:
+            for prod_rid in producers_of.get(ck, []):
+                adj[prod_rid].add(rid)  # prod_rid must fire before rid
+
+    # Cycle detection (3-color DFS)
+    WHITE, GRAY, BLACK = 0, 1, 2
+    color: Dict[str, int] = {rid: WHITE for rid in all_rids}
+    stack: List[str] = []
+    reported_cycles: Set[Tuple[str, ...]] = set()
+
+    def dfs(u: str) -> None:
+        color[u] = GRAY
+        stack.append(u)
+        for v in sorted(adj.get(u, ())):
+            if color.get(v, WHITE) == GRAY:
+                idx = stack.index(v)
+                cyc = stack[idx:] + [v]
+                canon = tuple(cyc)
+                if canon not in reported_cycles:
+                    reported_cycles.add(canon)
+                    findings.append(Finding("ERROR", "RULE_CYCLE", v, "检测到规则循环依赖环: " + " -> ".join(cyc)))
+            elif color.get(v, WHITE) == WHITE:
+                dfs(v)
+        stack.pop()
+        color[u] = BLACK
+
+    for rid in all_rids:
+        if color[rid] == WHITE:
+            dfs(rid)
+
+    # Longest DAG chain depth (memoized on acyclic edges)
+    memo_depth: Dict[str, int] = {}
+    visiting: Set[str] = set()
+
+    def depth(u: str) -> int:
+        if u in memo_depth:
+            return memo_depth[u]
+        if u in visiting:
+            return 0
+        visiting.add(u)
+        best = 1
+        for v in adj.get(u, ()):
+            best = max(best, 1 + depth(v))
+        visiting.remove(u)
+        memo_depth[u] = best
+        return best
+
+    max_depth = max((depth(rid) for rid in all_rids), default=0)
+
+    # 7. Unconsumed non-terminal facts
+    for fk, rids in sorted(non_terminal_produced.items()):
+        if fk not in cond_keys_all:
+            findings.append(Finding(
+                "INFO",
+                "UNCONSUMED_FACT",
+                ",".join(rids),
+                f"中间事实 '{fk}' 由规则 {rids} 产生，但未被任何下游规则引用"
+            ))
+
+    input_facts = sorted(cond_keys_all - act_keys_all)
+    derived_facts = sorted(act_keys_all)
+    avg_cf = round(sum(cfs) / len(cfs), 4) if cfs else 0.0
+
+    return AuditReport(
+        kb_name=kb_name,
+        rule_count=len(rules),
+        input_facts=input_facts,
+        derived_facts=derived_facts,
+        max_chain_depth=max_depth,
+        avg_cf=avg_cf,
+        findings=findings,
+    )
+
+
+def to_mermaid(data: Dict[str, Any]) -> str:
+    lines = ["flowchart LR"]
+    rules = data.get("rules", [])
+    node_ids: Dict[str, str] = {}
+
+    def nid(prefix: str, label: str) -> str:
+        key = f"{prefix}:{label}"
+        if key not in node_ids:
+            safe = f"N{len(node_ids) + 1}"
+            clean = label.replace('"', "'")
+            if prefix == "R":
+                lines.append(f'  {safe}[["{clean}"]]')
+            else:
+                lines.append(f'  {safe}("{clean}")')
+            node_ids[key] = safe
+        return node_ids[key]
+
+    for i, r in enumerate(rules):
+        rid = str(r.get("id", f"R{i+1}"))
+        r_node = nid("R", f"{rid} (CF={r.get('cf', 1.0)})")
+        for c in {str(x.get("key", "")) for x in (r.get("conditions") or []) if x.get("key")}:
+            f_node = nid("F", c)
+            lines.append(f"  {f_node} --> {r_node}")
+        for a in {str(x.get("key", "")) for x in (r.get("actions") or []) if x.get("key")}:
+            f_node = nid("F", a)
+            lines.append(f"  {r_node} --> {f_node}")
+    return "\n".join(lines)
+
+
+def format_report(report: AuditReport, data: Dict[str, Any], fmt: str = "text") -> str:
+    if fmt == "json":
+        payload = asdict(report)
+        payload["passed"] = report.passed
+        payload["error_count"] = report.error_count
+        payload["warn_count"] = report.warn_count
+        return json.dumps(payload, ensure_ascii=False, indent=2)
+
+    if fmt == "mermaid":
+        return to_mermaid(data)
+
+    if fmt == "markdown":
+        status = "PASS" if report.passed else "FAIL"
+        out = [
+            f"## 知识库审计报告：{report.kb_name} (`{status}`)",
+            "",
+            f"- **规则总数**：`{report.rule_count}` | **最大推理链深**：`{report.max_chain_depth}` | **平均 CF**：`{report.avg_cf:.3f}`",
+            f"- **外部输入事实**：`{len(report.input_facts)}` 项 | **推导结论键**：`{len(report.derived_facts)}` 项",
+            f"- **错误 (ERROR)**：`{report.error_count}` | **警告 (WARN)**：`{report.warn_count}`",
+            "",
+        ]
+        if report.findings:
+            out.extend(["| 级别 | 代码 | 规则 | 说明 |", "| :--- | :--- | :--- | :--- |"])
+            for f in report.findings:
+                out.append(f"| `{f.severity}` | `{f.code}` | `{f.rule_id}` | {f.message} |")
+        else:
+            out.append("未发现任何一致性缺陷。")
+        return "\n".join(out)
+
+    # Default text format
+    verdict = "PASS (0 错误)" if report.passed else f"FAIL ({report.error_count} 个错误)"
+    lines = [
+        "=" * 60,
+        f"  SOLCAT 知识库静态审计：{report.kb_name}",
+        "=" * 60,
+        f"  审计结论     : {verdict}",
+        f"  规则数量     : {report.rule_count}",
+        f"  最大推理链深 : {report.max_chain_depth}",
+        f"  平均规则 CF  : {report.avg_cf:.3f}",
+        f"  输入事实键   : {len(report.input_facts)} 项",
+        f"  输出结论键   : {len(report.derived_facts)} 项",
+        f"  发现项统计   : {report.error_count} ERROR / {report.warn_count} WARN",
+        "-" * 60,
+    ]
+    if not report.findings:
+        lines.append("  [OK] 全部 7 项形式化一致性检查通过。")
+    else:
+        for f in report.findings:
+            lines.append(f"  [{f.severity:<5}] {f.code:<21} ({f.rule_id}) {f.message}")
+    lines.append("=" * 60)
+    return "\n".join(lines)
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description="SOLCAT 产生式知识库静态一致性审计器")
+    parser.add_argument("kb", nargs="?", help="待审计的 kb.json 文件路径")
+    parser.add_argument("-f", "--format", choices=("text", "json", "markdown", "mermaid"), default="text", help="输出格式")
+    parser.add_argument("--strict", action="store_true", help="将 WARN 也视为非零退出码")
+    parser.add_argument("--easter", action="store_true", help="显示 SOLCAT 隐藏署名")
+    args = parser.parse_args(argv)
+
+    if args.easter:
+        print(EGG_BANNER)
+        return 0
+
+    if not args.kb:
+        parser.print_help()
+        return 1
+
+    path = Path(args.kb)
+    with path.open(encoding="utf-8") as f:
+        data = json.load(f)
+
+    report = audit_kb(data)
+    print(format_report(report, data, fmt=args.format))
+
+    if report.error_count > 0:
+        return 2
+    if args.strict and report.warn_count > 0:
+        return 3
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

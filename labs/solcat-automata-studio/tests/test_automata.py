@@ -1,1 +1,52 @@
-aW1wb3J0IHJlCmltcG9ydCB1bml0dGVzdAoKZnJvbSBhdXRvbWF0YV9lbmdpbmUgaW1wb3J0IGNoZWNrX2VxdWl2YWxlbmNlLCBjb21waWxlX3JlZ2V4LCBtYWluCgoKY2xhc3MgVGVzdEF1dG9tYXRhQ29tcGlsZXIodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3RfZHJhZ29uX2Jvb2tfY2xhc3NpY19hYmJfbWluaW1pemF0aW9uKHNlbGYpOgogICAgICAgICMgRHJhZ29uIEJvb2sgRXhhbXBsZSAzLjI5OiAoYXxiKSphYmIgbWluaW1pemVzIHN0cmljdGx5IHRvIDQgc3RhdGVzIQogICAgICAgIG5mYSwgZGZhLCBtaW5fZGZhID0gY29tcGlsZV9yZWdleCgiKGF8YikqYWJiIikKICAgICAgICBzZWxmLmFzc2VydEdyZWF0ZXIobmZhLm51bV9zdGF0ZXMsIGxlbihkZmEuc3RhdGVzKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGxlbihtaW5fZGZhLnN0YXRlcyksIDQpCiAgICAgICAgZm9yIHMgaW4gWyJhYmIiLCAiYWFiYiIsICJiYWJiIiwgImFiYWJhYmIiLCAiYmJiYmFiYiJdOgogICAgICAgICAgICBzZWxmLmFzc2VydFRydWUobWluX2RmYS5hY2NlcHRzX3N0cmluZyhzKVswXSwgcykKICAgICAgICBmb3IgcyBpbiBbIiIsICJhIiwgImFiIiwgImFiYmEiLCAiYWJiYiIsICJiYSJdOgogICAgICAgICAgICBzZWxmLmFzc2VydEZhbHNlKG1pbl9kZmEuYWNjZXB0c19zdHJpbmcocylbMF0sIHMpCgogICAgZGVmIHRlc3RfY2hhcl9jbGFzc2VzX3F1YW50aWZpZXJzX21hdGNoX3B5dGhvbl9yZShzZWxmKToKICAgICAgICBwYXQgPSAiW2EtY10rKDB8MSk/eCoiCiAgICAgICAgXywgXywgbWluX2RmYSA9IGNvbXBpbGVfcmVnZXgocGF0KQogICAgICAgIHB5X3JlID0gcmUuY29tcGlsZShmIl4oPzp7cGF0fSkkIikKICAgICAgICBzYW1wbGVzID0gWyJhIiwgImFiYzF4eHgiLCAiY2MwIiwgImIxIiwgIiIsICIweCIsICJhYmMxMSIsICJkMHgiLCAiYWN4Il0KICAgICAgICBmb3IgcyBpbiBzYW1wbGVzOgogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1pbl9kZmEuYWNjZXB0c19zdHJpbmcocylbMF0sIGJvb2wocHlfcmUubWF0Y2gocykpLCBmIm1pc21hdGNoIG9uIHtzIXJ9IikKCiAgICBkZWYgdGVzdF9hbGdlYnJhaWNfcmVnZXhfaWRlbnRpdGllc19lcXVpdmFsZW5jZShzZWxmKToKICAgICAgICAjIENsYXNzaWMgS2xlZW5lIGFsZ2VicmEgaWRlbnRpdGllczogKGF8YikqID09IChhKmIqKSogYW5kIGEoYmEpKiA9PSAoYWIpKmEKICAgICAgICByMSA9IGNoZWNrX2VxdWl2YWxlbmNlKCIoYXxiKSoiLCAiKGEqYiopKiIpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHIxWyJlcXVpdmFsZW50Il0pCiAgICAgICAgc2VsZi5hc3NlcnRJc05vbmUocjFbImNvdW50ZXJleGFtcGxlIl0pCgogICAgICAgIHIyID0gY2hlY2tfZXF1aXZhbGVuY2UoImEoYmEpKiIsICIoYWIpKmEiKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShyMlsiZXF1aXZhbGVudCJdKQoKICAgIGRlZiB0ZXN0X25vbl9lcXVpdmFsZW50X3Nob3J0ZXN0X2NvdW50ZXJleGFtcGxlX3dpdG5lc3Moc2VsZik6CiAgICAgICAgIyBDb21tb24gc3R1ZGVudCBmYWxsYWN5OiBhKGJ8YykqIHZzIGFiKnxhYyogLT4gc2hvcnRlc3QgY291bnRlcmV4YW1wbGUgaXMgImFiYyIgb3IgImFjYiIgKGxlbmd0aCAzKQogICAgICAgIHJlcyA9IGNoZWNrX2VxdWl2YWxlbmNlKCJhKGJ8YykqIiwgImFiKnxhYyoiKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVzWyJlcXVpdmFsZW50Il0pCiAgICAgICAgdyA9IHJlc1siY291bnRlcmV4YW1wbGUiXQogICAgICAgIHNlbGYuYXNzZXJ0SXNOb3ROb25lKHcpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4odyksIDMpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJlc1siYWNjZXB0ZWRfYnlfYSJdKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVzWyJhY2NlcHRlZF9ieV9iIl0pCgogICAgZGVmIHRlc3RfY2xpX2Vhc3Rlcl9hbmRfZXF1aXYoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChtYWluKFsiLS1lYXN0ZXIiXSksIDApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChtYWluKFsiLS1jb21waWxlIiwgIihhfGIpKmFiYiIsICItLXRlc3QiLCAiYWFiYiJdKSwgMCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKG1haW4oWyItLWVxdWl2IiwgIihhfGIpKiIsICIoYSpiKikqIl0pLCAwKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+import re
+import unittest
+
+from automata_engine import check_equivalence, compile_regex, main
+
+
+class TestAutomataCompiler(unittest.TestCase):
+    def test_dragon_book_classic_abb_minimization(self):
+        # Dragon Book Example 3.29: (a|b)*abb minimizes strictly to 4 states!
+        nfa, dfa, min_dfa = compile_regex("(a|b)*abb")
+        self.assertGreater(nfa.num_states, len(dfa.states))
+        self.assertEqual(len(min_dfa.states), 4)
+        for s in ["abb", "aabb", "babb", "abababb", "bbbbabb"]:
+            self.assertTrue(min_dfa.accepts_string(s)[0], s)
+        for s in ["", "a", "ab", "abba", "abbb", "ba"]:
+            self.assertFalse(min_dfa.accepts_string(s)[0], s)
+
+    def test_char_classes_quantifiers_match_python_re(self):
+        pat = "[a-c]+(0|1)?x*"
+        _, _, min_dfa = compile_regex(pat)
+        py_re = re.compile(f"^(?:{pat})$")
+        samples = ["a", "abc1xxx", "cc0", "b1", "", "0x", "abc11", "d0x", "acx"]
+        for s in samples:
+            self.assertEqual(min_dfa.accepts_string(s)[0], bool(py_re.match(s)), f"mismatch on {s!r}")
+
+    def test_algebraic_regex_identities_equivalence(self):
+        # Classic Kleene algebra identities: (a|b)* == (a*b*)* and a(ba)* == (ab)*a
+        r1 = check_equivalence("(a|b)*", "(a*b*)*")
+        self.assertTrue(r1["equivalent"])
+        self.assertIsNone(r1["counterexample"])
+
+        r2 = check_equivalence("a(ba)*", "(ab)*a")
+        self.assertTrue(r2["equivalent"])
+
+    def test_non_equivalent_shortest_counterexample_witness(self):
+        # Common student fallacy: a(b|c)* vs ab*|ac* -> shortest counterexample is "abc" or "acb" (length 3)
+        res = check_equivalence("a(b|c)*", "ab*|ac*")
+        self.assertFalse(res["equivalent"])
+        w = res["counterexample"]
+        self.assertIsNotNone(w)
+        self.assertEqual(len(w), 3)
+        self.assertTrue(res["accepted_by_a"])
+        self.assertFalse(res["accepted_by_b"])
+
+    def test_cli_easter_and_equiv(self):
+        self.assertEqual(main(["--easter"]), 0)
+        self.assertEqual(main(["--compile", "(a|b)*abb", "--test", "aabb"]), 0)
+        self.assertEqual(main(["--equiv", "(a|b)*", "(a*b*)*"]), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

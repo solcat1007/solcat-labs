@@ -1,1 +1,31 @@
-LS0tCm5hbWU6IHNvbGNhdC1leHBlcnQtbWNwCmRlc2NyaXB0aW9uOiBEZXRlcm1pbmlzdGljIHByb2R1Y3Rpb24tcnVsZSBpbmZlcmVuY2UgKGZvcndhcmQvYmFja3dhcmQgY2hhaW5pbmcgKyBNWUNJTiBjZXJ0YWludHkgZmFjdG9ycykgYW5kIHN0YXRpYyBrbm93bGVkZ2UtYmFzZSBjb25zaXN0ZW5jeSB2ZXJpZmljYXRpb24gdmlhIHRoZSBTT0xDQVQgRXhwZXJ0IE1DUCBTZXJ2ZXIuIFVzZSB3aGVuIGFuIEFJIGFnZW50IG5lZWRzIGF1ZGl0YWJsZSwgemVyby1oYWxsdWNpbmF0aW9uIHJ1bGUgZXZhbHVhdGlvbiwgcm9vdC1jYXVzZSBkaWFnbm9zaXMsIG9yIHJ1bGUtY3ljbGUgY2hlY2tpbmcgb3ZlciBrYi5qc29uIGZpbGVzLgotLS0KCiMgU09MQ0FUIEV4cGVydCBNQ1AgU2tpbGwKClVzZSBgc29sY2F0LWV4cGVydC1tY3BgIHdoZW5ldmVyIGEgdGFzayByZXF1aXJlcyAqKmRldGVybWluaXN0aWMgbXVsdGktcnVsZSByZWFzb25pbmcqKiwgKipNWUNJTiBjZXJ0YWludHktZmFjdG9yIHN5bnRoZXNpcyoqLCAqKmJhY2t3YXJkLWNoYWluaW5nIHByb29mIHRyYWNlcyoqLCBvciAqKnN0YXRpYyBjb25zaXN0ZW5jeSBhdWRpdGluZyoqIG9mIHByb2R1Y3Rpb24tcnVsZSBrbm93bGVkZ2UgYmFzZXMgKGBrYi5qc29uYCkuCgojIyBNQ1AgU2VydmVyIENvbmZpZ3VyYXRpb24KCkFkZCB0byBgLm1jcC5qc29uYCBvciBgY2xhdWRlX2Rlc2t0b3BfY29uZmlnLmpzb25gOgoKYGBganNvbgp7CiAgIm1jcFNlcnZlcnMiOiB7CiAgICAic29sY2F0LWV4cGVydCI6IHsKICAgICAgImNvbW1hbmQiOiAicHl0aG9uMyIsCiAgICAgICJhcmdzIjogWyItbSIsICJzb2xjYXRfbWNwLnNlcnZlciJdCiAgICB9CiAgfQp9CmBgYAoKIyMgQXZhaWxhYmxlIE1DUCBUb29scwoKMS4gYGxpc3Rfa25vd2xlZGdlX2Jhc2VzYCDigJQgSW5zcGVjdCBidWlsdC1pbiBrbm93bGVkZ2UgYmFzZXMgKG9yIHBhc3MgYGtiX2RpcmAgdG8gc2NhbiBleHRlcm5hbCBga2IuanNvbmAgZmlsZXMpIGFuZCBsaXN0IGlucHV0IGZhY3Qga2V5cyAmIG9wZXJhdG9ycy4KMi4gYGZvcndhcmRfaW5mZXJgIOKAlCBFeGVjdXRlIGRhdGEtZHJpdmVuIGZvcndhcmQgY2hhaW5pbmcgd2l0aCBNWUNJTiBDRiBjb21iaW5hdGlvbiAoYHByaW9yaXR5YCAvIGBzcGVjaWZpY2l0eWAgLyBgcmVjZW5jeWApLCByZXR1cm5pbmcgcmFua2VkIGNvbmNsdXNpb25zIGFuZCBmdWxsIGZpcmluZyB0aW1lbGluZS4KMy4gYGJhY2t3YXJkX3Byb3ZlYCDigJQgRXhlY3V0ZSBnb2FsLWRyaXZlbiBERlMgYmFja3dhcmQgY2hhaW5pbmcgd2l0aCBjeWNsZSBwcm90ZWN0aW9uIHRvIHByb3ZlIGEgdGFyZ2V0IGtleSBmcm9tIGdpdmVuIGZhY3RzLgo0LiBgZXhwbGFpbl9jb25jbHVzaW9uYCDigJQgUXVlcnkgYHdoeWAgYSBkZXJpdmVkIGZhY3QgaG9sZHMgYW5kIGBob3dgIHJ1bGVzIGZpcmVkLgo1LiBgYXVkaXRfa25vd2xlZGdlX2Jhc2VgIOKAlCBSdW4gNy1wYXNzIHN0YXRpYyBmb3JtYWwgdmVyaWZpY2F0aW9uIChgUlVMRV9DWUNMRWAsIGBDT05UUkFESUNUT1JZX1BSRU1JU0VgLCBgQ0ZfT1VUX09GX1JBTkdFYCwgYFNIQURPV0VEX1JVTEVgLCBldGMuKSBvbiBhIGtub3dsZWRnZSBiYXNlLgo=
+---
+name: solcat-expert-mcp
+description: Deterministic production-rule inference (forward/backward chaining + MYCIN certainty factors) and static knowledge-base consistency verification via the SOLCAT Expert MCP Server. Use when an AI agent needs auditable, zero-hallucination rule evaluation, root-cause diagnosis, or rule-cycle checking over kb.json files.
+---
+
+# SOLCAT Expert MCP Skill
+
+Use `solcat-expert-mcp` whenever a task requires **deterministic multi-rule reasoning**, **MYCIN certainty-factor synthesis**, **backward-chaining proof traces**, or **static consistency auditing** of production-rule knowledge bases (`kb.json`).
+
+## MCP Server Configuration
+
+Add to `.mcp.json` or `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "solcat-expert": {
+      "command": "python3",
+      "args": ["-m", "solcat_mcp.server"]
+    }
+  }
+}
+```
+
+## Available MCP Tools
+
+1. `list_knowledge_bases` — Inspect built-in knowledge bases (or pass `kb_dir` to scan external `kb.json` files) and list input fact keys & operators.
+2. `forward_infer` — Execute data-driven forward chaining with MYCIN CF combination (`priority` / `specificity` / `recency`), returning ranked conclusions and full firing timeline.
+3. `backward_prove` — Execute goal-driven DFS backward chaining with cycle protection to prove a target key from given facts.
+4. `explain_conclusion` — Query `why` a derived fact holds and `how` rules fired.
+5. `audit_knowledge_base` — Run 7-pass static formal verification (`RULE_CYCLE`, `CONTRADICTORY_PREMISE`, `CF_OUT_OF_RANGE`, `SHADOWED_RULE`, etc.) on a knowledge base.

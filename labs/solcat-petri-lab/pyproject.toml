@@ -1,1 +1,16 @@
-W2J1aWxkLXN5c3RlbV0KcmVxdWlyZXMgPSBbInNldHVwdG9vbHM+PTY0Il0KYnVpbGQtYmFja2VuZCA9ICJzZXR1cHRvb2xzLmJ1aWxkX21ldGEiCgpbcHJvamVjdF0KbmFtZSA9ICJzb2xjYXQtcGV0cmktbGFiIgp2ZXJzaW9uID0gIjEuMC4wIgpkZXNjcmlwdGlvbiA9ICJaZXJvLWRlcGVuZGVuY3kgUGV0cmkgTmV0IGNvbmN1cnJlbmN5IHNpbXVsYXRvciwgQkZTIHJlYWNoYWJpbGl0eSBncmFwaCBleHBsb3JlciwgZGVhZGxvY2sgY291bnRlcmV4YW1wbGUgZmluZGVyLCBhbmQgUC1pbnZhcmlhbnQgdmVyaWZpZXIiCnJlYWRtZSA9ICJSRUFETUUubWQiCnJlcXVpcmVzLXB5dGhvbiA9ICI+PTMuMTAiCmxpY2Vuc2UgPSB7dGV4dCA9ICJNSVQifQphdXRob3JzID0gW3tuYW1lID0gIlNPTENBVCIsIGVtYWlsID0gInNvbGNhdDEwMDdAdXNlcnMubm9yZXBseS5naXRodWIuY29tIn1dCnB5LW1vZHVsZXMgPSBbInBldHJpX2VuZ2luZSJdCgpbcHJvamVjdC5zY3JpcHRzXQpzb2xjYXQtcGV0cmkgPSAicGV0cmlfZW5naW5lOm1haW4iCg==
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solcat-petri-lab"
+version = "1.0.0"
+description = "Zero-dependency Petri Net concurrency simulator, BFS reachability graph explorer, deadlock counterexample finder, and P-invariant verifier"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "SOLCAT", email = "solcat1007@users.noreply.github.com"}]
+py-modules = ["petri_engine"]
+
+[project.scripts]
+solcat-petri = "petri_engine:main"

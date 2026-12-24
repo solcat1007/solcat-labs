@@ -1,1 +1,42 @@
-IyBTT0xDQVQgQ1NQIFZpcyDCtyDnuqbmnZ/mu6HotrMgKENTUCkgQUMtMyDlvKfnm7jlrrnkuI4gTVJWIOWbnua6r+axguino+W3peWdigoKWyFbQ0ldKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L3NvbGNhdC1jc3AtdmlzL2FjdGlvbnMvd29ya2Zsb3dzL2NpLnltbC9iYWRnZS5zdmcpXShodHRwczovL2dpdGh1Yi5jb20vc29sY2F0MTAwNy9zb2xjYXQtY3NwLXZpcy9hY3Rpb25zL3dvcmtmbG93cy9jaS55bWwpCiFbWmVybyBEZXBlbmRlbmNpZXNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvZGVwZW5kZW5jaWVzLXplcm8tc3VjY2VzcykKIVtQeXRob25dKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvcHl0aG9uLTMuMTAlMkItMzc3NkFCKQohW0xpY2Vuc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvbGljZW5zZS1NSVQtZ3JlZW4pCgo+ICoq5Zyo57q/5Lqk5LqS5bel5Z2KKirvvJpbaHR0cHM6Ly9zb2xjYXQxMDA3LmdpdGh1Yi5pby9zb2xjYXQtY3NwLXZpcy9dKGh0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LWNzcC12aXMvKQoK6Zu256ys5LiJ5pa55L6d6LWW55qEKirmnInpmZDln5/nuqbmnZ/mu6HotrPpl67popjvvIhDb25zdHJhaW50IFNhdGlzZmFjdGlvbiBQcm9ibGVtLCBDU1DvvIkqKuaxguino+S4juWPr+inhuWMluWvueavlOWunumqjOWupO+8jOWujOaVtOWunueOsCAqKk1hY2t3b3J0aCBBQy0zIOW8p+ebuOWuueS8oOaSrSoq44CBKipNUlbvvIjmnIDlsI/liankvZnlgLzvvIkrIERlZ3JlZSDlkK/lj5HlvI8qKuOAgSoqTENW77yI5pyA5bCR57qm5p2f5YC877yJKiog5Lul5Y+KICoqTUFD77yI5pCc57Si5Lit5Yqo5oCB57u05oqk5byn55u45a6577yJKirjgIIKCiMjIOaguOW/g+iDveWKmwoKMS4gKipBQy0zIOW8p+ebuOWuueS8oOaSreS4juWAmemAieW+ruagvOWunuaXtuWJquaenSoqCiAgIC0g5Zyo57q/5pWw54us6Z2i5p2/5Lit77yM5q+P5Liq5pyq6Kej5Y2V5YWD5qC85a6e5pe25riy5p+TIGAxLi45YCDlgJnpgInlvq7moLzvvIhQZW5jaWwgTWFya3PvvInvvIzlj6/ljZXni6zmiafooYwgQUMtMyDop4Llr5/lnKjpm7bnjJzmtYvjgIHpm7bliIbmlK/liY3mj5DkuIvlpoLkvZXmtojljrvlsYDpg6jkuI3lj6/og73lgJnpgInjgIIKMi4gKipNUlYgKyBMQ1YgKyBNQUMg5LiO5py057Sg5Zue5rqv5a+55ouN5Z+65YeGKioKICAgLSDlubbmjpLnu5/orqHlubblr7nmr5Tml6DlkK/lj5HlvI/nmoTmnLTntKDpobrluo/lm57muq/vvIhOYWl2ZSBCYWNrdHJhY2tpbmfvvInkuI4gYEFDLTMgKyBNUlYgKyBMQ1YgKyBNQUNgIOWcqOWxleW8gOaQnOe0ouagkeiKgueCueaVsOS4juWbnua6r+asoeaVsOS4iueahOmHj+e6p+W3ruW8guOAggozLiAqKuS6lOWll+WGhee9rue7j+WFuOS4jui/kOetueaOkuacn+WfuuWHhumXrumimCoqCiAgIC0gYHN1ZG9rdV9jbGFzc2ljYCAvIGBzdWRva3VfaGFyZGDvvJo5w5c5IOaVsOeLrO+8iDgxIOWPmOmHj++8jDE2MjAg5p2h5pyJ5ZCR5LiN562J5byn77yJCiAgIC0gYG5fcXVlZW5zXzhg77yaOCDnmoflkI7liJfkuI7lr7nop5Lnur/kupLmlqUgQ1NQCiAgIC0gYGNoaW5hX2NlbnRyYWxfY29sb3Jpbmdg77ya5Lit5Zu95Y2O5Lit5Y+K5ZGo6L655Y2B55yB5Yy66YK75o6l5Zyw5Zu+5Zub552A6ImyIENTUAogICAtIGBleGFtX3RpbWV0YWJsaW5nYO+8mumrmOagoSA4IOmXqOaguOW/g+S4k+S4muivvuaXtuauteehrOe6puadn+S4jumAieivvuWGsueqgeaOkuiAgyBDU1AKCiMjIOW/q+mAn+S4iuaJiwoKYGBgYmFzaAojIOWIl+WHuuWGhee9riBDU1Ag5Z+65YeG6Zeu6aKY5LiO57qm5p2f5byn6KeE5qihCnB5dGhvbiBjc3BfZW5naW5lLnB5IC0tbGlzdAoKIyDlr7nmi40gOCDnmoflkI7pl67popjkuIrmnLTntKDlm57muq/kuI4gTVJWK0xDVitNQUMg55qE5pCc57Si6IqC54K55bGV5byA5pWwCnB5dGhvbiBjc3BfZW5naW5lLnB5IC0tcHJvYmxlbSBuX3F1ZWVuc184IC0tY29tcGFyZQoKIyDmsYLop6Ppq5jpmr4gOXg5IOaVsOeLrOW5tui+k+WHuiBKU09OIOe7n+iuoQpweXRob24gY3NwX2VuZ2luZS5weSAtLXByb2JsZW0gc3Vkb2t1X2hhcmQgLS1qc29uCgojIOi/kOihjOWNleWFg+a1i+ivleWll+S7tgpweXRob24gLW0gdW5pdHRlc3QgZGlzY292ZXIgLXMgdGVzdHMgLXAgInRlc3RfKi5weSIgLXYKYGBgCgojIyDorrjlj6/ljY/orq4KCk1JVCDCqSAyMDI2IFNPTENBVCAoYHNvbGNhdDEwMDdgKQo=
+# SOLCAT CSP Vis · 约束满足 (CSP) AC-3 弧相容与 MRV 回溯求解工坊
+
+[![CI](https://github.com/solcat1007/solcat-csp-vis/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-csp-vis/actions/workflows/ci.yml)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **在线交互工坊**：[https://solcat1007.github.io/solcat-csp-vis/](https://solcat1007.github.io/solcat-csp-vis/)
+
+零第三方依赖的**有限域约束满足问题（Constraint Satisfaction Problem, CSP）**求解与可视化对比实验室，完整实现 **Mackworth AC-3 弧相容传播**、**MRV（最小剩余值）+ Degree 启发式**、**LCV（最少约束值）** 以及 **MAC（搜索中动态维护弧相容）**。
+
+## 核心能力
+
+1. **AC-3 弧相容传播与候选微格实时剪枝**
+   - 在线数独面板中，每个未解单元格实时渲染 `1..9` 候选微格（Pencil Marks），可单独执行 AC-3 观察在零猜测、零分支前提下如何消去局部不可能候选。
+2. **MRV + LCV + MAC 与朴素回溯对拍基准**
+   - 并排统计并对比无启发式的朴素顺序回溯（Naive Backtracking）与 `AC-3 + MRV + LCV + MAC` 在展开搜索树节点数与回溯次数上的量级差异。
+3. **五套内置经典与运筹排期基准问题**
+   - `sudoku_classic` / `sudoku_hard`：9×9 数独（81 变量，1620 条有向不等弧）
+   - `n_queens_8`：8 皇后列与对角线互斥 CSP
+   - `china_central_coloring`：中国华中及周边十省区邻接地图四着色 CSP
+   - `exam_timetabling`：高校 8 门核心专业课时段硬约束与选课冲突排考 CSP
+
+## 快速上手
+
+```bash
+# 列出内置 CSP 基准问题与约束弧规模
+python csp_engine.py --list
+
+# 对拍 8 皇后问题上朴素回溯与 MRV+LCV+MAC 的搜索节点展开数
+python csp_engine.py --problem n_queens_8 --compare
+
+# 求解高难 9x9 数独并输出 JSON 统计
+python csp_engine.py --problem sudoku_hard --json
+
+# 运行单元测试套件
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

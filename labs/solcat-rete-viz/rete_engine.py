@@ -1,1 +1,435 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiIKU09MQ0FUIFJldGUgRW5naW5lIOKAlCDpm7bkvp3otZYgUmV0ZSDnvZHnu5znvJbor5HlmajkuI7lop7ph4/mqKHlvI/ljLnphY3lhoXmoLgKPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0K5a6M5pW05a6e546wIENoYXJsZXMgRm9yZ3kgKDE5NzkpIOe7j+WFuCBSZXRlIOeul+azleaguOW/g+e7k+aehO+8mgogIOKAoiBBbHBoYSDnvZHnu5zoioLngrnlhbHkuqsgKFN0cnVjdHVyYWwgQWxwaGEgTm9kZSBTaGFyaW5nKe+8muebuOWQjOWNleS6i+Wunua1i+ivleWcqOWFqOe9keWPque8luivkeS4gOasoQogIOKAoiBBbHBoYSBNZW1vcnkgKM6xLeiusOW/huWMuinvvJrnvJPlrZjpgJrov4fljZXlsZ7mgKfmnaHku7bov4fmu6TnmoTlt6XkvZzorrDlv4blhYPntKAgKFdNRSkKICDigKIgQmV0YSBKb2luIE5vZGUgJiBCZXRhIE1lbW9yeSAozrIt6L+e5o6l5LiO6YOo5YiG5Yy56YWN6K6w5b+G5Yy6Ke+8muWinumHj+e7tOaKpOi3qOadoeS7tumDqOWIhuWMuemFjSBUb2tlbgogIOKAoiDlop7ph4/kuovlrp7mlq3oqIAgKGFzc2VydF9mYWN0KSDkuI7lop7ph4/kuovlrp7mkqTlm54gKHJldHJhY3RfZmFjdCnvvJrml6DpnIDlhajph4/ph43miavop4TliJnpm4YKICDigKIgUmV0ZSDlop7ph4/or4TkvLDmrKHmlbAgdnMg5py057Sg5YWo6YeP5omr5o+P6K+E5Lyw5qyh5pWw5Z+65YeG5a+55q+UIChiZW5jaG1hcmspCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IHN5cwpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gdHlwaW5nIGltcG9ydCBBbnksIENhbGxhYmxlLCBEaWN0LCBMaXN0LCBPcHRpb25hbCwgU2V0LCBUdXBsZQoKRUdHX0JBTk5FUiA9IHIiIiIKICBfX19fICAgX19fICBfICAgICBfX19fICAgIF8gIF9fX19fICAgX19fXyAgX19fX18gX19fX18gX19fX18KIC8gX19ffCAvIF8gXHwgfCAgIC8gX19ffCAgLyBcfF8gICBffCB8ICBfIFx8IF9fX198XyAgIF98IF9fX198CiBcX19fIFx8IHwgfCB8IHwgIHwgfCAgICAgLyBfIFwgfCB8ICAgfCB8XykgfCAgX3wgICB8IHwgfCAgX3wKICBfX18pIHwgfF98IHwgfF9ffCB8X19fIC8gX19fIFx8IHwgICB8ICBfIDx8IHxfX18gIHwgfCB8IHxfX18KIHxfX19fLyBcX19fL3xfX19fX1xfX19fL18vICAgXF9cX3wgICB8X3wgXF9cX19fX198IHxffCB8X19fX198CiAgIFNPTENBVCBSRVRFIENPTVBJTEVSIHYxLjAgwrcgQWxwaGEvQmV0YSBJbmNyZW1lbnRhbCBNYXRjaGVyCiAgICLku6Xnqbrpl7TmjaLml7bpl7TvvIznlKjmnInlkJHml6Dnjq/orrDlv4bnvZHmtojpmaTmr4/kuIDmrKHph43lpI3ljLnphY3jgIIiCiIiIgoKCkBkYXRhY2xhc3MoZnJvemVuPVRydWUpCmNsYXNzIFdNRToKICAgICIiIldvcmtpbmcgTWVtb3J5IEVsZW1lbnTvvIjlt6XkvZzorrDlv4bkuK3nmoTkuIDmnaHljp/lrZDkuovlrp7vvInjgIIiIiIKICAgIGF0dHI6IHN0cgogICAgb3BfdmFsOiBBbnkKICAgIGNmOiBmbG9hdCA9IDEuMAoKICAgIGRlZiBsYWJlbChzZWxmKSAtPiBzdHI6CiAgICAgICAgcmV0dXJuIGYie3NlbGYuYXR0cn09e3NlbGYub3BfdmFsfSIKCgpAZGF0YWNsYXNzKGZyb3plbj1UcnVlKQpjbGFzcyBQYXR0ZXJuOgogICAgIiIi5Y2V5p2h5Lu25qih5byP5rWL6K+V77ya5rWL6K+VIFdNRS5hdHRyIOS4jiBXTUUub3BfdmFsIOaYr+WQpua7oei2s+aMh+Wumueul+WtkOOAgiIiIgogICAgYXR0cjogc3RyCiAgICBvcDogc3RyICAgICAgICAjICI9PSIgfCAiIT0iIHwgIj4iIHwgIj49IiB8ICI8IiB8ICI8PSIgfCAiY29udGFpbnMiCiAgICB2YWx1ZTogQW55CgogICAgZGVmIHNpZ25hdHVyZShzZWxmKSAtPiBUdXBsZVtzdHIsIHN0ciwgc3RyXToKICAgICAgICByZXR1cm4gKHNlbGYuYXR0ciwgc2VsZi5vcCwganNvbi5kdW1wcyhzZWxmLnZhbHVlLCBlbnN1cmVfYXNjaWk9RmFsc2UsIHNvcnRfa2V5cz1UcnVlKSkKCiAgICBkZWYgbGFiZWwoc2VsZikgLT4gc3RyOgogICAgICAgIHJldHVybiBmIntzZWxmLmF0dHJ9IHtzZWxmLm9wfSB7c2VsZi52YWx1ZX0iCgogICAgZGVmIG1hdGNoZXMoc2VsZiwgd21lOiBXTUUpIC0+IGJvb2w6CiAgICAgICAgaWYgd21lLmF0dHIgIT0gc2VsZi5hdHRyOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICB2ID0gd21lLm9wX3ZhbAogICAgICAgIHRyeToKICAgICAgICAgICAgaWYgc2VsZi5vcCA9PSAiPT0iOgogICAgICAgICAgICAgICAgcmV0dXJuIHYgPT0gc2VsZi52YWx1ZQogICAgICAgICAgICBpZiBzZWxmLm9wID09ICIhPSI6CiAgICAgICAgICAgICAgICByZXR1cm4gdiAhPSBzZWxmLnZhbHVlCiAgICAgICAgICAgIGlmIHNlbGYub3AgPT0gIj4iOgogICAgICAgICAgICAgICAgcmV0dXJuIHYgPiBzZWxmLnZhbHVlCiAgICAgICAgICAgIGlmIHNlbGYub3AgPT0gIj49IjoKICAgICAgICAgICAgICAgIHJldHVybiB2ID49IHNlbGYudmFsdWUKICAgICAgICAgICAgaWYgc2VsZi5vcCA9PSAiPCI6CiAgICAgICAgICAgICAgICByZXR1cm4gdiA8IHNlbGYudmFsdWUKICAgICAgICAgICAgaWYgc2VsZi5vcCA9PSAiPD0iOgogICAgICAgICAgICAgICAgcmV0dXJuIHYgPD0gc2VsZi52YWx1ZQogICAgICAgICAgICBpZiBzZWxmLm9wID09ICJjb250YWlucyI6CiAgICAgICAgICAgICAgICByZXR1cm4gc2VsZi52YWx1ZSBpbiB2CiAgICAgICAgZXhjZXB0IFR5cGVFcnJvcjoKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgcmV0dXJuIEZhbHNlCgoKQGRhdGFjbGFzcyhmcm96ZW49VHJ1ZSkKY2xhc3MgVG9rZW46CiAgICAiIiJCZXRhIOe9kee7nOS4reeahOmDqOWIhuWMuemFjemTvu+8iOS4jeWPr+WPmOWFg+e7hOS+v+S6jueyvuehruWinuWIoOS4juaSpOWbnu+8ieOAgiIiIgogICAgd21lczogVHVwbGVbV01FLCAuLi5dID0gKCkKCiAgICBkZWYgZXh0ZW5kKHNlbGYsIHdtZTogV01FKSAtPiAiVG9rZW4iOgogICAgICAgIHJldHVybiBUb2tlbihzZWxmLndtZXMgKyAod21lLCkpCgogICAgZGVmIGNvbnRhaW5zKHNlbGYsIHdtZTogV01FKSAtPiBib29sOgogICAgICAgIHJldHVybiB3bWUgaW4gc2VsZi53bWVzCgogICAgZGVmIG1pbl9jZihzZWxmKSAtPiBmbG9hdDoKICAgICAgICByZXR1cm4gbWluKCh3LmNmIGZvciB3IGluIHNlbGYud21lcyksIGRlZmF1bHQ9MS4wKQoKCkBkYXRhY2xhc3MKY2xhc3MgUHJvZHVjdGlvblJ1bGU6CiAgICBpZDogc3RyCiAgICBuYW1lOiBzdHIKICAgIHBhdHRlcm5zOiBMaXN0W1BhdHRlcm5dCiAgICBjb25jbHVzaW9uOiBzdHIKICAgIGNmOiBmbG9hdCA9IDAuOQogICAgcHJpb3JpdHk6IGludCA9IDUKCgpjbGFzcyBBbHBoYU1lbW9yeToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBub2RlX2lkOiBzdHIsIHBhdHRlcm46IFBhdHRlcm4pIC0+IE5vbmU6CiAgICAgICAgc2VsZi5pZCA9IG5vZGVfaWQKICAgICAgICBzZWxmLnBhdHRlcm4gPSBwYXR0ZXJuCiAgICAgICAgc2VsZi5pdGVtczogTGlzdFtXTUVdID0gW10KICAgICAgICBzZWxmLnN1Y2Nlc3NvcnM6IExpc3RbQmV0YUpvaW5Ob2RlXSA9IFtdCgogICAgZGVmIGFjdGl2YXRlX2FkZChzZWxmLCB3bWU6IFdNRSkgLT4gTm9uZToKICAgICAgICBpZiB3bWUgaW4gc2VsZi5pdGVtczoKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgc2VsZi5pdGVtcy5hcHBlbmQod21lKQogICAgICAgIGZvciBzdWNjIGluIHNlbGYuc3VjY2Vzc29yczoKICAgICAgICAgICAgc3VjYy5yaWdodF9hY3RpdmF0ZV9hZGQod21lKQoKICAgIGRlZiBhY3RpdmF0ZV9yZW1vdmUoc2VsZiwgd21lOiBXTUUpIC0+IE5vbmU6CiAgICAgICAgaWYgd21lIG5vdCBpbiBzZWxmLml0ZW1zOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLml0ZW1zLnJlbW92ZSh3bWUpCiAgICAgICAgZm9yIHN1Y2MgaW4gc2VsZi5zdWNjZXNzb3JzOgogICAgICAgICAgICBzdWNjLnJpZ2h0X2FjdGl2YXRlX3JlbW92ZSh3bWUpCgoKY2xhc3MgQmV0YU1lbW9yeToKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBub2RlX2lkOiBzdHIsIGlzX2R1bW15X3Jvb3Q6IGJvb2wgPSBGYWxzZSkgLT4gTm9uZToKICAgICAgICBzZWxmLmlkID0gbm9kZV9pZAogICAgICAgIHNlbGYudG9rZW5zOiBMaXN0W1Rva2VuXSA9IFtUb2tlbigoKSldIGlmIGlzX2R1bW15X3Jvb3QgZWxzZSBbXQogICAgICAgIHNlbGYuc3VjY2Vzc29yczogTGlzdFtCZXRhSm9pbk5vZGVdID0gW10KICAgICAgICBzZWxmLnRlcm1pbmFsczogTGlzdFtUZXJtaW5hbE5vZGVdID0gW10KCiAgICBkZWYgYWRkX3Rva2VuKHNlbGYsIHRvazogVG9rZW4pIC0+IE5vbmU6CiAgICAgICAgaWYgdG9rIGluIHNlbGYudG9rZW5zOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLnRva2Vucy5hcHBlbmQodG9rKQogICAgICAgIGZvciBqIGluIHNlbGYuc3VjY2Vzc29yczoKICAgICAgICAgICAgai5sZWZ0X2FjdGl2YXRlX2FkZCh0b2spCiAgICAgICAgZm9yIHRlcm0gaW4gc2VsZi50ZXJtaW5hbHM6CiAgICAgICAgICAgIHRlcm0uYWN0aXZhdGVfYWRkKHRvaykKCiAgICBkZWYgcmVtb3ZlX3Rva2VuX3dpdGhfd21lKHNlbGYsIHdtZTogV01FKSAtPiBOb25lOgogICAgICAgIHJlbW92ZWQgPSBbdCBmb3IgdCBpbiBzZWxmLnRva2VucyBpZiB0LmNvbnRhaW5zKHdtZSldCiAgICAgICAgaWYgbm90IHJlbW92ZWQ6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYudG9rZW5zID0gW3QgZm9yIHQgaW4gc2VsZi50b2tlbnMgaWYgbm90IHQuY29udGFpbnMod21lKV0KICAgICAgICBmb3IgaiBpbiBzZWxmLnN1Y2Nlc3NvcnM6CiAgICAgICAgICAgIGoucHJvcGFnYXRlX3JldHJhY3Qod21lKQogICAgICAgIGZvciB0ZXJtIGluIHNlbGYudGVybWluYWxzOgogICAgICAgICAgICB0ZXJtLnJldHJhY3Rfd21lKHdtZSkKCgpjbGFzcyBCZXRhSm9pbk5vZGU6CiAgICBkZWYgX19pbml0X18oCiAgICAgICAgc2VsZiwKICAgICAgICBub2RlX2lkOiBzdHIsCiAgICAgICAgbGVmdF9tZW06IEJldGFNZW1vcnksCiAgICAgICAgcmlnaHRfYWxwaGE6IEFscGhhTWVtb3J5LAogICAgICAgIG91dF9tZW06IEJldGFNZW1vcnksCiAgICAgICAgZXZhbF9ob29rOiBDYWxsYWJsZVtbXSwgTm9uZV0sCiAgICApIC0+IE5vbmU6CiAgICAgICAgc2VsZi5pZCA9IG5vZGVfaWQKICAgICAgICBzZWxmLmxlZnRfbWVtID0gbGVmdF9tZW0KICAgICAgICBzZWxmLnJpZ2h0X2FscGhhID0gcmlnaHRfYWxwaGEKICAgICAgICBzZWxmLm91dF9tZW0gPSBvdXRfbWVtCiAgICAgICAgc2VsZi5fZXZhbF9ob29rID0gZXZhbF9ob29rCgogICAgZGVmIGxlZnRfYWN0aXZhdGVfYWRkKHNlbGYsIHRvazogVG9rZW4pIC0+IE5vbmU6CiAgICAgICAgZm9yIHdtZSBpbiBsaXN0KHNlbGYucmlnaHRfYWxwaGEuaXRlbXMpOgogICAgICAgICAgICBzZWxmLl9ldmFsX2hvb2soKQogICAgICAgICAgICBzZWxmLm91dF9tZW0uYWRkX3Rva2VuKHRvay5leHRlbmQod21lKSkKCiAgICBkZWYgcmlnaHRfYWN0aXZhdGVfYWRkKHNlbGYsIHdtZTogV01FKSAtPiBOb25lOgogICAgICAgIGZvciB0b2sgaW4gbGlzdChzZWxmLmxlZnRfbWVtLnRva2Vucyk6CiAgICAgICAgICAgIHNlbGYuX2V2YWxfaG9vaygpCiAgICAgICAgICAgIHNlbGYub3V0X21lbS5hZGRfdG9rZW4odG9rLmV4dGVuZCh3bWUpKQoKICAgIGRlZiByaWdodF9hY3RpdmF0ZV9yZW1vdmUoc2VsZiwgd21lOiBXTUUpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5vdXRfbWVtLnJlbW92ZV90b2tlbl93aXRoX3dtZSh3bWUpCgogICAgZGVmIHByb3BhZ2F0ZV9yZXRyYWN0KHNlbGYsIHdtZTogV01FKSAtPiBOb25lOgogICAgICAgIHNlbGYub3V0X21lbS5yZW1vdmVfdG9rZW5fd2l0aF93bWUod21lKQoKCkBkYXRhY2xhc3MKY2xhc3MgQWN0aXZhdGlvbjoKICAgIHJ1bGU6IFByb2R1Y3Rpb25SdWxlCiAgICB0b2tlbjogVG9rZW4KICAgIGVmZmVjdGl2ZV9jZjogZmxvYXQKCgpjbGFzcyBUZXJtaW5hbE5vZGU6CiAgICBkZWYgX19pbml0X18oc2VsZiwgbm9kZV9pZDogc3RyLCBydWxlOiBQcm9kdWN0aW9uUnVsZSwgYWdlbmRhX2NiOiBDYWxsYWJsZVtbc3RyLCBBY3RpdmF0aW9uXSwgTm9uZV0pIC0+IE5vbmU6CiAgICAgICAgc2VsZi5pZCA9IG5vZGVfaWQKICAgICAgICBzZWxmLnJ1bGUgPSBydWxlCiAgICAgICAgc2VsZi5hY3RpdmF0aW9uczogTGlzdFtBY3RpdmF0aW9uXSA9IFtdCiAgICAgICAgc2VsZi5fYWdlbmRhX2NiID0gYWdlbmRhX2NiCgogICAgZGVmIGFjdGl2YXRlX2FkZChzZWxmLCB0b2s6IFRva2VuKSAtPiBOb25lOgogICAgICAgIGFjdCA9IEFjdGl2YXRpb24oc2VsZi5ydWxlLCB0b2ssIHJvdW5kKHRvay5taW5fY2YoKSAqIHNlbGYucnVsZS5jZiwgNCkpCiAgICAgICAgc2VsZi5hY3RpdmF0aW9ucy5hcHBlbmQoYWN0KQogICAgICAgIHNlbGYuX2FnZW5kYV9jYigiQUREIiwgYWN0KQoKICAgIGRlZiByZXRyYWN0X3dtZShzZWxmLCB3bWU6IFdNRSkgLT4gTm9uZToKICAgICAgICBrZXB0ID0gW10KICAgICAgICBmb3IgYWN0IGluIHNlbGYuYWN0aXZhdGlvbnM6CiAgICAgICAgICAgIGlmIGFjdC50b2tlbi5jb250YWlucyh3bWUpOgogICAgICAgICAgICAgICAgc2VsZi5fYWdlbmRhX2NiKCJSRU1PVkUiLCBhY3QpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBrZXB0LmFwcGVuZChhY3QpCiAgICAgICAgc2VsZi5hY3RpdmF0aW9ucyA9IGtlcHQKCgpjbGFzcyBSZXRlTmV0d29yazoKICAgICIiIuWujOaVtOeahCBSZXRlIOe8luivkeS4juWinumHj+W3peS9nOiusOW/huaOqOeQhuacuuOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmKSAtPiBOb25lOgogICAgICAgIHNlbGYucnVsZXM6IExpc3RbUHJvZHVjdGlvblJ1bGVdID0gW10KICAgICAgICBzZWxmLndvcmtpbmdfbWVtb3J5OiBTZXRbV01FXSA9IHNldCgpCiAgICAgICAgc2VsZi5hbHBoYV9ieV9hdHRyOiBEaWN0W3N0ciwgTGlzdFtBbHBoYU1lbW9yeV1dID0ge30KICAgICAgICBzZWxmLmFscGhhX3Bvb2w6IERpY3RbVHVwbGVbc3RyLCBzdHIsIHN0cl0sIEFscGhhTWVtb3J5XSA9IHt9CiAgICAgICAgc2VsZi5iZXRhX3Jvb3QgPSBCZXRhTWVtb3J5KCJCMCIsIGlzX2R1bW15X3Jvb3Q9VHJ1ZSkKICAgICAgICBzZWxmLmpvaW5fcG9vbDogRGljdFtUdXBsZVtzdHIsIHN0cl0sIEJldGFKb2luTm9kZV0gPSB7fQogICAgICAgIHNlbGYuYmV0YV9tZW1vcmllczogTGlzdFtCZXRhTWVtb3J5XSA9IFtzZWxmLmJldGFfcm9vdF0KICAgICAgICBzZWxmLmpvaW5fbm9kZXM6IExpc3RbQmV0YUpvaW5Ob2RlXSA9IFtdCiAgICAgICAgc2VsZi50ZXJtaW5hbHM6IExpc3RbVGVybWluYWxOb2RlXSA9IFtdCiAgICAgICAgc2VsZi5hZ2VuZGE6IExpc3RbQWN0aXZhdGlvbl0gPSBbXQogICAgICAgIHNlbGYuZXZhbF9jb3VudDogaW50ID0gMAogICAgICAgIHNlbGYuZXZlbnRzOiBMaXN0W3N0cl0gPSBbXQoKICAgIGRlZiBfYnVtcF9ldmFsKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5ldmFsX2NvdW50ICs9IDEKCiAgICBkZWYgX29uX2FnZW5kYV9jaGFuZ2Uoc2VsZiwgb3A6IHN0ciwgYWN0OiBBY3RpdmF0aW9uKSAtPiBOb25lOgogICAgICAgIGlmIG9wID09ICJBREQiOgogICAgICAgICAgICBzZWxmLmFnZW5kYS5hcHBlbmQoYWN0KQogICAgICAgICAgICBzZWxmLmV2ZW50cy5hcHBlbmQoZiIrQUdFTkRBIFt7YWN0LnJ1bGUuaWR9XSB7YWN0LnJ1bGUuY29uY2x1c2lvbn0gKENGPXthY3QuZWZmZWN0aXZlX2NmOi4yZn0pIikKICAgICAgICBlbHNlOgogICAgICAgICAgICBzZWxmLmFnZW5kYSA9IFthIGZvciBhIGluIHNlbGYuYWdlbmRhIGlmIG5vdCAoYS5ydWxlLmlkID09IGFjdC5ydWxlLmlkIGFuZCBhLnRva2VuID09IGFjdC50b2tlbildCiAgICAgICAgICAgIHNlbGYuZXZlbnRzLmFwcGVuZChmIi1BR0VOREEgW3thY3QucnVsZS5pZH1dIOaSpOWbniB7YWN0LnJ1bGUuY29uY2x1c2lvbn0iKQogICAgICAgIHNlbGYuYWdlbmRhLnNvcnQoa2V5PWxhbWJkYSBhOiAoLWEucnVsZS5wcmlvcml0eSwgLWEuZWZmZWN0aXZlX2NmLCBhLnJ1bGUuaWQpKQoKICAgIGRlZiBjb21waWxlX3J1bGUoc2VsZiwgcnVsZTogUHJvZHVjdGlvblJ1bGUpIC0+IFRlcm1pbmFsTm9kZToKICAgICAgICBzZWxmLnJ1bGVzLmFwcGVuZChydWxlKQogICAgICAgIGN1cnJfYmV0YSA9IHNlbGYuYmV0YV9yb290CiAgICAgICAgZm9yIHBhdCBpbiBydWxlLnBhdHRlcm5zOgogICAgICAgICAgICBzaWcgPSBwYXQuc2lnbmF0dXJlKCkKICAgICAgICAgICAgaWYgc2lnIG5vdCBpbiBzZWxmLmFscGhhX3Bvb2w6CiAgICAgICAgICAgICAgICBhbSA9IEFscGhhTWVtb3J5KGYiQXtsZW4oc2VsZi5hbHBoYV9wb29sKSArIDF9IiwgcGF0KQogICAgICAgICAgICAgICAgc2VsZi5hbHBoYV9wb29sW3NpZ10gPSBhbQogICAgICAgICAgICAgICAgc2VsZi5hbHBoYV9ieV9hdHRyLnNldGRlZmF1bHQocGF0LmF0dHIsIFtdKS5hcHBlbmQoYW0pCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBhbSA9IHNlbGYuYWxwaGFfcG9vbFtzaWddCgogICAgICAgICAgICBqa2V5ID0gKGN1cnJfYmV0YS5pZCwgYW0uaWQpCiAgICAgICAgICAgIGlmIGprZXkgaW4gc2VsZi5qb2luX3Bvb2w6CiAgICAgICAgICAgICAgICBjdXJyX2JldGEgPSBzZWxmLmpvaW5fcG9vbFtqa2V5XS5vdXRfbWVtCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBuZXh0X2JtID0gQmV0YU1lbW9yeShmIkJ7bGVuKHNlbGYuYmV0YV9tZW1vcmllcyl9IikKICAgICAgICAgICAgICAgIHNlbGYuYmV0YV9tZW1vcmllcy5hcHBlbmQobmV4dF9ibSkKICAgICAgICAgICAgICAgIGpuID0gQmV0YUpvaW5Ob2RlKGYiSntsZW4oc2VsZi5qb2luX25vZGVzKSArIDF9IiwgY3Vycl9iZXRhLCBhbSwgbmV4dF9ibSwgc2VsZi5fYnVtcF9ldmFsKQogICAgICAgICAgICAgICAgc2VsZi5qb2luX25vZGVzLmFwcGVuZChqbikKICAgICAgICAgICAgICAgIHNlbGYuam9pbl9wb29sW2prZXldID0gam4KICAgICAgICAgICAgICAgIGN1cnJfYmV0YS5zdWNjZXNzb3JzLmFwcGVuZChqbikKICAgICAgICAgICAgICAgIGFtLnN1Y2Nlc3NvcnMuYXBwZW5kKGpuKQogICAgICAgICAgICAgICAgY3Vycl9iZXRhID0gbmV4dF9ibQoKICAgICAgICB0ZXJtID0gVGVybWluYWxOb2RlKGYiVF97cnVsZS5pZH0iLCBydWxlLCBzZWxmLl9vbl9hZ2VuZGFfY2hhbmdlKQogICAgICAgIGN1cnJfYmV0YS50ZXJtaW5hbHMuYXBwZW5kKHRlcm0pCiAgICAgICAgc2VsZi50ZXJtaW5hbHMuYXBwZW5kKHRlcm0pCiAgICAgICAgcmV0dXJuIHRlcm0KCiAgICBkZWYgYXNzZXJ0X2ZhY3Qoc2VsZiwgd21lOiBXTUUpIC0+IE5vbmU6CiAgICAgICAgaWYgd21lIGluIHNlbGYud29ya2luZ19tZW1vcnk6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYud29ya2luZ19tZW1vcnkuYWRkKHdtZSkKICAgICAgICBzZWxmLmV2ZW50cy5hcHBlbmQoZiJBU1NFUlQge3dtZS5sYWJlbCgpfSAoQ0Y9e3dtZS5jZjouMmZ9KSIpCiAgICAgICAgZm9yIGFtIGluIHNlbGYuYWxwaGFfYnlfYXR0ci5nZXQod21lLmF0dHIsIFtdKToKICAgICAgICAgICAgc2VsZi5fYnVtcF9ldmFsKCkKICAgICAgICAgICAgaWYgYW0ucGF0dGVybi5tYXRjaGVzKHdtZSk6CiAgICAgICAgICAgICAgICBhbS5hY3RpdmF0ZV9hZGQod21lKQoKICAgIGRlZiByZXRyYWN0X2ZhY3Qoc2VsZiwgd21lOiBXTUUpIC0+IE5vbmU6CiAgICAgICAgaWYgd21lIG5vdCBpbiBzZWxmLndvcmtpbmdfbWVtb3J5OgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzZWxmLndvcmtpbmdfbWVtb3J5LnJlbW92ZSh3bWUpCiAgICAgICAgc2VsZi5ldmVudHMuYXBwZW5kKGYiUkVUUkFDVCB7d21lLmxhYmVsKCl9IikKICAgICAgICBmb3IgYW0gaW4gc2VsZi5hbHBoYV9ieV9hdHRyLmdldCh3bWUuYXR0ciwgW10pOgogICAgICAgICAgICBhbS5hY3RpdmF0ZV9yZW1vdmUod21lKQoKICAgIGRlZiBzdGF0cyhzZWxmKSAtPiBEaWN0W3N0ciwgaW50XToKICAgICAgICB0b3RhbF9yYXdfcGF0dGVybnMgPSBzdW0obGVuKHIucGF0dGVybnMpIGZvciByIGluIHNlbGYucnVsZXMpCiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgInJ1bGVzIjogbGVuKHNlbGYucnVsZXMpLAogICAgICAgICAgICAicmF3X3BhdHRlcm5zIjogdG90YWxfcmF3X3BhdHRlcm5zLAogICAgICAgICAgICAic2hhcmVkX2FscGhhX25vZGVzIjogbGVuKHNlbGYuYWxwaGFfcG9vbCksCiAgICAgICAgICAgICJzaGFyZWRfam9pbl9ub2RlcyI6IGxlbihzZWxmLmpvaW5fbm9kZXMpLAogICAgICAgICAgICAid21lX2NvdW50IjogbGVuKHNlbGYud29ya2luZ19tZW1vcnkpLAogICAgICAgICAgICAiYWN0aXZlX2FnZW5kYSI6IGxlbihzZWxmLmFnZW5kYSksCiAgICAgICAgICAgICJyZXRlX2V2YWx1YXRpb25zIjogc2VsZi5ldmFsX2NvdW50LAogICAgICAgIH0KCiAgICBkZWYgdG9fbWVybWFpZChzZWxmKSAtPiBzdHI6CiAgICAgICAgbGluZXMgPSBbImZsb3djaGFydCBMUiIsICcgIFJPT1QoKCJXTUUgUm9vdCIpKSddCiAgICAgICAgZm9yIGFtIGluIHNlbGYuYWxwaGFfcG9vbC52YWx1ZXMoKToKICAgICAgICAgICAgbGJsID0gYW0ucGF0dGVybi5sYWJlbCgpLnJlcGxhY2UoJyInLCAiJyIpCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmJyAge2FtLmlkfVsizrEge2FtLmlkfToge2xibH0gKHtsZW4oYW0uaXRlbXMpfSkiXScpCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmIiAgUk9PVCAtLT4ge2FtLmlkfSIpCiAgICAgICAgZm9yIGpuIGluIHNlbGYuam9pbl9ub2RlczoKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYnICB7am4uaWR9e3sizrIge2puLmlkfSAodG9rZW5zPXtsZW4oam4ub3V0X21lbS50b2tlbnMpfSkifX0nKQogICAgICAgICAgICBpZiBqbi5sZWZ0X21lbS5pZCAhPSAiQjAiOgogICAgICAgICAgICAgICAgcGFyZW50X2ogPSBuZXh0KCh4LmlkIGZvciB4IGluIHNlbGYuam9pbl9ub2RlcyBpZiB4Lm91dF9tZW0uaWQgPT0gam4ubGVmdF9tZW0uaWQpLCBOb25lKQogICAgICAgICAgICAgICAgaWYgcGFyZW50X2o6CiAgICAgICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiICB7cGFyZW50X2p9IC0tPiB7am4uaWR9IikKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYiICB7am4ucmlnaHRfYWxwaGEuaWR9IC0tPiB7am4uaWR9IikKICAgICAgICAgICAgZm9yIHRlcm0gaW4gam4ub3V0X21lbS50ZXJtaW5hbHM6CiAgICAgICAgICAgICAgICBjb25jbCA9IHRlcm0ucnVsZS5jb25jbHVzaW9uLnJlcGxhY2UoJyInLCAiJyIpCiAgICAgICAgICAgICAgICBsaW5lcy5hcHBlbmQoZicgIHt0ZXJtLmlkfShbInt0ZXJtLnJ1bGUuaWR9OiB7Y29uY2x9Il0pJykKICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZChmIiAge2puLmlkfSA9PT4ge3Rlcm0uaWR9IikKICAgICAgICByZXR1cm4gIlxuIi5qb2luKGxpbmVzKQoKCmRlZiBidWlsZF9kZW1vX25ldHdvcmsoKSAtPiBSZXRlTmV0d29yazoKICAgIG5ldCA9IFJldGVOZXR3b3JrKCkKICAgIHJ1bGVzID0gWwogICAgICAgIFByb2R1Y3Rpb25SdWxlKCJIVy0wMSIsICLlhoXlrZjmiJbmmL7ljaHoh6rmo4DmiqXoraYiLCBbCiAgICAgICAgICAgIFBhdHRlcm4oIueUtea6kOeBryIsICI9PSIsICLkuq4iKSwgUGF0dGVybigi6aOO5omHIiwgIj09IiwgIui9rCIpLCBQYXR0ZXJuKCLnlLvpnaIiLCAiPT0iLCAi5peg5L+h5Y+3IiksIFBhdHRlcm4oIuicgum4oyIsICI9PSIsICIx6ZW/MuefrSIpCiAgICAgICAgXSwgIuaYvuWNoeaIluaYvuWtmOiHquajgOWksei0pSIsIGNmPTAuOTQsIHByaW9yaXR5PTEwKSwKICAgICAgICBQcm9kdWN0aW9uUnVsZSgiSFctMDIiLCAi6Z2Z6buY6buR5bGP5o6S6ZqcIiwgWwogICAgICAgICAgICBQYXR0ZXJuKCLnlLXmupDnga8iLCAiPT0iLCAi5LquIiksIFBhdHRlcm4oIumjjuaJhyIsICI9PSIsICLovawiKSwgUGF0dGVybigi55S76Z2iIiwgIj09IiwgIuaXoOS/oeWPtyIpLCBQYXR0ZXJuKCLonILpuKMiLCAiPT0iLCAi5pegIikKICAgICAgICBdLCAi6KeG6aKR57q/5p2Q5oiW5YaF5a2Y6YeR5omL5oyH5o6l6Kem5LiN6ImvIiwgY2Y9MC44NiwgcHJpb3JpdHk9OCksCiAgICAgICAgUHJvZHVjdGlvblJ1bGUoIkhXLTAzIiwgIumrmOa4qei/h+i9veS/neaKpCIsIFsKICAgICAgICAgICAgUGF0dGVybigi55S15rqQ54GvIiwgIj09IiwgIuS6riIpLCBQYXR0ZXJuKCLpo47miYciLCAiPT0iLCAi6L2sIiksIFBhdHRlcm4oIkNQVea4qeW6piIsICI+PSIsIDkyKQogICAgICAgIF0sICLmlaPng63lmajlpLHmlYjop6blj5Hng63pmY3popEiLCBjZj0wLjkxLCBwcmlvcml0eT05KSwKICAgICAgICBQcm9kdWN0aW9uUnVsZSgiUFNVLTAxIiwgIuWujOWFqOaWreeUteaVhemanCIsIFsKICAgICAgICAgICAgUGF0dGVybigi55S15rqQ54GvIiwgIj09IiwgIueBrSIpLCBQYXR0ZXJuKCLpo47miYciLCAiPT0iLCAi5YGcIikKICAgICAgICBdLCAiUFNVIOeUtea6kOS+m+W6lOWZqOaIluW8gOWFs+i3s+e6v+aVhemanCIsIGNmPTAuOTUsIHByaW9yaXR5PTEwKSwKICAgIF0KICAgIGZvciByIGluIHJ1bGVzOgogICAgICAgIG5ldC5jb21waWxlX3J1bGUocikKICAgIHJldHVybiBuZXQKCgpkZWYgcnVuX2JlbmNobWFyayhudW1fcnVsZXM6IGludCA9IDEyMCkgLT4gRGljdFtzdHIsIEFueV06CiAgICAiIiLlr7nmr5TlhbHkuqvliY3nvIDop4TliJnpm4bkuIogUmV0ZSDlop7ph4/mjqjnkIbkuI7mnLTntKDlhajph4/nur/mgKfmiavmj4/nmoTmnaHku7bmr5TovoPmrKHmlbDjgIIiIiIKICAgIG5ldCA9IFJldGVOZXR3b3JrKCkKICAgIHJ1bGVzOiBMaXN0W1Byb2R1Y3Rpb25SdWxlXSA9IFtdCiAgICBmb3IgaSBpbiByYW5nZShudW1fcnVsZXMpOgogICAgICAgIHJ1bGVzLmFwcGVuZChQcm9kdWN0aW9uUnVsZSgKICAgICAgICAgICAgZiJSLXtpKzE6MDNkfSIsCiAgICAgICAgICAgIGYi5aSN5ZCI55uR5o6n6KeE5YiZICN7aSsxfSIsCiAgICAgICAgICAgIFsKICAgICAgICAgICAgICAgIFBhdHRlcm4oIumbhue+pOeKtuaAgSIsICI9PSIsICLlnKjnur8iKSwKICAgICAgICAgICAgICAgIFBhdHRlcm4oIue9keWFs+aOoumSiCIsICI9PSIsICLmraPluLgiKSwKICAgICAgICAgICAgICAgIFBhdHRlcm4oZiLliIbniYdfe2kgJSAxMn0iLCAiPT0iLCAi5ZGK6K2mIiksCiAgICAgICAgICAgICAgICBQYXR0ZXJuKCLplJnor6/njofmoaPkvY0iLCAiPj0iLCAoaSAlIDUpICsgMSksCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgIGYi6Kem5Y+R5YiG54mHX3tpICUgMTJ96Ieq5Yqo54aU5patI3tpKzF9IiwKICAgICAgICApKQogICAgICAgIG5ldC5jb21waWxlX3J1bGUocnVsZXNbLTFdKQoKICAgIHN0cmVhbSA9IFsKICAgICAgICBXTUUoIumbhue+pOeKtuaAgSIsICLlnKjnur8iKSwKICAgICAgICBXTUUoIue9keWFs+aOoumSiCIsICLmraPluLgiKSwKICAgICAgICBXTUUoIuWIhueJh18zIiwgIuWRiuitpiIpLAogICAgICAgIFdNRSgi6ZSZ6K+v546H5qGj5L2NIiwgNCksCiAgICAgICAgV01FKCLml6DlhbPmjIfmoIdfQSIsIDEwMCksCiAgICAgICAgV01FKCLml6DlhbPmjIfmoIdfQiIsIDIwMCksCiAgICBdCgogICAgbmFpdmVfZXZhbHMgPSAwCiAgICB3bV9saXN0OiBMaXN0W1dNRV0gPSBbXQogICAgZm9yIHcgaW4gc3RyZWFtOgogICAgICAgIG5ldC5hc3NlcnRfZmFjdCh3KQogICAgICAgIHdtX2xpc3QuYXBwZW5kKHcpCiAgICAgICAgIyBOYWl2ZSBmdWxsIHNjYW4gcmUtZXZhbHVhdGVzIGFsbCBydWxlcyBhZ2FpbnN0IGN1cnJlbnQgV00gb24gZXZlcnkgZmFjdCB1cGRhdGUKICAgICAgICBmb3IgciBpbiBydWxlczoKICAgICAgICAgICAgZm9yIHBhdCBpbiByLnBhdHRlcm5zOgogICAgICAgICAgICAgICAgZm9yIGNhbmQgaW4gd21fbGlzdDoKICAgICAgICAgICAgICAgICAgICBuYWl2ZV9ldmFscyArPSAxCiAgICAgICAgICAgICAgICAgICAgaWYgcGF0Lm1hdGNoZXMoY2FuZCk6CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrCgogICAgc3QgPSBuZXQuc3RhdHMoKQogICAgc3BlZWR1cCA9IHJvdW5kKG5haXZlX2V2YWxzIC8gbWF4KDEsIHN0WyJyZXRlX2V2YWx1YXRpb25zIl0pLCAyKQogICAgcmV0dXJuIHsKICAgICAgICAicnVsZXMiOiBudW1fcnVsZXMsCiAgICAgICAgInJhd19wYXR0ZXJucyI6IHN0WyJyYXdfcGF0dGVybnMiXSwKICAgICAgICAic2hhcmVkX2FscGhhX25vZGVzIjogc3RbInNoYXJlZF9hbHBoYV9ub2RlcyJdLAogICAgICAgICJzaGFyZWRfam9pbl9ub2RlcyI6IHN0WyJzaGFyZWRfam9pbl9ub2RlcyJdLAogICAgICAgICJyZXRlX2V2YWx1YXRpb25zIjogc3RbInJldGVfZXZhbHVhdGlvbnMiXSwKICAgICAgICAibmFpdmVfZnVsbF9zY2FuX2V2YWx1YXRpb25zIjogbmFpdmVfZXZhbHMsCiAgICAgICAgImV2YWx1YXRpb25fcmVkdWN0aW9uX3JhdGlvIjogc3BlZWR1cCwKICAgICAgICAibWF0Y2hlZF9hY3RpdmF0aW9ucyI6IHN0WyJhY3RpdmVfYWdlbmRhIl0sCiAgICB9CgoKZGVmIG1haW4oYXJndjogT3B0aW9uYWxbTGlzdFtzdHJdXSA9IE5vbmUpIC0+IGludDoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPSJTT0xDQVQgUmV0ZSDnvZHnu5znvJbor5HlmajkuI7lop7ph4/mjqjnkIblt6XlhbciKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1kZW1vIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0i6L+Q6KGM5pat6KiA5LiO5pKk5Zue5aKe6YeP5ryU56S6IikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tYmVuY2htYXJrIiwgdHlwZT1pbnQsIG5hcmdzPSI/IiwgY29uc3Q9MTIwLCBtZXRhdmFyPSJOIiwgaGVscD0i6L+Q6KGMIE4g5p2h6KeE5YiZ55qEIFJldGUgdnMg5py057Sg5omr5o+P5Z+65YeG5a+55q+UIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tZ3JhcGgiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSLovpPlh7rnpLrkvosgUmV0ZSDnvZHnu5znmoQgTWVybWFpZCBEQUcg5ouT5omR5Zu+IikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tZWFzdGVyIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0i5pi+56S6IFNPTENBVCDpmpDol4/nvbLlkI0iKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKGFyZ3YpCgogICAgaWYgYXJncy5lYXN0ZXI6CiAgICAgICAgcHJpbnQoRUdHX0JBTk5FUikKICAgICAgICByZXR1cm4gMAoKICAgIGlmIGFyZ3MuYmVuY2htYXJrOgogICAgICAgIHJlcyA9IHJ1bl9iZW5jaG1hcmsoYXJncy5iZW5jaG1hcmspCiAgICAgICAgcHJpbnQoanNvbi5kdW1wcyhyZXMsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQogICAgICAgIHJldHVybiAwCgogICAgbmV0ID0gYnVpbGRfZGVtb19uZXR3b3JrKCkKICAgIGlmIGFyZ3MuZ3JhcGg6CiAgICAgICAgcHJpbnQobmV0LnRvX21lcm1haWQoKSkKICAgICAgICByZXR1cm4gMAoKICAgICMgRGVmYXVsdCBvciAtLWRlbW8KICAgIGZvciB3IGluIChXTUUoIueUtea6kOeBryIsICLkuq4iKSwgV01FKCLpo47miYciLCAi6L2sIiksIFdNRSgi55S76Z2iIiwgIuaXoOS/oeWPtyIpLCBXTUUoIuicgum4oyIsICIx6ZW/MuefrSIpKToKICAgICAgICBuZXQuYXNzZXJ0X2ZhY3QodykKICAgIHByaW50KCI9PT0g5Yid5aeL5pat6KiA5ZCO54q25oCBID09PSIpCiAgICBwcmludChqc29uLmR1bXBzKG5ldC5zdGF0cygpLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSkKICAgIG5ldC5yZXRyYWN0X2ZhY3QoV01FKCLonILpuKMiLCAiMemVvzLnn60iKSkKICAgIG5ldC5hc3NlcnRfZmFjdChXTUUoIuicgum4oyIsICLml6AiKSkKICAgIHByaW50KCJcbj09PSDlop7ph4/mkqTlm57lubbliIfmjaLonILpuKPkuovlrp7lkI7kuovku7bmtYEgPT09IikKICAgIGZvciBldiBpbiBuZXQuZXZlbnRzOgogICAgICAgIHByaW50KCIgICIgKyBldikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+SOLCAT Rete Engine — 零依赖 Rete 网络编译器与增量模式匹配内核
+==============================================================
+完整实现 Charles Forgy (1979) 经典 Rete 算法核心结构：
+  • Alpha 网络节点共享 (Structural Alpha Node Sharing)：相同单事实测试在全网只编译一次
+  • Alpha Memory (α-记忆区)：缓存通过单属性条件过滤的工作记忆元素 (WME)
+  • Beta Join Node & Beta Memory (β-连接与部分匹配记忆区)：增量维护跨条件部分匹配 Token
+  • 增量事实断言 (assert_fact) 与增量事实撤回 (retract_fact)：无需全量重扫规则集
+  • Rete 增量评估次数 vs 朴素全量扫描评估次数基准对比 (benchmark)
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from dataclasses import dataclass, field
+from typing import Any, Callable, Dict, List, Optional, Set, Tuple
+
+EGG_BANNER = r"""
+  ____   ___  _     ____    _  _____   ____  _____ _____ _____
+ / ___| / _ \| |   / ___|  / \|_   _| |  _ \| ____|_   _| ____|
+ \___ \| | | | |  | |     / _ \ | |   | |_) |  _|   | | |  _|
+  ___) | |_| | |__| |___ / ___ \| |   |  _ <| |___  | | | |___
+ |____/ \___/|_____\____/_/   \_\_|   |_| \_\_____| |_| |_____|
+   SOLCAT RETE COMPILER v1.0 · Alpha/Beta Incremental Matcher
+   "以空间换时间，用有向无环记忆网消除每一次重复匹配。"
+"""
+
+
+@dataclass(frozen=True)
+class WME:
+    """Working Memory Element（工作记忆中的一条原子事实）。"""
+    attr: str
+    op_val: Any
+    cf: float = 1.0
+
+    def label(self) -> str:
+        return f"{self.attr}={self.op_val}"
+
+
+@dataclass(frozen=True)
+class Pattern:
+    """单条件模式测试：测试 WME.attr 与 WME.op_val 是否满足指定算子。"""
+    attr: str
+    op: str        # "==" | "!=" | ">" | ">=" | "<" | "<=" | "contains"
+    value: Any
+
+    def signature(self) -> Tuple[str, str, str]:
+        return (self.attr, self.op, json.dumps(self.value, ensure_ascii=False, sort_keys=True))
+
+    def label(self) -> str:
+        return f"{self.attr} {self.op} {self.value}"
+
+    def matches(self, wme: WME) -> bool:
+        if wme.attr != self.attr:
+            return False
+        v = wme.op_val
+        try:
+            if self.op == "==":
+                return v == self.value
+            if self.op == "!=":
+                return v != self.value
+            if self.op == ">":
+                return v > self.value
+            if self.op == ">=":
+                return v >= self.value
+            if self.op == "<":
+                return v < self.value
+            if self.op == "<=":
+                return v <= self.value
+            if self.op == "contains":
+                return self.value in v
+        except TypeError:
+            return False
+        return False
+
+
+@dataclass(frozen=True)
+class Token:
+    """Beta 网络中的部分匹配链（不可变元组便于精确增删与撤回）。"""
+    wmes: Tuple[WME, ...] = ()
+
+    def extend(self, wme: WME) -> "Token":
+        return Token(self.wmes + (wme,))
+
+    def contains(self, wme: WME) -> bool:
+        return wme in self.wmes
+
+    def min_cf(self) -> float:
+        return min((w.cf for w in self.wmes), default=1.0)
+
+
+@dataclass
+class ProductionRule:
+    id: str
+    name: str
+    patterns: List[Pattern]
+    conclusion: str
+    cf: float = 0.9
+    priority: int = 5
+
+
+class AlphaMemory:
+    def __init__(self, node_id: str, pattern: Pattern) -> None:
+        self.id = node_id
+        self.pattern = pattern
+        self.items: List[WME] = []
+        self.successors: List[BetaJoinNode] = []
+
+    def activate_add(self, wme: WME) -> None:
+        if wme in self.items:
+            return
+        self.items.append(wme)
+        for succ in self.successors:
+            succ.right_activate_add(wme)
+
+    def activate_remove(self, wme: WME) -> None:
+        if wme not in self.items:
+            return
+        self.items.remove(wme)
+        for succ in self.successors:
+            succ.right_activate_remove(wme)
+
+
+class BetaMemory:
+    def __init__(self, node_id: str, is_dummy_root: bool = False) -> None:
+        self.id = node_id
+        self.tokens: List[Token] = [Token(())] if is_dummy_root else []
+        self.successors: List[BetaJoinNode] = []
+        self.terminals: List[TerminalNode] = []
+
+    def add_token(self, tok: Token) -> None:
+        if tok in self.tokens:
+            return
+        self.tokens.append(tok)
+        for j in self.successors:
+            j.left_activate_add(tok)
+        for term in self.terminals:
+            term.activate_add(tok)
+
+    def remove_token_with_wme(self, wme: WME) -> None:
+        removed = [t for t in self.tokens if t.contains(wme)]
+        if not removed:
+            return
+        self.tokens = [t for t in self.tokens if not t.contains(wme)]
+        for j in self.successors:
+            j.propagate_retract(wme)
+        for term in self.terminals:
+            term.retract_wme(wme)
+
+
+class BetaJoinNode:
+    def __init__(
+        self,
+        node_id: str,
+        left_mem: BetaMemory,
+        right_alpha: AlphaMemory,
+        out_mem: BetaMemory,
+        eval_hook: Callable[[], None],
+    ) -> None:
+        self.id = node_id
+        self.left_mem = left_mem
+        self.right_alpha = right_alpha
+        self.out_mem = out_mem
+        self._eval_hook = eval_hook
+
+    def left_activate_add(self, tok: Token) -> None:
+        for wme in list(self.right_alpha.items):
+            self._eval_hook()
+            self.out_mem.add_token(tok.extend(wme))
+
+    def right_activate_add(self, wme: WME) -> None:
+        for tok in list(self.left_mem.tokens):
+            self._eval_hook()
+            self.out_mem.add_token(tok.extend(wme))
+
+    def right_activate_remove(self, wme: WME) -> None:
+        self.out_mem.remove_token_with_wme(wme)
+
+    def propagate_retract(self, wme: WME) -> None:
+        self.out_mem.remove_token_with_wme(wme)
+
+
+@dataclass
+class Activation:
+    rule: ProductionRule
+    token: Token
+    effective_cf: float
+
+
+class TerminalNode:
+    def __init__(self, node_id: str, rule: ProductionRule, agenda_cb: Callable[[str, Activation], None]) -> None:
+        self.id = node_id
+        self.rule = rule
+        self.activations: List[Activation] = []
+        self._agenda_cb = agenda_cb
+
+    def activate_add(self, tok: Token) -> None:
+        act = Activation(self.rule, tok, round(tok.min_cf() * self.rule.cf, 4))
+        self.activations.append(act)
+        self._agenda_cb("ADD", act)
+
+    def retract_wme(self, wme: WME) -> None:
+        kept = []
+        for act in self.activations:
+            if act.token.contains(wme):
+                self._agenda_cb("REMOVE", act)
+            else:
+                kept.append(act)
+        self.activations = kept
+
+
+class ReteNetwork:
+    """完整的 Rete 编译与增量工作记忆推理机。"""
+
+    def __init__(self) -> None:
+        self.rules: List[ProductionRule] = []
+        self.working_memory: Set[WME] = set()
+        self.alpha_by_attr: Dict[str, List[AlphaMemory]] = {}
+        self.alpha_pool: Dict[Tuple[str, str, str], AlphaMemory] = {}
+        self.beta_root = BetaMemory("B0", is_dummy_root=True)
+        self.join_pool: Dict[Tuple[str, str], BetaJoinNode] = {}
+        self.beta_memories: List[BetaMemory] = [self.beta_root]
+        self.join_nodes: List[BetaJoinNode] = []
+        self.terminals: List[TerminalNode] = []
+        self.agenda: List[Activation] = []
+        self.eval_count: int = 0
+        self.events: List[str] = []
+
+    def _bump_eval(self) -> None:
+        self.eval_count += 1
+
+    def _on_agenda_change(self, op: str, act: Activation) -> None:
+        if op == "ADD":
+            self.agenda.append(act)
+            self.events.append(f"+AGENDA [{act.rule.id}] {act.rule.conclusion} (CF={act.effective_cf:.2f})")
+        else:
+            self.agenda = [a for a in self.agenda if not (a.rule.id == act.rule.id and a.token == act.token)]
+            self.events.append(f"-AGENDA [{act.rule.id}] 撤回 {act.rule.conclusion}")
+        self.agenda.sort(key=lambda a: (-a.rule.priority, -a.effective_cf, a.rule.id))
+
+    def compile_rule(self, rule: ProductionRule) -> TerminalNode:
+        self.rules.append(rule)
+        curr_beta = self.beta_root
+        for pat in rule.patterns:
+            sig = pat.signature()
+            if sig not in self.alpha_pool:
+                am = AlphaMemory(f"A{len(self.alpha_pool) + 1}", pat)
+                self.alpha_pool[sig] = am
+                self.alpha_by_attr.setdefault(pat.attr, []).append(am)
+            else:
+                am = self.alpha_pool[sig]
+
+            jkey = (curr_beta.id, am.id)
+            if jkey in self.join_pool:
+                curr_beta = self.join_pool[jkey].out_mem
+            else:
+                next_bm = BetaMemory(f"B{len(self.beta_memories)}")
+                self.beta_memories.append(next_bm)
+                jn = BetaJoinNode(f"J{len(self.join_nodes) + 1}", curr_beta, am, next_bm, self._bump_eval)
+                self.join_nodes.append(jn)
+                self.join_pool[jkey] = jn
+                curr_beta.successors.append(jn)
+                am.successors.append(jn)
+                curr_beta = next_bm
+
+        term = TerminalNode(f"T_{rule.id}", rule, self._on_agenda_change)
+        curr_beta.terminals.append(term)
+        self.terminals.append(term)
+        return term
+
+    def assert_fact(self, wme: WME) -> None:
+        if wme in self.working_memory:
+            return
+        self.working_memory.add(wme)
+        self.events.append(f"ASSERT {wme.label()} (CF={wme.cf:.2f})")
+        for am in self.alpha_by_attr.get(wme.attr, []):
+            self._bump_eval()
+            if am.pattern.matches(wme):
+                am.activate_add(wme)
+
+    def retract_fact(self, wme: WME) -> None:
+        if wme not in self.working_memory:
+            return
+        self.working_memory.remove(wme)
+        self.events.append(f"RETRACT {wme.label()}")
+        for am in self.alpha_by_attr.get(wme.attr, []):
+            am.activate_remove(wme)
+
+    def stats(self) -> Dict[str, int]:
+        total_raw_patterns = sum(len(r.patterns) for r in self.rules)
+        return {
+            "rules": len(self.rules),
+            "raw_patterns": total_raw_patterns,
+            "shared_alpha_nodes": len(self.alpha_pool),
+            "shared_join_nodes": len(self.join_nodes),
+            "wme_count": len(self.working_memory),
+            "active_agenda": len(self.agenda),
+            "rete_evaluations": self.eval_count,
+        }
+
+    def to_mermaid(self) -> str:
+        lines = ["flowchart LR", '  ROOT(("WME Root"))']
+        for am in self.alpha_pool.values():
+            lbl = am.pattern.label().replace('"', "'")
+            lines.append(f'  {am.id}["α {am.id}: {lbl} ({len(am.items)})"]')
+            lines.append(f"  ROOT --> {am.id}")
+        for jn in self.join_nodes:
+            lines.append(f'  {jn.id}{{"β {jn.id} (tokens={len(jn.out_mem.tokens)})"}}')
+            if jn.left_mem.id != "B0":
+                parent_j = next((x.id for x in self.join_nodes if x.out_mem.id == jn.left_mem.id), None)
+                if parent_j:
+                    lines.append(f"  {parent_j} --> {jn.id}")
+            lines.append(f"  {jn.right_alpha.id} --> {jn.id}")
+            for term in jn.out_mem.terminals:
+                concl = term.rule.conclusion.replace('"', "'")
+                lines.append(f'  {term.id}(["{term.rule.id}: {concl}"])')
+                lines.append(f"  {jn.id} ==> {term.id}")
+        return "\n".join(lines)
+
+
+def build_demo_network() -> ReteNetwork:
+    net = ReteNetwork()
+    rules = [
+        ProductionRule("HW-01", "内存或显卡自检报警", [
+            Pattern("电源灯", "==", "亮"), Pattern("风扇", "==", "转"), Pattern("画面", "==", "无信号"), Pattern("蜂鸣", "==", "1长2短")
+        ], "显卡或显存自检失败", cf=0.94, priority=10),
+        ProductionRule("HW-02", "静默黑屏排障", [
+            Pattern("电源灯", "==", "亮"), Pattern("风扇", "==", "转"), Pattern("画面", "==", "无信号"), Pattern("蜂鸣", "==", "无")
+        ], "视频线材或内存金手指接触不良", cf=0.86, priority=8),
+        ProductionRule("HW-03", "高温过载保护", [
+            Pattern("电源灯", "==", "亮"), Pattern("风扇", "==", "转"), Pattern("CPU温度", ">=", 92)
+        ], "散热器失效触发热降频", cf=0.91, priority=9),
+        ProductionRule("PSU-01", "完全断电故障", [
+            Pattern("电源灯", "==", "灭"), Pattern("风扇", "==", "停")
+        ], "PSU 电源供应器或开关跳线故障", cf=0.95, priority=10),
+    ]
+    for r in rules:
+        net.compile_rule(r)
+    return net
+
+
+def run_benchmark(num_rules: int = 120) -> Dict[str, Any]:
+    """对比共享前缀规则集上 Rete 增量推理与朴素全量线性扫描的条件比较次数。"""
+    net = ReteNetwork()
+    rules: List[ProductionRule] = []
+    for i in range(num_rules):
+        rules.append(ProductionRule(
+            f"R-{i+1:03d}",
+            f"复合监控规则 #{i+1}",
+            [
+                Pattern("集群状态", "==", "在线"),
+                Pattern("网关探针", "==", "正常"),
+                Pattern(f"分片_{i % 12}", "==", "告警"),
+                Pattern("错误率档位", ">=", (i % 5) + 1),
+            ],
+            f"触发分片_{i % 12}自动熔断#{i+1}",
+        ))
+        net.compile_rule(rules[-1])
+
+    stream = [
+        WME("集群状态", "在线"),
+        WME("网关探针", "正常"),
+        WME("分片_3", "告警"),
+        WME("错误率档位", 4),
+        WME("无关指标_A", 100),
+        WME("无关指标_B", 200),
+    ]
+
+    naive_evals = 0
+    wm_list: List[WME] = []
+    for w in stream:
+        net.assert_fact(w)
+        wm_list.append(w)
+        # Naive full scan re-evaluates all rules against current WM on every fact update
+        for r in rules:
+            for pat in r.patterns:
+                for cand in wm_list:
+                    naive_evals += 1
+                    if pat.matches(cand):
+                        break
+
+    st = net.stats()
+    speedup = round(naive_evals / max(1, st["rete_evaluations"]), 2)
+    return {
+        "rules": num_rules,
+        "raw_patterns": st["raw_patterns"],
+        "shared_alpha_nodes": st["shared_alpha_nodes"],
+        "shared_join_nodes": st["shared_join_nodes"],
+        "rete_evaluations": st["rete_evaluations"],
+        "naive_full_scan_evaluations": naive_evals,
+        "evaluation_reduction_ratio": speedup,
+        "matched_activations": st["active_agenda"],
+    }
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description="SOLCAT Rete 网络编译器与增量推理工具")
+    parser.add_argument("--demo", action="store_true", help="运行断言与撤回增量演示")
+    parser.add_argument("--benchmark", type=int, nargs="?", const=120, metavar="N", help="运行 N 条规则的 Rete vs 朴素扫描基准对比")
+    parser.add_argument("--graph", action="store_true", help="输出示例 Rete 网络的 Mermaid DAG 拓扑图")
+    parser.add_argument("--easter", action="store_true", help="显示 SOLCAT 隐藏署名")
+    args = parser.parse_args(argv)
+
+    if args.easter:
+        print(EGG_BANNER)
+        return 0
+
+    if args.benchmark:
+        res = run_benchmark(args.benchmark)
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+
+    net = build_demo_network()
+    if args.graph:
+        print(net.to_mermaid())
+        return 0
+
+    # Default or --demo
+    for w in (WME("电源灯", "亮"), WME("风扇", "转"), WME("画面", "无信号"), WME("蜂鸣", "1长2短")):
+        net.assert_fact(w)
+    print("=== 初始断言后状态 ===")
+    print(json.dumps(net.stats(), ensure_ascii=False, indent=2))
+    net.retract_fact(WME("蜂鸣", "1长2短"))
+    net.assert_fact(WME("蜂鸣", "无"))
+    print("\n=== 增量撤回并切换蜂鸣事实后事件流 ===")
+    for ev in net.events:
+        print("  " + ev)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,1 +1,8 @@
-IyBQUk9KRUNUIEROQSDigJQgc29sY2F0LWNzcC12aXMKCi0gKirlrprkvY0qKu+8muS4juW4g+WwlOWPr+a7oei2s+aAp+W8leaTjiBgc29sY2F0LXNhdC1sYWJgIOS6kuihpeeahOaciemZkOWfn+e6puadn+inhOWIku+8iENvbnN0cmFpbnQgUHJvZ3JhbW1pbmfvvInlt6XkvZzlj7DjgIIKLSAqKumbtuS+nei1lumTgeW+iyoq77yaYGNzcF9lbmdpbmUucHlgIOS4jiBgaW5kZXguaHRtbGAg5Z2H5LuF5L2/55So5qCH5YeG5bqT5LiO5Y6f55SfIERPTSBBUEnjgIIKLSAqKuaguOW/g+eul+azleS/neivgSoq77yaCiAgMS4gTWFja3dvcnRoIEFDLTMg5byn55u45a655Lyg5pKt5b+F6aG75a6M5pW057u05oqk5bel5L2c6Zif5YiX77yM5Zyo5YCZ6YCJ5YC86KKr5Ymq6Zmk5pe26Ieq5Yqo5bCG5omA5pyJ5Y+N5ZCR5Y+X5b2x5ZON6YK75bGF5bynICQoWF9rLCBYX2kpJCDph43mlrDlhaXpmJ/jgIIKICAyLiDlm57muq/mkJzntKLlv4XpobvlrozmlbTmlK/mjIEgTVJW77yI5pyA5bCP5Ymp5L2Z5YC877yJKyBEZWdyZWUg56C05bmz5bGA44CBTENW77yI5pyA5bCR57qm5p2f5YC877yJ5Y+KIE1BQ++8iOaQnOe0ouS4ree7tOaKpOW8p+ebuOWuue+8ie+8jOS4lOi+k+WHuuino+W/hemhu+mAmui/hyBgdmVyaWZ5X3NvbHV0aW9uKClgIOWFqOe6puadn+aguOmqjOOAggotICoq5b2p6JuL5Y2P6K6uKirvvJrkv53nlZkgQ0xJIGAtLWVhc3RlcmAg5LiO572R6aG156uvIGBzb2xjYXRgIC8gS29uYW1pIOe9suWQjeWNoeOAggo=
+# PROJECT DNA — solcat-csp-vis
+
+- **定位**：与布尔可满足性引擎 `solcat-sat-lab` 互补的有限域约束规划（Constraint Programming）工作台。
+- **零依赖铁律**：`csp_engine.py` 与 `index.html` 均仅使用标准库与原生 DOM API。
+- **核心算法保证**：
+  1. Mackworth AC-3 弧相容传播必须完整维护工作队列，在候选值被剪除时自动将所有反向受影响邻居弧 $(X_k, X_i)$ 重新入队。
+  2. 回溯搜索必须完整支持 MRV（最小剩余值）+ Degree 破平局、LCV（最少约束值）及 MAC（搜索中维护弧相容），且输出解必须通过 `verify_solution()` 全约束核验。
+- **彩蛋协议**：保留 CLI `--easter` 与网页端 `solcat` / Konami 署名卡。

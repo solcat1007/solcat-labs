@@ -1,1 +1,19 @@
-W2J1aWxkLXN5c3RlbV0KcmVxdWlyZXMgPSBbInNldHVwdG9vbHM+PTY0Il0KYnVpbGQtYmFja2VuZCA9ICJzZXR1cHRvb2xzLmJ1aWxkX21ldGEiCgpbcHJvamVjdF0KbmFtZSA9ICJzb2xjYXQtcmV0ZS12aXoiCnZlcnNpb24gPSAiMS4wLjAiCmRlc2NyaXB0aW9uID0gIlplcm8tZGVwZW5kZW5jeSBDaGFybGVzIEZvcmd5IFJldGUgbmV0d29yayBjb21waWxlciBhbmQgaW5jcmVtZW50YWwgcGF0dGVybi1tYXRjaGluZyBlbmdpbmUgd2l0aCBBbHBoYS9CZXRhIG1lbW9yeSBzaGFyaW5nLCBmYWN0IHJldHJhY3Rpb24sIGFuZCB2aXN1YWwgU1ZHIERBRyBkZWJ1Z2dlciIKcmVhZG1lID0gIlJFQURNRS5tZCIKbGljZW5zZSA9IHsgdGV4dCA9ICJNSVQiIH0KcmVxdWlyZXMtcHl0aG9uID0gIj49My45IgphdXRob3JzID0gW3sgbmFtZSA9ICJTT0xDQVQiIH1dCmtleXdvcmRzID0gWyJyZXRlIiwgInJldGUtYWxnb3JpdGhtIiwgInJ1bGUtZW5naW5lIiwgImV4cGVydC1zeXN0ZW0iLCAicGF0dGVybi1tYXRjaGluZyIsICJzeW1ib2xpYy1haSJdCgpbcHJvamVjdC5zY3JpcHRzXQpzb2xjYXQtcmV0ZSA9ICJyZXRlX2VuZ2luZTptYWluIgoKW3Rvb2wuc2V0dXB0b29sc10KcHktbW9kdWxlcyA9IFsicmV0ZV9lbmdpbmUiXQo=
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solcat-rete-viz"
+version = "1.0.0"
+description = "Zero-dependency Charles Forgy Rete network compiler and incremental pattern-matching engine with Alpha/Beta memory sharing, fact retraction, and visual SVG DAG debugger"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "SOLCAT" }]
+keywords = ["rete", "rete-algorithm", "rule-engine", "expert-system", "pattern-matching", "symbolic-ai"]
+
+[project.scripts]
+solcat-rete = "rete_engine:main"
+
+[tool.setuptools]
+py-modules = ["rete_engine"]

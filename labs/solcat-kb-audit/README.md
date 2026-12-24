@@ -1,1 +1,61 @@
-IyBTT0xDQVQgS0IgQXVkaXQg4oCUIOS6p+eUn+W8j+efpeivhuW6k+mdmeaAgeS4gOiHtOaAp+WuoeiuoeWZqAoKWyFbQ0ldKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L3NvbGNhdC1rYi1hdWRpdC9hY3Rpb25zL3dvcmtmbG93cy9jaS55bWwvYmFkZ2Uuc3ZnKV0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LWtiLWF1ZGl0L2FjdGlvbnMvd29ya2Zsb3dzL2NpLnltbCkKIVtQeXRob25dKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvcHl0aG9uLTMuOSUyQi0zNzc2QUI/bG9nbz1weXRob24mbG9nb0NvbG9yPXdoaXRlKQohW1plcm8gRGVwZW5kZW5jaWVzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2RlcGVuZGVuY2llcy16ZXJvLXN1Y2Nlc3MpCiFbTGljZW5zZV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9saWNlbnNlLU1JVC1ncmVlbikKCj4gKirlnKjnur/kuqTkupLlvI/lrqHorqHlj7AqKu+8mltodHRwczovL3NvbGNhdDEwMDcuZ2l0aHViLmlvL3NvbGNhdC1rYi1hdWRpdC9dKGh0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LWtiLWF1ZGl0LykKCumdouWQkSAqKlNPTENBVCDkuJPlrrbns7vnu5/nlJ/mgIEqKu+8iGBleHBlcnQtc3lzdGVtYOOAgWBleHBlcnQtc3R1ZGlvYCDlj4ogMzMrIOS4qiBgKi1leHBlcnRgIOmihuWfn+efpeivhuW6k++8ieeahOmbtuS+nei1lumdmeaAgemqjOivgeS4juS+nei1luWbvuWIhuaekOW3peWFt+OAguWcqOinhOWImeW6k+S4iue6v+WJjeiHquWKqOaNleiOt+W+queOr+S+nei1lueOr+OAgeWJjeaPkOiHquebuOefm+ebvuatu+inhOWImeOAgee9ruS/oeW6pui2iueVjOS4juWQjOS8mOWFiOe6p+a2iOino+atp+S5ieOAggoKIyMgNyDpobnlvaLlvI/ljJbpnZnmgIHmo4Dmn6UKCnwg5qOA5p+l5Luj56CBIHwg57qn5YirIHwg5qOA5rWL5YaF5a65IHwKfCA6LS0tIHwgOi0tLTogfCA6LS0tIHwKfCBgRFVQX1JVTEVfSURgIHwgYEVSUk9SYCB8IOmHjeWkjeeahOinhOWImeagh+ivhuespiB8CnwgYEVNUFRZX1JVTEVgIHwgYEVSUk9SYCB8IOe8uuWkseWJjeaPkOadoeS7tu+8iGBjb25kaXRpb25zYO+8ieaIlue7k+iuuuWKqOS9nO+8iGBhY3Rpb25zYO+8iSB8CnwgYENGX09VVF9PRl9SQU5HRWAgfCBgRVJST1JgIHwg6KeE5YiZ5oiW5Yqo5L2c55qE56Gu5a6a5oCn5Zug5a2Q6LaF5Ye6IGBbLTEuMCwgMS4wXWAgfAp8IGBDT05UUkFESUNUT1JZX1BSRU1JU0VgIHwgYEVSUk9SYCB8IOWQjOS4gOinhOWImeWGhemDqOWtmOWcqOS6kuaWpeetieWAvOaIluepuumbhuaVsOWAvOWMuumXtO+8iOawuOS4jeWPr+inpuWPkeatu+inhOWIme+8iSB8CnwgYFJVTEVfQ1lDTEVgIHwgYEVSUk9SYCB8IOinhOWImS3kuovlrp7mnInlkJHkvp3otZblm77lrZjlnKjlvqrnjq/mjqjlr7znjq/vvIjkuInoibIgREZTIOi3r+W+hOi/vei4qu+8iSB8CnwgYFNIQURPV0VEX1JVTEVgIHwgYFdBUk5gIHwg5YmN5o+Q5a6M5YWo5LiA6Ie055qE5YaX5L2Z5pat6KiA5oiW5ZCM5LyY5YWI57qn5q2n5LmJ5Yay56qBIHwKfCBgVU5DT05TVU1FRF9GQUNUYCB8IGBJTkZPYCB8IOmdnue7iOerr+S4remXtOaWreiogOacquiiq+S7u+S9leS4i+a4uOinhOWImea2iOi0uSB8CgojIyDlv6vpgJ/lvIDlp4sKCiMjIyAxLiDnvZHpobXniYjvvIjpm7blronoo4XvvIkK55u05o6l6K6/6ZeuIFtodHRwczovL3NvbGNhdDEwMDcuZ2l0aHViLmlvL3NvbGNhdC1rYi1hdWRpdC9dKGh0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LWtiLWF1ZGl0Lykg5oiW5Y+M5Ye75pys5ZywIGBpbmRleC5odG1sYO+8jOeymOi0tOaIluWvvOWFpeS7u+aEjyBga2IuanNvbmAg5Y2z5Y+v5a6e5pe25p+l55yL5a6h6K6h5oql5ZGK5LiOIFNWRyDkvp3otZbmi5PmiZHlm77vvIjlvqrnjq/njq/ot6/oh6rliqjmoIfnuqLvvInjgIIKCiMjIyAyLiBQeXRob24g5ZG95Luk6KGM5LiO5YyF6LCD55SoCgpgYGBiYXNoCiMg5a6J6KOF5Li65ZG95Luk6KGM5bel5YW3CnBpcCBpbnN0YWxsIC1lIC4KCiMg5a6h6K6h5qCH5YeG56S65L6L5bqT77yI6L+U5Zue56CBIDDvvIkKc29sY2F0LWtiLWF1ZGl0IHNhbXBsZXMvY2xlYW5fcGMua2IuanNvbgoKIyDlrqHorqHnvLrpmbfljovlipvmtYvor5XlupPvvIjov5Tlm57noIEgMu+8jOeyvuWHhuWumuS9jeeOr+i3ry/mrbvop4TliJkv6LaK55WMQ0bvvIkKc29sY2F0LWtiLWF1ZGl0IHNhbXBsZXMvYnVnZ3lfZGVtby5rYi5qc29uCgojIOWvvOWHuiBNYXJrZG93biDmiqXlkYogLyBKU09OIOe7k+aehOWMlue7k+aenCAvIE1lcm1haWQg5L6d6LWW5Zu+CnNvbGNhdC1rYi1hdWRpdCBzYW1wbGVzL2NsZWFuX3BjLmtiLmpzb24gLWYgbWFya2Rvd24Kc29sY2F0LWtiLWF1ZGl0IHNhbXBsZXMvY2xlYW5fcGMua2IuanNvbiAtZiBqc29uCnNvbGNhdC1rYi1hdWRpdCBzYW1wbGVzL2NsZWFuX3BjLmtiLmpzb24gLWYgbWVybWFpZAoKIyDov5DooYzljZXlhYPmtYvor5UKcHl0aG9uMyAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtcCAidGVzdF8qLnB5IiAtdgoKIyDlvanom4vnvbLlkI0Kc29sY2F0LWtiLWF1ZGl0IC0tZWFzdGVyCmBgYAoKIyMg5aeK5aa56aG555uuCgotICoqW2V4cGVydC1zeXN0ZW1dKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L2V4cGVydC1zeXN0ZW0pKiog4oCUIFNPTENBVCBQeXRob24g5o6o55CG5byV5pOO5YaF5qC4Ci0gKipbZXhwZXJ0LXN0dWRpb10oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvZXhwZXJ0LXN0dWRpbykqKiDigJQg5rWP6KeI5Zmo56uv5LiT5a6257O757uf5Y+v6KeG5YyW5bel5L2c5Y+wIElERQotICoqW1NPTENBVCDmjqjnkIblt6XlnYrmgLvpl6jmiLddKGh0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vKSoqIOKAlCDlhajpg6jlhazlvIDkvZzlk4HkuI7lrp7ml7YgTVlDSU4g5ryU566X5Y+wCgojIyDorrjlj6/ljY/orq4KCk1JVCDCqSAyMDI2IFNPTENBVCAoYHNvbGNhdDEwMDdgKQo=
+# SOLCAT KB Audit — 产生式知识库静态一致性审计器
+
+[![CI](https://github.com/solcat1007/solcat-kb-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-kb-audit/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **在线交互式审计台**：[https://solcat1007.github.io/solcat-kb-audit/](https://solcat1007.github.io/solcat-kb-audit/)
+
+面向 **SOLCAT 专家系统生态**（`expert-system`、`expert-studio` 及 33+ 个 `*-expert` 领域知识库）的零依赖静态验证与依赖图分析工具。在规则库上线前自动捕获循环依赖环、前提自相矛盾死规则、置信度越界与同优先级消解歧义。
+
+## 7 项形式化静态检查
+
+| 检查代码 | 级别 | 检测内容 |
+| :--- | :---: | :--- |
+| `DUP_RULE_ID` | `ERROR` | 重复的规则标识符 |
+| `EMPTY_RULE` | `ERROR` | 缺失前提条件（`conditions`）或结论动作（`actions`） |
+| `CF_OUT_OF_RANGE` | `ERROR` | 规则或动作的确定性因子超出 `[-1.0, 1.0]` |
+| `CONTRADICTORY_PREMISE` | `ERROR` | 同一规则内部存在互斥等值或空集数值区间（永不可触发死规则） |
+| `RULE_CYCLE` | `ERROR` | 规则-事实有向依赖图存在循环推导环（三色 DFS 路径追踪） |
+| `SHADOWED_RULE` | `WARN` | 前提完全一致的冗余断言或同优先级歧义冲突 |
+| `UNCONSUMED_FACT` | `INFO` | 非终端中间断言未被任何下游规则消费 |
+
+## 快速开始
+
+### 1. 网页版（零安装）
+直接访问 [https://solcat1007.github.io/solcat-kb-audit/](https://solcat1007.github.io/solcat-kb-audit/) 或双击本地 `index.html`，粘贴或导入任意 `kb.json` 即可实时查看审计报告与 SVG 依赖拓扑图（循环环路自动标红）。
+
+### 2. Python 命令行与包调用
+
+```bash
+# 安装为命令行工具
+pip install -e .
+
+# 审计标准示例库（返回码 0）
+solcat-kb-audit samples/clean_pc.kb.json
+
+# 审计缺陷压力测试库（返回码 2，精准定位环路/死规则/越界CF）
+solcat-kb-audit samples/buggy_demo.kb.json
+
+# 导出 Markdown 报告 / JSON 结构化结果 / Mermaid 依赖图
+solcat-kb-audit samples/clean_pc.kb.json -f markdown
+solcat-kb-audit samples/clean_pc.kb.json -f json
+solcat-kb-audit samples/clean_pc.kb.json -f mermaid
+
+# 运行单元测试
+python3 -m unittest discover -s tests -p "test_*.py" -v
+
+# 彩蛋署名
+solcat-kb-audit --easter
+```
+
+## 姊妹项目
+
+- **[expert-system](https://github.com/solcat1007/expert-system)** — SOLCAT Python 推理引擎内核
+- **[expert-studio](https://github.com/solcat1007/expert-studio)** — 浏览器端专家系统可视化工作台 IDE
+- **[SOLCAT 推理工坊总门户](https://solcat1007.github.io/)** — 全部公开作品与实时 MYCIN 演算台
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

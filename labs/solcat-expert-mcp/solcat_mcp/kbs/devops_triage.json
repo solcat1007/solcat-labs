@@ -1,1 +1,52 @@
-ewogICJuYW1lIjogIkRldk9wcyDnlJ/kuqfmlYXpmpzmoLnlm6DnoJTliKTlupMiLAogICJkZXNjcmlwdGlvbiI6ICLpnaLlkJHov57mjqXmsaDmiZPmu6HjgIHmhaIgU1FM44CB5Y+R5biD5Zue5rua5LiOIEROUyDmlYXpmpznmoTnoa7lrprmgKfmjqjnkIbop4TliJnpm4YiLAogICJ2ZXJzaW9uIjogIjEuMCIsCiAgImF1dGhvciI6ICJTT0xDQVQiLAogICJydWxlcyI6IFsKICAgIHsKICAgICAgImlkIjogIk9QUy0wMSIsCiAgICAgICJuYW1lIjogIuaVsOaNruW6k+i/nuaOpeaxoOmYu+WhniIsCiAgICAgICJjb25kaXRpb25zIjogWwogICAgICAgIHsgImtleSI6ICJBUEnlu7bov5/po5nljYciLCAib3AiOiAiPT0iLCAidmFsdWUiOiAi5pivIiB9LAogICAgICAgIHsgImtleSI6ICJEQui/nuaOpeaxoOaJk+a7oSIsICJvcCI6ICI9PSIsICJ2YWx1ZSI6ICLmmK8iIH0KICAgICAgXSwKICAgICAgImFjdGlvbnMiOiBbCiAgICAgICAgeyAia2V5IjogIuS4remXtOWIpOaWrSIsICJ2YWx1ZSI6ICLmlbDmja7lupPlsYJJL0/pmLvloZ4iLCAiY2YiOiAxLjAsICJhY3Rpb25fdHlwZSI6ICJhc3NlcnQiIH0KICAgICAgXSwKICAgICAgImNmIjogMC45MCwKICAgICAgInByaW9yaXR5IjogOSwKICAgICAgImVuYWJsZWQiOiB0cnVlCiAgICB9LAogICAgewogICAgICAiaWQiOiAiT1BTLTAyIiwKICAgICAgIm5hbWUiOiAi5oWi5p+l6K+i5YWo6KGo5omr5o+P5a6a5L2NIiwKICAgICAgImNvbmRpdGlvbnMiOiBbCiAgICAgICAgeyAia2V5IjogIuS4remXtOWIpOaWrSIsICJvcCI6ICI9PSIsICJ2YWx1ZSI6ICLmlbDmja7lupPlsYJJL0/pmLvloZ4iIH0sCiAgICAgICAgeyAia2V5IjogIuWtmOWcqOWFqOihqOaJq+aPj+aFolNRTCIsICJvcCI6ICI9PSIsICJ2YWx1ZSI6ICLmmK8iIH0KICAgICAgXSwKICAgICAgImFjdGlvbnMiOiBbCiAgICAgICAgeyAia2V5IjogIuagueWboOe7k+iuuiIsICJ2YWx1ZSI6ICLnvLrlpLHntKLlvJXmhaJTUUzmi5blnq7ov57mjqXmsaAiLCAiY2YiOiAxLjAsICJhY3Rpb25fdHlwZSI6ICJhc3NlcnQiIH0sCiAgICAgICAgeyAia2V5IjogIuW7uuiuriIsICJ2YWx1ZSI6ICLnq4vljbPpmZDmtYHkv53miqTov57mjqXmsaDvvIzlr7nlhajooajmiavmj4/lrZfmrrXlnKjnur/liJvlu7rlpI3lkIjntKLlvJUiLCAiY2YiOiAxLjAsICJhY3Rpb25fdHlwZSI6ICJyZWNvbW1lbmQiIH0KICAgICAgXSwKICAgICAgImNmIjogMC45MiwKICAgICAgInByaW9yaXR5IjogMTAsCiAgICAgICJlbmFibGVkIjogdHJ1ZQogICAgfSwKICAgIHsKICAgICAgImlkIjogIk9QUy0wMyIsCiAgICAgICJuYW1lIjogIuaWsOeJiOacrOWPkeW4g+WbnuW9kumAgOWMliIsCiAgICAgICJjb25kaXRpb25zIjogWwogICAgICAgIHsgImtleSI6ICJBUEnlu7bov5/po5nljYciLCAib3AiOiAiPT0iLCAidmFsdWUiOiAi5pivIiB9LAogICAgICAgIHsgImtleSI6ICLov5HmnJ/liJrlj5HluIPmlrDniYjmnKwiLCAib3AiOiAiPT0iLCAidmFsdWUiOiAi5pivIiB9CiAgICAgIF0sCiAgICAgICJhY3Rpb25zIjogWwogICAgICAgIHsgImtleSI6ICLmoLnlm6Dnu5PorroiLCAidmFsdWUiOiAi5paw54mI5pys5Y+R5biD5byV5YWl5oCn6IO96YCA5YyWIiwgImNmIjogMS4wLCAiYWN0aW9uX3R5cGUiOiAiYXNzZXJ0IiB9LAogICAgICAgIHsgImtleSI6ICLlu7rorq4iLCAidmFsdWUiOiAi5LyY5YWI5omn6KGM6YeR5Lid6ZuA5Zue5rua77yM5a+55q+U5Y+R5biD5YmN5ZCO5LiL5ri46LCD55So5pS+5aSn5YCN5pWwIiwgImNmIjogMS4wLCAiYWN0aW9uX3R5cGUiOiAicmVjb21tZW5kIiB9CiAgICAgIF0sCiAgICAgICJjZiI6IDAuODgsCiAgICAgICJwcmlvcml0eSI6IDExLAogICAgICAiZW5hYmxlZCI6IHRydWUKICAgIH0KICBdCn0K
+{
+  "name": "DevOps 生产故障根因研判库",
+  "description": "面向连接池打满、慢 SQL、发布回滚与 DNS 故障的确定性推理规则集",
+  "version": "1.0",
+  "author": "SOLCAT",
+  "rules": [
+    {
+      "id": "OPS-01",
+      "name": "数据库连接池阻塞",
+      "conditions": [
+        { "key": "API延迟飙升", "op": "==", "value": "是" },
+        { "key": "DB连接池打满", "op": "==", "value": "是" }
+      ],
+      "actions": [
+        { "key": "中间判断", "value": "数据库层I/O阻塞", "cf": 1.0, "action_type": "assert" }
+      ],
+      "cf": 0.90,
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "id": "OPS-02",
+      "name": "慢查询全表扫描定位",
+      "conditions": [
+        { "key": "中间判断", "op": "==", "value": "数据库层I/O阻塞" },
+        { "key": "存在全表扫描慢SQL", "op": "==", "value": "是" }
+      ],
+      "actions": [
+        { "key": "根因结论", "value": "缺失索引慢SQL拖垮连接池", "cf": 1.0, "action_type": "assert" },
+        { "key": "建议", "value": "立即限流保护连接池，对全表扫描字段在线创建复合索引", "cf": 1.0, "action_type": "recommend" }
+      ],
+      "cf": 0.92,
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "OPS-03",
+      "name": "新版本发布回归退化",
+      "conditions": [
+        { "key": "API延迟飙升", "op": "==", "value": "是" },
+        { "key": "近期刚发布新版本", "op": "==", "value": "是" }
+      ],
+      "actions": [
+        { "key": "根因结论", "value": "新版本发布引入性能退化", "cf": 1.0, "action_type": "assert" },
+        { "key": "建议", "value": "优先执行金丝雀回滚，对比发布前后下游调用放大倍数", "cf": 1.0, "action_type": "recommend" }
+      ],
+      "cf": 0.88,
+      "priority": 11,
+      "enabled": true
+    }
+  ]
+}

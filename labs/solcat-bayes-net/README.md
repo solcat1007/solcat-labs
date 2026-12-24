@@ -1,1 +1,45 @@
-IyBTT0xDQVQgQmF5ZXMgTmV0IMK3IOi0neWPtuaWr+S/oeW/tee9keS4jiBQZWFybCBgZG8oKWAg5Zug5p6c5o6o55CG5a6e6aqM5a6kCgpbIVtDSV0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LWJheWVzLW5ldC9hY3Rpb25zL3dvcmtmbG93cy9jaS55bWwvYmFkZ2Uuc3ZnKV0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LWJheWVzLW5ldC9hY3Rpb25zL3dvcmtmbG93cy9jaS55bWwpCiFbWmVybyBEZXBlbmRlbmNpZXNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvZGVwZW5kZW5jaWVzLXplcm8tc3VjY2VzcykKIVtQeXRob25dKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvcHl0aG9uLTMuMTAlMkItMzc3NkFCKQohW0xpY2Vuc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvbGljZW5zZS1NSVQtZ3JlZW4pCgo+ICoq5Zyo57q/5Lqk5LqS5bel5L2c5Y+wKirvvJpbaHR0cHM6Ly9zb2xjYXQxMDA3LmdpdGh1Yi5pby9zb2xjYXQtYmF5ZXMtbmV0L10oaHR0cHM6Ly9zb2xjYXQxMDA3LmdpdGh1Yi5pby9zb2xjYXQtYmF5ZXMtbmV0LykKCumbtuesrOS4ieaWueS+nei1lueahOemu+aVoyoq6LSd5Y+25pav5L+h5b+1572R57uc77yIQmF5ZXNpYW4gQmVsaWVmIE5ldHdvcmvvvIkqKuS4jiAqKkp1ZGVhIFBlYXJsIOWboOaenOW5sumihO+8iGBkb2AtY2FsY3VsdXPvvIkqKueyvuehruaOqOeQhuW8leaTju+8jOWQjOaXtuaPkOS+m+WPr+WuieijheeahCBQeXRob24gQ0xJL+W6k+S4jue6r+mdmeaAgSBTVkcg5Lqk5LqS5byP5Zug5p6c5a6e6aqM5Y+w44CCCgojIyDmoLjlv4Pog73lipsKCjEuICoq5Y+Y6YeP5raI5YWD57K+56Gu5ZCO6aqM5o6o5pat77yIVmFyaWFibGUgRWxpbWluYXRpb27vvIkqKgogICAtIOmHh+eUqOacgOWwj+W6pu+8iE1pbi1EZWdyZWXvvInlkK/lj5HlvI/mtojlhYPluo/vvIzlr7nku7vmhI/lpJrov57pgJrmnInlkJHml6Dnjq/lm77vvIhEQUfvvInmiafooYzlm6DlrZDpmZDliLbvvIhSZXN0cmljdGlvbu+8ieOAgeW8oOmHj+enr++8iEZhY3RvciBQcm9kdWN077yJ5LiO6L6557yY5YyW5rGC5ZKM5raI5YWD77yIU3VtLU91dO+8ie+8jOi+k+WHuuWujOaVtOa2iOWFg+i9qOi/ueOAggoyLiAqKlBlYXJsIGBkbyhYPXgpYCDlm6Dmnpzlm77miYvmnK/kuI7ovpvmma7mo67mgpborrrmtojop6MqKgogICAtIOaUr+aMgeWQjOaXtuaWveWKoOiiq+WKqOingua1i+ivgeaNriAkRT1lJCDkuI7kuLvliqjlm6DmnpzlubLpooQgJGRvKFg9eCkk77yI5Zyo5oiq5pat5Zu+ICRHX3tcb3ZlcmxpbmV7WH19JCDkuIrliIfmlq3ooqvlubLpooToioLngrnnmoTmiYDmnInmt7fmnYLniLbovrnvvInjgIIKICAgLSDlrp7ml7blubbmjpLorqHnrpcqKuingua1i+W3ruWAvCoqICRQKFkgXG1pZCBYPXhfMSkgLSBQKFkgXG1pZCBYPXhfMCkkIOS4jioq5bmz5Z2H5Zug5p6c5pWI5bqU77yIQUNF77yJKiogJFAoWSBcbWlkIGRvKFg9eF8xKSkgLSBQKFkgXG1pZCBkbyhYPXhfMCkpJO+8jOebtOinguaPreekuua3t+adguWPjei9rO+8iFNpbXBzb24ncyBQYXJhZG9477yJ44CCCjMuICoqQmF5ZXMtQmFsbCDnur/mgKfml7bpl7QgRC3liIbnprvvvIjmnaHku7bni6znq4vmgKfvvInmjqLpkogqKgogICAtIOWIpOWumuS7u+aEj+iKgueCueWvueWcqOe7meWumuingua1i+mbhuWQiOS4i+aYr+WQpua7oei2syAkWCBccGVycFwhXCFcIVxwZXJwIFkgXG1pZCBcbWF0aGJme1p9JO+8jOiHquWKqOivhuWIq+W5tui+k+WHuuWvueaSnue7k+aehO+8iENvbGxpZGVyIC8gRXhwbGFpbmluZy1Bd2F577yJ5r+A5rS76Lev5b6E44CCCjQuICoq5LiJ5aWX5YaF572u5bel56iL5LiO56eR5a2m5Zug5p6c5qih5Z6LKioKICAgLSBgbWljcm9zZXJ2aWNlX2Nhc2NhZGVg77ya5YiG5biD5byP5b6u5pyN5Yqh6Zuq5bSp5o6S6Zqc5LiO5re35rKM5rOo5YWl5a+55q+U572RCiAgIC0gYHNpbXBzb25fcGFyYWRveGDvvJrovpvmma7mo67mgpborrrkuLTluormt7fmnYLlm6DntKDlm77op6PnvZEKICAgLSBgcmVzcGlyYXRvcnlfdHJpYWdlYO+8muWto+iKguaAp+WRvOWQuOmBk+eXh+eKtumJtOWIq+S4juino+mHiua2iOmZpOe9kQoKIyMg5b+r6YCf5LiK5omLCgpgYGBiYXNoCiMg5YiX5Ye65YaF572u5Zug5p6c5L+h5b+1572R57ucCnB5dGhvbiBiYXllc19lbmdpbmUucHkgLS1saXN0CgojIOWvueavlOi+m+aZruajruaCluiuuuS4reeahOiiq+WKqOingua1iyB2cyBQZWFybCBkbygpIOWboOaenOW5sumihApweXRob24gYmF5ZXNfZW5naW5lLnB5IC0tbmV0IHNpbXBzb25fcGFyYWRveCAtLXF1ZXJ5IFJlY292ZXJ5IC0tb2JzIFRyZWF0bWVudD1EcnVnCnB5dGhvbiBiYXllc19lbmdpbmUucHkgLS1uZXQgc2ltcHNvbl9wYXJhZG94IC0tcXVlcnkgUmVjb3ZlcnkgLS1kbyBUcmVhdG1lbnQ9RHJ1ZwoKIyDmiafooYwgQmF5ZXMtQmFsbCDmnaHku7bni6znq4vmgKfliKTlrprvvIjlr7nmkp7oioLngrnooqvop4LmtYvlkI7mv4DmtLvot6/lvoTvvIkKcHl0aG9uIGJheWVzX2VuZ2luZS5weSAtLW5ldCByZXNwaXJhdG9yeV90cmlhZ2UgLS1kc2VwIFNlYXNvbmFsRmx1IEFsbGVyZ2ljUmhpbml0aXMgLS1naXZlbiBOYXNhbENvbmdlc3Rpb24KCiMg6L+Q6KGM5a6M5pW05Y2V5YWD5rWL6K+V5aWX5Lu277yI5ZCr5pq05Yqb5YWo6IGU5ZCI5YiG5biD57K+5bqm5a+55ouN77yJCnB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtcCAidGVzdF8qLnB5IiAtdgpgYGAKCiMjIOiuuOWPr+WNj+iurgoKTUlUIMKpIDIwMjYgU09MQ0FUIChgc29sY2F0MTAwN2ApCg==
+# SOLCAT Bayes Net · 贝叶斯信念网与 Pearl `do()` 因果推理实验室
+
+[![CI](https://github.com/solcat1007/solcat-bayes-net/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-bayes-net/actions/workflows/ci.yml)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **在线交互工作台**：[https://solcat1007.github.io/solcat-bayes-net/](https://solcat1007.github.io/solcat-bayes-net/)
+
+零第三方依赖的离散**贝叶斯信念网络（Bayesian Belief Network）**与 **Judea Pearl 因果干预（`do`-calculus）**精确推理引擎，同时提供可安装的 Python CLI/库与纯静态 SVG 交互式因果实验台。
+
+## 核心能力
+
+1. **变量消元精确后验推断（Variable Elimination）**
+   - 采用最小度（Min-Degree）启发式消元序，对任意多连通有向无环图（DAG）执行因子限制（Restriction）、张量积（Factor Product）与边缘化求和消元（Sum-Out），输出完整消元轨迹。
+2. **Pearl `do(X=x)` 因果图手术与辛普森悖论消解**
+   - 支持同时施加被动观测证据 $E=e$ 与主动因果干预 $do(X=x)$（在截断图 $G_{\overline{X}}$ 上切断被干预节点的所有混杂父边）。
+   - 实时并排计算**观测差值** $P(Y \mid X=x_1) - P(Y \mid X=x_0)$ 与**平均因果效应（ACE）** $P(Y \mid do(X=x_1)) - P(Y \mid do(X=x_0))$，直观揭示混杂反转（Simpson's Paradox）。
+3. **Bayes-Ball 线性时间 D-分离（条件独立性）探针**
+   - 判定任意节点对在给定观测集合下是否满足 $X \perp\!\!\!\perp Y \mid \mathbf{Z}$，自动识别并输出对撞结构（Collider / Explaining-Away）激活路径。
+4. **三套内置工程与科学因果模型**
+   - `microservice_cascade`：分布式微服务雪崩排障与混沌注入对比网
+   - `simpson_paradox`：辛普森悖论临床混杂因素图解网
+   - `respiratory_triage`：季节性呼吸道症状鉴别与解释消除网
+
+## 快速上手
+
+```bash
+# 列出内置因果信念网络
+python bayes_engine.py --list
+
+# 对比辛普森悖论中的被动观测 vs Pearl do() 因果干预
+python bayes_engine.py --net simpson_paradox --query Recovery --obs Treatment=Drug
+python bayes_engine.py --net simpson_paradox --query Recovery --do Treatment=Drug
+
+# 执行 Bayes-Ball 条件独立性判定（对撞节点被观测后激活路径）
+python bayes_engine.py --net respiratory_triage --dsep SeasonalFlu AllergicRhinitis --given NasalCongestion
+
+# 运行完整单元测试套件（含暴力全联合分布精度对拍）
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

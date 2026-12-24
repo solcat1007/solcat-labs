@@ -1,1 +1,16 @@
-W2J1aWxkLXN5c3RlbV0KcmVxdWlyZXMgPSBbInNldHVwdG9vbHM+PTY0Il0KYnVpbGQtYmFja2VuZCA9ICJzZXR1cHRvb2xzLmJ1aWxkX21ldGEiCgpbcHJvamVjdF0KbmFtZSA9ICJzb2xjYXQtYmF5ZXMtbmV0Igp2ZXJzaW9uID0gIjEuMC4wIgpkZXNjcmlwdGlvbiA9ICJaZXJvLWRlcGVuZGVuY3kgQmF5ZXNpYW4gQmVsaWVmIE5ldHdvcmssIFZhcmlhYmxlIEVsaW1pbmF0aW9uLCBCYXllcy1CYWxsIEQtc2VwYXJhdGlvbiwgYW5kIFBlYXJsIGRvLWNhbGN1bHVzIGNhdXNhbCBpbmZlcmVuY2UgZW5naW5lIgpyZWFkbWUgPSAiUkVBRE1FLm1kIgpyZXF1aXJlcy1weXRob24gPSAiPj0zLjEwIgpsaWNlbnNlID0ge3RleHQgPSAiTUlUIn0KYXV0aG9ycyA9IFt7bmFtZSA9ICJTT0xDQVQiLCBlbWFpbCA9ICJzb2xjYXQxMDA3QHVzZXJzLm5vcmVwbHkuZ2l0aHViLmNvbSJ9XQpweS1tb2R1bGVzID0gWyJiYXllc19lbmdpbmUiXQoKW3Byb2plY3Quc2NyaXB0c10Kc29sY2F0LWJheWVzID0gImJheWVzX2VuZ2luZTptYWluIgo=
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solcat-bayes-net"
+version = "1.0.0"
+description = "Zero-dependency Bayesian Belief Network, Variable Elimination, Bayes-Ball D-separation, and Pearl do-calculus causal inference engine"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "SOLCAT", email = "solcat1007@users.noreply.github.com"}]
+py-modules = ["bayes_engine"]
+
+[project.scripts]
+solcat-bayes = "bayes_engine:main"

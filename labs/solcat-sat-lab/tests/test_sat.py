@@ -1,1 +1,69 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIic29sY2F0LXNhdC1sYWIg5Y2V5YWD5rWL6K+VIiIiCmltcG9ydCB1bml0dGVzdApmcm9tIHNhdF9zb2x2ZXIgaW1wb3J0ICgKICAgIGVuY29kZV9ncmFwaF9jb2xvcmluZywKICAgIGVuY29kZV9uX3F1ZWVucywKICAgIHBhcnNlX2RpbWFjcywKICAgIHBhcnNlX2Zvcm11bGEsCiAgICBzb2x2ZV9kcGxsLAopCgoKY2xhc3MgVGVzdFNBVExhYih1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9rbmlnaHRzX2FuZF9rbmF2ZXNfdW5pcXVlX21vZGVsKHNlbGYpOgogICAgICAgICMgQSBzYXlzOiAiQXQgbGVhc3Qgb25lIG9mIHVzIGlzIGEga25hdmUiIC0+IEEgPC0+ICh+QSB8IH5CKQogICAgICAgICMgKEEgLT4gKH5BIHwgfkIpKSA9PSAofkEgfCB+QikKICAgICAgICAjICgofkEgfCB+QikgLT4gQSkgPT0gKEEgfCBBKSAmIChCIHwgQSkgLT4gKEEpICYgKEEgfCBCKQogICAgICAgICMgV2FpdDogfih+QSB8IH5CKSA9IEEgJiBCLCBzbyAofkEgfCB+QikgLT4gQSBpcyAofih+QSkgfCBBKSAmICh+KH5CKSB8IEEpID0gKEEpICYgKEIgfCBBKSEKICAgICAgICBjbGF1c2VzLCBuYW1lcyA9IHBhcnNlX2Zvcm11bGEoIih+QWxpY2UgfCB+Qm9iKSAmIChBbGljZSkgJiAoQm9iIHwgQWxpY2UpIikKICAgICAgICByZXMgPSBzb2x2ZV9kcGxsKGNsYXVzZXMsIHZhcl9uYW1lcz1uYW1lcykKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVzLnNhdGlzZmlhYmxlKQogICAgICAgIG0gPSByZXMubmFtZWRfbW9kZWwoKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShtWyJBbGljZSJdKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UobVsiQm9iIl0pCgogICAgZGVmIHRlc3RfdW5zYXRfcGlnZW9uaG9sZV8zX2ludG9fMihzZWxmKToKICAgICAgICAjIDMgcGlnZW9ucyBpbnRvIDIgaG9sZXMgLT4gVU5TQVQKICAgICAgICBkaW1hY3MgPSAiIiIKICAgICAgICBjIDMgcGlnZW9ucyBpbiAyIGhvbGVzCiAgICAgICAgcCBjbmYgNiA5CiAgICAgICAgMSAyIDAKICAgICAgICAzIDQgMAogICAgICAgIDUgNiAwCiAgICAgICAgLTEgLTMgMAogICAgICAgIC0xIC01IDAKICAgICAgICAtMyAtNSAwCiAgICAgICAgLTIgLTQgMAogICAgICAgIC0yIC02IDAKICAgICAgICAtNCAtNiAwCiAgICAgICAgIiIiCiAgICAgICAgXywgY2xhdXNlcyA9IHBhcnNlX2RpbWFjcyhkaW1hY3MpCiAgICAgICAgcmVzID0gc29sdmVfZHBsbChjbGF1c2VzKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVzLnNhdGlzZmlhYmxlKQogICAgICAgIHNlbGYuYXNzZXJ0R3JlYXRlcihyZXMuY29uZmxpY3RzLCAwKQoKICAgIGRlZiB0ZXN0X25fcXVlZW5zX3NhdF9hbmRfdW5zYXQoc2VsZik6CiAgICAgICAgYzMsIG4zID0gZW5jb2RlX25fcXVlZW5zKDMpCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShzb2x2ZV9kcGxsKGMzLCB2YXJfbmFtZXM9bjMpLnNhdGlzZmlhYmxlKQoKICAgICAgICBjNCwgbjQgPSBlbmNvZGVfbl9xdWVlbnMoNCkKICAgICAgICByNCA9IHNvbHZlX2RwbGwoYzQsIHZhcl9uYW1lcz1uNCkKICAgICAgICBzZWxmLmFzc2VydFRydWUocjQuc2F0aXNmaWFibGUpCiAgICAgICAgcGxhY2VkID0gW2sgZm9yIGssIHYgaW4gcjQubmFtZWRfbW9kZWwoKS5pdGVtcygpIGlmIHZdCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4ocGxhY2VkKSwgNCkKCiAgICBkZWYgdGVzdF9ncmFwaF8zX2NvbG9yaW5nX2s0X3Vuc2F0X2FuZF9jeWNsZV9zYXQoc2VsZik6CiAgICAgICAgbm9kZXMgPSBbIlYxIiwgIlYyIiwgIlYzIiwgIlY0Il0KICAgICAgICBrNF9lZGdlcyA9IFsoIlYxIiwgIlYyIiksICgiVjEiLCAiVjMiKSwgKCJWMSIsICJWNCIpLCAoIlYyIiwgIlYzIiksICgiVjIiLCAiVjQiKSwgKCJWMyIsICJWNCIpXQogICAgICAgIGNfazQsIF8gPSBlbmNvZGVfZ3JhcGhfY29sb3Jpbmcobm9kZXMsIGs0X2VkZ2VzLCBbIlIiLCAiRyIsICJCIl0pCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShzb2x2ZV9kcGxsKGNfazQpLnNhdGlzZmlhYmxlKQoKICAgICAgICB3aGVlbF9lZGdlcyA9IFsoIlYxIiwgIlYyIiksICgiVjIiLCAiVjMiKSwgKCJWMyIsICJWMSIpLCAoIlYzIiwgIlY0IildCiAgICAgICAgY19vaywgbl9vayA9IGVuY29kZV9ncmFwaF9jb2xvcmluZyhub2Rlcywgd2hlZWxfZWRnZXMsIFsiUiIsICJHIiwgIkIiXSkKICAgICAgICByZXMgPSBzb2x2ZV9kcGxsKGNfb2ssIHZhcl9uYW1lcz1uX29rKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShyZXMuc2F0aXNmaWFibGUpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4odmVyYm9zaXR5PTIpCg==
+# -*- coding: utf-8 -*-
+"""solcat-sat-lab 单元测试"""
+import unittest
+from sat_solver import (
+    encode_graph_coloring,
+    encode_n_queens,
+    parse_dimacs,
+    parse_formula,
+    solve_dpll,
+)
+
+
+class TestSATLab(unittest.TestCase):
+    def test_knights_and_knaves_unique_model(self):
+        # A says: "At least one of us is a knave" -> A <-> (~A | ~B)
+        # (A -> (~A | ~B)) == (~A | ~B)
+        # ((~A | ~B) -> A) == (A | A) & (B | A) -> (A) & (A | B)
+        # Wait: ~(~A | ~B) = A & B, so (~A | ~B) -> A is (~(~A) | A) & (~(~B) | A) = (A) & (B | A)!
+        clauses, names = parse_formula("(~Alice | ~Bob) & (Alice) & (Bob | Alice)")
+        res = solve_dpll(clauses, var_names=names)
+        self.assertTrue(res.satisfiable)
+        m = res.named_model()
+        self.assertTrue(m["Alice"])
+        self.assertFalse(m["Bob"])
+
+    def test_unsat_pigeonhole_3_into_2(self):
+        # 3 pigeons into 2 holes -> UNSAT
+        dimacs = """
+        c 3 pigeons in 2 holes
+        p cnf 6 9
+        1 2 0
+        3 4 0
+        5 6 0
+        -1 -3 0
+        -1 -5 0
+        -3 -5 0
+        -2 -4 0
+        -2 -6 0
+        -4 -6 0
+        """
+        _, clauses = parse_dimacs(dimacs)
+        res = solve_dpll(clauses)
+        self.assertFalse(res.satisfiable)
+        self.assertGreater(res.conflicts, 0)
+
+    def test_n_queens_sat_and_unsat(self):
+        c3, n3 = encode_n_queens(3)
+        self.assertFalse(solve_dpll(c3, var_names=n3).satisfiable)
+
+        c4, n4 = encode_n_queens(4)
+        r4 = solve_dpll(c4, var_names=n4)
+        self.assertTrue(r4.satisfiable)
+        placed = [k for k, v in r4.named_model().items() if v]
+        self.assertEqual(len(placed), 4)
+
+    def test_graph_3_coloring_k4_unsat_and_cycle_sat(self):
+        nodes = ["V1", "V2", "V3", "V4"]
+        k4_edges = [("V1", "V2"), ("V1", "V3"), ("V1", "V4"), ("V2", "V3"), ("V2", "V4"), ("V3", "V4")]
+        c_k4, _ = encode_graph_coloring(nodes, k4_edges, ["R", "G", "B"])
+        self.assertFalse(solve_dpll(c_k4).satisfiable)
+
+        wheel_edges = [("V1", "V2"), ("V2", "V3"), ("V3", "V1"), ("V3", "V4")]
+        c_ok, n_ok = encode_graph_coloring(nodes, wheel_edges, ["R", "G", "B"])
+        res = solve_dpll(c_ok, var_names=n_ok)
+        self.assertTrue(res.satisfiable)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

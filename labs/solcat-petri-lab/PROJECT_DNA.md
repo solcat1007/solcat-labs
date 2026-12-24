@@ -1,1 +1,9 @@
-IyBQUk9KRUNUIEROQSDigJQgc29sY2F0LXBldHJpLWxhYgoKLSAqKuWumuS9jSoq77ya6Z2i5ZCR5bm25Y+R5o6n5Yi244CB5YiG5biD5byP5Y2P6K6u5LiO5q276ZSB5o6S6Zqc55qE6Zu25L6d6LWWIFBldHJpIOe9keW9ouW8j+WMlumqjOivgeW3peWdiuOAggotICoq6Zu25L6d6LWW6ZOB5b6LKirvvJpQeXRob24gQ0xJIOW8leaTju+8iGBwZXRyaV9lbmdpbmUucHlg77yJ5LiO5rWP6KeI5ZmoIFNWRyDkuqTkupLnlLvluIPvvIhgaW5kZXguaHRtbGDvvInkuKXnpoHkvp3otZbku7vkvZXnrKzkuInmlrnlupPjgIIKLSAqKuW9ouW8j+WMlumqjOivgeS4jeWmpeWNjyoq77yaCiAgMS4g5b+F6aG75Lil5qC857u05oqk5bqT5omAICRQJCDkuI7lj5jov4EgJFQkIOeahOS6jOWIhuWbvue6puadn++8jOaUr+aMgeW4puadg+acieWQkeW8p+S4juaKkeWItuW8p++8iEluaGliaXRvciBBcmNz77yJ44CCCiAgMi4gQkZTIOWPr+i+vuWbvuaQnOe0ouWPkeeOsOatu+mUgee7iOaAgeaXtu+8jOW/hemhu+iDveWkn+Wbnua6r+W5tumHjeaUvuS7juWIneWni+agh+ivhiAkTV8wJCDlh7rlj5HnmoTmnIDnn63lj5jov4Hop6blj5Hlj43kvovluo/liJfjgIIKICAzLiDmlK/mjIHnur/mgKflupPmiYDkuI3lj5jph48gJHdeVCBNID0gd15UIE1fMCQg55qE5oGS562J5a6h6K6h44CCCi0gKirlvanom4vljY/orq4qKu+8muS/neeVmSBDTEkgYC0tZWFzdGVyYCDkuI7nvZHpobXnq68gYHNvbGNhdGAgLyBLb25hbWkg572y5ZCN5Y2P6K6u44CCCg==
+# PROJECT DNA — solcat-petri-lab
+
+- **定位**：面向并发控制、分布式协议与死锁排障的零依赖 Petri 网形式化验证工坊。
+- **零依赖铁律**：Python CLI 引擎（`petri_engine.py`）与浏览器 SVG 交互画布（`index.html`）严禁依赖任何第三方库。
+- **形式化验证不妥协**：
+  1. 必须严格维护库所 $P$ 与变迁 $T$ 的二分图约束，支持带权有向弧与抑制弧（Inhibitor Arcs）。
+  2. BFS 可达图搜索发现死锁终态时，必须能够回溯并重放从初始标识 $M_0$ 出发的最短变迁触发反例序列。
+  3. 支持线性库所不变量 $w^T M = w^T M_0$ 的恒等审计。
+- **彩蛋协议**：保留 CLI `--easter` 与网页端 `solcat` / Konami 署名协议。

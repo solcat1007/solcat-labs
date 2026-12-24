@@ -1,1 +1,111 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi56uv5Yiw56uv5rWL6K+VIFNPTENBVCBFeHBlcnQgTUNQIFNlcnZlcu+8iOebtOaOpeiwg+eUqOS4juecn+WuniBzdGRpbyBKU09OLVJQQyAyLjAg5a2Q6L+b56iL5o+h5omL77yJIiIiCmltcG9ydCBqc29uCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHVuaXR0ZXN0CmZyb20gc29sY2F0X21jcC5zZXJ2ZXIgaW1wb3J0IGNhbGxfdG9vbCwgaGFuZGxlX3JwY19tZXNzYWdlCgoKY2xhc3MgVGVzdFNvbGNhdEV4cGVydE1DUCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9saXN0X2FuZF9mb3J3YXJkX2luZmVyKHNlbGYpOgogICAgICAgIGticyA9IGNhbGxfdG9vbCgibGlzdF9rbm93bGVkZ2VfYmFzZXMiLCB7fSkKICAgICAgICBpZHMgPSB7eFsiaWQiXSBmb3IgeCBpbiBrYnNbImtub3dsZWRnZV9iYXNlcyJdfQogICAgICAgIHNlbGYuYXNzZXJ0SW4oImNvbXB1dGVyX2RpYWdub3NpcyIsIGlkcykKICAgICAgICBzZWxmLmFzc2VydEluKCJkZXZvcHNfdHJpYWdlIiwgaWRzKQoKICAgICAgICByZXMgPSBjYWxsX3Rvb2woCiAgICAgICAgICAgICJmb3J3YXJkX2luZmVyIiwKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgImtiIjogImRldm9wc190cmlhZ2UiLAogICAgICAgICAgICAgICAgImZhY3RzIjogewogICAgICAgICAgICAgICAgICAgICJBUEnlu7bov5/po5nljYciOiAi5pivIiwKICAgICAgICAgICAgICAgICAgICAiRELov57mjqXmsaDmiZPmu6EiOiAi5pivIiwKICAgICAgICAgICAgICAgICAgICAi5a2Y5Zyo5YWo6KGo5omr5o+P5oWiU1FMIjogIuaYryIsCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICB9LAogICAgICAgICkKICAgICAgICBjb25jbF9tYXAgPSB7Y1sia2V5Il06IGMgZm9yIGMgaW4gcmVzWyJjb25jbHVzaW9ucyJdfQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIuagueWboOe7k+iuuiIsIGNvbmNsX21hcCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNvbmNsX21hcFsi5qC55Zug57uT6K66Il1bInZhbHVlIl0sICLnvLrlpLHntKLlvJXmhaJTUUzmi5blnq7ov57mjqXmsaAiKQogICAgICAgIHNlbGYuYXNzZXJ0QWxtb3N0RXF1YWwoY29uY2xfbWFwWyLmoLnlm6Dnu5PorroiXVsiY2YiXSwgMC44MjgsIHBsYWNlcz0zKQogICAgICAgIHNlbGYuYXNzZXJ0R3JlYXRlckVxdWFsKGxlbihyZXNbInJlY29tbWVuZGF0aW9ucyJdKSwgMSkKCiAgICBkZWYgdGVzdF9iYWNrd2FyZF9wcm92ZV9hbmRfZXhwbGFpbihzZWxmKToKICAgICAgICBwcm92ZWQgPSBjYWxsX3Rvb2woCiAgICAgICAgICAgICJiYWNrd2FyZF9wcm92ZSIsCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICJrYiI6ICJkZXZvcHNfdHJpYWdlIiwKICAgICAgICAgICAgICAgICJnb2FsX2tleSI6ICLmoLnlm6Dnu5PorroiLAogICAgICAgICAgICAgICAgImZhY3RzIjogewogICAgICAgICAgICAgICAgICAgICJBUEnlu7bov5/po5nljYciOiAi5pivIiwKICAgICAgICAgICAgICAgICAgICAi6L+R5pyf5Yia5Y+R5biD5paw54mI5pysIjogIuaYryIsCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICB9LAogICAgICAgICkKICAgICAgICBzZWxmLmFzc2VydFRydWUocHJvdmVkWyJwcm92ZWQiXSkKCiAgICAgICAgZXhwID0gY2FsbF90b29sKAogICAgICAgICAgICAiZXhwbGFpbl9jb25jbHVzaW9uIiwKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgImtiIjogImRldm9wc190cmlhZ2UiLAogICAgICAgICAgICAgICAgImZhY3RzIjogeyJBUEnlu7bov5/po5nljYciOiAi5pivIiwgIui/keacn+WImuWPkeW4g+aWsOeJiOacrCI6ICLmmK8ifSwKICAgICAgICAgICAgICAgICJ3aHlfa2V5IjogIuagueWboOe7k+iuuiIsCiAgICAgICAgICAgICAgICAiaG93X3J1bGVfaWQiOiAiT1BTLTAzIiwKICAgICAgICAgICAgfSwKICAgICAgICApCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKGFueSgi5qC55Zug57uT6K66IiBpbiBsaW5lIGZvciBsaW5lIGluIGV4cFsid2h5Il0pKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShsZW4oZXhwWyJob3ciXSkgPj0gMSkKCiAgICBkZWYgdGVzdF9hdWRpdF9rbm93bGVkZ2VfYmFzZV9kZXRlY3RzX2RlZmVjdHMoc2VsZik6CiAgICAgICAgY2xlYW4gPSBjYWxsX3Rvb2woImF1ZGl0X2tub3dsZWRnZV9iYXNlIiwgeyJrYiI6ICJkZXZvcHNfdHJpYWdlIn0pCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKGNsZWFuWyJwYXNzZWQiXSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGNsZWFuWyJlcnJvcl9jb3VudCJdLCAwKQoKICAgICAgICBiYWRfa2IgPSB7CiAgICAgICAgICAgICJuYW1lIjogIuW4pueOr+a1i+ivleW6kyIsCiAgICAgICAgICAgICJydWxlcyI6IFsKICAgICAgICAgICAgICAgIHsiaWQiOiAiUjEiLCAiY29uZGl0aW9ucyI6IFt7ImtleSI6ICJBIiwgIm9wIjogIj09IiwgInZhbHVlIjogMX1dLCAiYWN0aW9ucyI6IFt7ImtleSI6ICJCIiwgInZhbHVlIjogMX1dLCAiY2YiOiAwLjl9LAogICAgICAgICAgICAgICAgeyJpZCI6ICJSMiIsICJjb25kaXRpb25zIjogW3sia2V5IjogIkIiLCAib3AiOiAiPT0iLCAidmFsdWUiOiAxfV0sICJhY3Rpb25zIjogW3sia2V5IjogIkEiLCAidmFsdWUiOiAxfV0sICJjZiI6IDAuOX0sCiAgICAgICAgICAgIF0sCiAgICAgICAgfQogICAgICAgIGJhZF9yZXAgPSBjYWxsX3Rvb2woImF1ZGl0X2tub3dsZWRnZV9iYXNlIiwgeyJrYl9qc29uIjogYmFkX2tifSkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGJhZF9yZXBbInBhc3NlZCJdKQogICAgICAgIHNlbGYuYXNzZXJ0R3JlYXRlckVxdWFsKGJhZF9yZXBbImVycm9yX2NvdW50Il0sIDEpCgogICAgZGVmIHRlc3Rfc3RkaW9fanNvbnJwY19oYW5kc2hha2VfYW5kX3Rvb2xfY2FsbChzZWxmKToKICAgICAgICBtZXNzYWdlcyA9IFsKICAgICAgICAgICAgeyJqc29ucnBjIjogIjIuMCIsICJpZCI6IDEsICJtZXRob2QiOiAiaW5pdGlhbGl6ZSIsICJwYXJhbXMiOiB7InByb3RvY29sVmVyc2lvbiI6ICIyMDI0LTExLTA1In19LAogICAgICAgICAgICB7Impzb25ycGMiOiAiMi4wIiwgIm1ldGhvZCI6ICJub3RpZmljYXRpb25zL2luaXRpYWxpemVkIn0sCiAgICAgICAgICAgIHsianNvbnJwYyI6ICIyLjAiLCAiaWQiOiAyLCAibWV0aG9kIjogInRvb2xzL2xpc3QifSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgImpzb25ycGMiOiAiMi4wIiwKICAgICAgICAgICAgICAgICJpZCI6IDMsCiAgICAgICAgICAgICAgICAibWV0aG9kIjogInRvb2xzL2NhbGwiLAogICAgICAgICAgICAgICAgInBhcmFtcyI6IHsKICAgICAgICAgICAgICAgICAgICAibmFtZSI6ICJmb3J3YXJkX2luZmVyIiwKICAgICAgICAgICAgICAgICAgICAiYXJndW1lbnRzIjogewogICAgICAgICAgICAgICAgICAgICAgICAia2IiOiAiY29tcHV0ZXJfZGlhZ25vc2lzIiwKICAgICAgICAgICAgICAgICAgICAgICAgImZhY3RzIjogeyLnlLXmupDmjIfnpLrnga8iOiAi54GtIiwgIumjjuaJh+i9rOWKqCI6ICLlkKYiLCAi5o+S5bqn5pyJ55S1IjogIuaYryJ9LAogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICB9LAogICAgICAgIF0KICAgICAgICBzdGRpbl9wYXlsb2FkID0gIlxuIi5qb2luKGpzb24uZHVtcHMobSwgZW5zdXJlX2FzY2lpPUZhbHNlKSBmb3IgbSBpbiBtZXNzYWdlcykgKyAiXG4iCiAgICAgICAgcHJvYyA9IHN1YnByb2Nlc3MucnVuKAogICAgICAgICAgICBbc3lzLmV4ZWN1dGFibGUsICItbSIsICJzb2xjYXRfbWNwLnNlcnZlciJdLAogICAgICAgICAgICBpbnB1dD1zdGRpbl9wYXlsb2FkLmVuY29kZSgidXRmLTgiKSwKICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwKICAgICAgICAgICAgdGltZW91dD0xNSwKICAgICAgICApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChwcm9jLnJldHVybmNvZGUsIDAsIHByb2Muc3RkZXJyLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpKQogICAgICAgIGxpbmVzID0gW2pzb24ubG9hZHMobGluZSkgZm9yIGxpbmUgaW4gcHJvYy5zdGRvdXQuZGVjb2RlKCJ1dGYtOCIpLnNwbGl0bGluZXMoKSBpZiBsaW5lLnN0cmlwKCldCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4obGluZXMpLCAzKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobGluZXNbMF1bInJlc3VsdCJdWyJzZXJ2ZXJJbmZvIl1bIm5hbWUiXSwgInNvbGNhdC1leHBlcnQtbWNwIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGxlbihsaW5lc1sxXVsicmVzdWx0Il1bInRvb2xzIl0pLCA1KQogICAgICAgIGNhbGxfcmVzID0ganNvbi5sb2FkcyhsaW5lc1syXVsicmVzdWx0Il1bImNvbnRlbnQiXVswXVsidGV4dCJdKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShhbnkoIlBTVSIgaW4gc3RyKGNbInZhbHVlIl0pIG9yICLnlLXmupAiIGluIHN0cihjWyJ2YWx1ZSJdKSBmb3IgYyBpbiBjYWxsX3Jlc1siY29uY2x1c2lvbnMiXSkpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4odmVyYm9zaXR5PTIpCg==
+# -*- coding: utf-8 -*-
+"""端到端测试 SOLCAT Expert MCP Server（直接调用与真实 stdio JSON-RPC 2.0 子进程握手）"""
+import json
+import subprocess
+import sys
+import unittest
+from solcat_mcp.server import call_tool, handle_rpc_message
+
+
+class TestSolcatExpertMCP(unittest.TestCase):
+    def test_list_and_forward_infer(self):
+        kbs = call_tool("list_knowledge_bases", {})
+        ids = {x["id"] for x in kbs["knowledge_bases"]}
+        self.assertIn("computer_diagnosis", ids)
+        self.assertIn("devops_triage", ids)
+
+        res = call_tool(
+            "forward_infer",
+            {
+                "kb": "devops_triage",
+                "facts": {
+                    "API延迟飙升": "是",
+                    "DB连接池打满": "是",
+                    "存在全表扫描慢SQL": "是",
+                },
+            },
+        )
+        concl_map = {c["key"]: c for c in res["conclusions"]}
+        self.assertIn("根因结论", concl_map)
+        self.assertEqual(concl_map["根因结论"]["value"], "缺失索引慢SQL拖垮连接池")
+        self.assertAlmostEqual(concl_map["根因结论"]["cf"], 0.828, places=3)
+        self.assertGreaterEqual(len(res["recommendations"]), 1)
+
+    def test_backward_prove_and_explain(self):
+        proved = call_tool(
+            "backward_prove",
+            {
+                "kb": "devops_triage",
+                "goal_key": "根因结论",
+                "facts": {
+                    "API延迟飙升": "是",
+                    "近期刚发布新版本": "是",
+                },
+            },
+        )
+        self.assertTrue(proved["proved"])
+
+        exp = call_tool(
+            "explain_conclusion",
+            {
+                "kb": "devops_triage",
+                "facts": {"API延迟飙升": "是", "近期刚发布新版本": "是"},
+                "why_key": "根因结论",
+                "how_rule_id": "OPS-03",
+            },
+        )
+        self.assertTrue(any("根因结论" in line for line in exp["why"]))
+        self.assertTrue(len(exp["how"]) >= 1)
+
+    def test_audit_knowledge_base_detects_defects(self):
+        clean = call_tool("audit_knowledge_base", {"kb": "devops_triage"})
+        self.assertTrue(clean["passed"])
+        self.assertEqual(clean["error_count"], 0)
+
+        bad_kb = {
+            "name": "带环测试库",
+            "rules": [
+                {"id": "R1", "conditions": [{"key": "A", "op": "==", "value": 1}], "actions": [{"key": "B", "value": 1}], "cf": 0.9},
+                {"id": "R2", "conditions": [{"key": "B", "op": "==", "value": 1}], "actions": [{"key": "A", "value": 1}], "cf": 0.9},
+            ],
+        }
+        bad_rep = call_tool("audit_knowledge_base", {"kb_json": bad_kb})
+        self.assertFalse(bad_rep["passed"])
+        self.assertGreaterEqual(bad_rep["error_count"], 1)
+
+    def test_stdio_jsonrpc_handshake_and_tool_call(self):
+        messages = [
+            {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05"}},
+            {"jsonrpc": "2.0", "method": "notifications/initialized"},
+            {"jsonrpc": "2.0", "id": 2, "method": "tools/list"},
+            {
+                "jsonrpc": "2.0",
+                "id": 3,
+                "method": "tools/call",
+                "params": {
+                    "name": "forward_infer",
+                    "arguments": {
+                        "kb": "computer_diagnosis",
+                        "facts": {"电源指示灯": "灭", "风扇转动": "否", "插座有电": "是"},
+                    },
+                },
+            },
+        ]
+        stdin_payload = "\n".join(json.dumps(m, ensure_ascii=False) for m in messages) + "\n"
+        proc = subprocess.run(
+            [sys.executable, "-m", "solcat_mcp.server"],
+            input=stdin_payload.encode("utf-8"),
+            capture_output=True,
+            timeout=15,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode("utf-8", "replace"))
+        lines = [json.loads(line) for line in proc.stdout.decode("utf-8").splitlines() if line.strip()]
+        self.assertEqual(len(lines), 3)
+        self.assertEqual(lines[0]["result"]["serverInfo"]["name"], "solcat-expert-mcp")
+        self.assertEqual(len(lines[1]["result"]["tools"]), 5)
+        call_res = json.loads(lines[2]["result"]["content"][0]["text"])
+        self.assertTrue(any("PSU" in str(c["value"]) or "电源" in str(c["value"]) for c in call_res["conclusions"]))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

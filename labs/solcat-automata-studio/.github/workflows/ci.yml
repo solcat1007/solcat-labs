@@ -1,1 +1,43 @@
-bmFtZTogQ0kKCm9uOgogIHB1c2g6CiAgICBicmFuY2hlczogW21haW5dCiAgcHVsbF9yZXF1ZXN0OgogICAgYnJhbmNoZXM6IFttYWluXQoKam9iczoKICB0ZXN0OgogICAgcnVucy1vbjogdWJ1bnR1LWxhdGVzdAogICAgc3RyYXRlZ3k6CiAgICAgIG1hdHJpeDoKICAgICAgICBweXRob24tdmVyc2lvbjogWyIzLjEwIiwgIjMuMTEiLCAiMy4xMiJdCiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1weXRob25AdjUKICAgICAgICB3aXRoOgogICAgICAgICAgcHl0aG9uLXZlcnNpb246ICR7eyBtYXRyaXgucHl0aG9uLXZlcnNpb24gfX0KICAgICAgLSBuYW1lOiBSdW4gQXV0b21hdGEgY29tcGlsZXIgJiBIb3Bjcm9mdCBlcXVpdmFsZW5jZSB0ZXN0cwogICAgICAgIHJ1bjogfAogICAgICAgICAgcHl0aG9uIC1tIHVuaXR0ZXN0IGRpc2NvdmVyIC1zIHRlc3RzIC1wICJ0ZXN0XyoucHkiIC12CiAgICAgICAgICBweXRob24gYXV0b21hdGFfZW5naW5lLnB5IC0tY29tcGlsZSAiKGF8YikqYWJiIiAtLXRlc3QgImFiYWJhYmIiIC0tanNvbgogICAgICAgICAgcHl0aG9uIGF1dG9tYXRhX2VuZ2luZS5weSAtLWVxdWl2ICJhKGJ8YykqIiAiYWIqfGFjKiIgLS1qc29uCiAgICAgICAgICBweXRob24gYXV0b21hdGFfZW5naW5lLnB5IC0tZWFzdGVyCiAgICAgIC0gbmFtZTogVmFsaWRhdGUgV2ViIHdvcmtiZW5jaCBzeW50YXgKICAgICAgICBpZjogbWF0cml4LnB5dGhvbi12ZXJzaW9uID09ICczLjEyJwogICAgICAgIHVzZXM6IGFjdGlvbnMvc2V0dXAtbm9kZUB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBub2RlLXZlcnNpb246ICIyMCIKICAgICAgLSBuYW1lOiBDaGVjayBpbmxpbmUgSmF2YVNjcmlwdCAmIGxhbmcgYXR0cmlidXRlCiAgICAgICAgaWY6IG1hdHJpeC5weXRob24tdmVyc2lvbiA9PSAnMy4xMicKICAgICAgICBydW46IHwKICAgICAgICAgIHB5dGhvbiAtYyAiaW1wb3J0IHJlLCBwYXRobGliLCBzdWJwcm9jZXNzLCB0ZW1wZmlsZQogICAgICAgICAgaHRtbCA9IHBhdGhsaWIuUGF0aCgnaW5kZXguaHRtbCcpLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKQogICAgICAgICAgYXNzZXJ0ICc8aHRtbCBsYW5nPVwiemgtSGFuc1wiPicgaW4gaHRtbAogICAgICAgICAgc2NyaXB0cyA9IHJlLmZpbmRhbGwocic8c2NyaXB0KD8hW14+XSpzcmM9KVtePl0qPiguKj8pPC9zY3JpcHQ+JywgaHRtbCwgcmUuUykKICAgICAgICAgIGFzc2VydCBzY3JpcHRzCiAgICAgICAgICBmb3IgcyBpbiBzY3JpcHRzOgogICAgICAgICAgICAgIHdpdGggdGVtcGZpbGUuTmFtZWRUZW1wb3JhcnlGaWxlKCd3Jywgc3VmZml4PScuanMnLCBkZWxldGU9RmFsc2UsIGVuY29kaW5nPSd1dGYtOCcpIGFzIHRmOgogICAgICAgICAgICAgICAgICB0Zi53cml0ZShzKTsgbmFtZSA9IHRmLm5hbWUKICAgICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJ25vZGUnLCAnLS1jaGVjaycsIG5hbWVdLCBjaGVjaz1UcnVlKQogICAgICAgICAgcHJpbnQoJ0F1dG9tYXRhIFN0dWRpbyBKUyBzeW50YXggdmVyaWZpZWQnKSIK
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run Automata compiler & Hopcroft equivalence tests
+        run: |
+          python -m unittest discover -s tests -p "test_*.py" -v
+          python automata_engine.py --compile "(a|b)*abb" --test "abababb" --json
+          python automata_engine.py --equiv "a(b|c)*" "ab*|ac*" --json
+          python automata_engine.py --easter
+      - name: Validate Web workbench syntax
+        if: matrix.python-version == '3.12'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check inline JavaScript & lang attribute
+        if: matrix.python-version == '3.12'
+        run: |
+          python -c "import re, pathlib, subprocess, tempfile
+          html = pathlib.Path('index.html').read_text(encoding='utf-8')
+          assert '<html lang=\"zh-Hans\">' in html
+          scripts = re.findall(r'<script(?![^>]*src=)[^>]*>(.*?)</script>', html, re.S)
+          assert scripts
+          for s in scripts:
+              with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False, encoding='utf-8') as tf:
+                  tf.write(s); name = tf.name
+              subprocess.run(['node', '--check', name], check=True)
+          print('Automata Studio JS syntax verified')"

@@ -1,1 +1,54 @@
-IyBTT0xDQVQgUmV0ZSBWaXog4oCUIFJldGUg572R57uc5qih5byP5Yy56YWN5LiO5aKe6YeP5o6o55CG57yW6K+R5a6e6aqM5a6kCgpbIVtDSV0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LXJldGUtdml6L2FjdGlvbnMvd29ya2Zsb3dzL2NpLnltbC9iYWRnZS5zdmcpXShodHRwczovL2dpdGh1Yi5jb20vc29sY2F0MTAwNy9zb2xjYXQtcmV0ZS12aXovYWN0aW9ucy93b3JrZmxvd3MvY2kueW1sKQohW1B5dGhvbl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9weXRob24tMy45JTJCLTM3NzZBQj9sb2dvPXB5dGhvbiZsb2dvQ29sb3I9d2hpdGUpCiFbWmVybyBEZXBlbmRlbmNpZXNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvZGVwZW5kZW5jaWVzLXplcm8tc3VjY2VzcykKIVtMaWNlbnNlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2xpY2Vuc2UtTUlULWdyZWVuKQoKPiAqKuWcqOe6v+S6pOS6kuW8jyBSZXRlIOe9kee7nOWunumqjOWupCoq77yaW2h0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LXJldGUtdml6L10oaHR0cHM6Ly9zb2xjYXQxMDA3LmdpdGh1Yi5pby9zb2xjYXQtcmV0ZS12aXovKQoK6Zu25L6d6LWW5Y+M56uv77yIUHl0aG9uIOagh+WHhuW6k+WMhSBgc29sY2F0LXJldGVgICsg5rWP6KeI5Zmo5a6e5pe2IFNWRyDorrDlv4bnvZHlj6/op4bljJblj7DvvInlrp7njrAgKipDaGFybGVzIEZvcmd5ICgxOTc5KSDnu4/lhbggUmV0ZSDmqKHlvI/ljLnphY3nrpfms5UqKuOAguaKiuWkmuadoeS6p+eUn+W8j+inhOWImee8luivkeS4uuWFseS6qyAqKkFscGhhIOiusOW/huiKgueCue+8iM6xLU1lbW9yee+8iSoq5LiO5YWx5Lqr5YmN57yAICoqQmV0YSDov57mjqXoioLngrnvvIjOsi1Kb2lu77yJKirnmoTmnInlkJHml6Dnjq/nvZHnu5zvvIzmlK/mjIHmr6vnp5Lnuqflop7ph4/kuovlrp7mlq3oqIDvvIhgYXNzZXJ0X2ZhY3Rg77yJ5LiO5aKe6YeP5LqL5a6e5pKk5Zue77yIYHJldHJhY3RfZmFjdGDvvInjgIIKCiMjIOS4uuS7gOS5iOmcgOimgSBSZXRlIOe8luivkee9kee7nAoK5Zyo5py057Sg5q2j5ZCR6ZO+6KeE5YiZ5byV5pOO5Lit77yM5q+P5b2T5bel5L2c6K6w5b+G5paw5aKe5oiW5L+u5pS55LiA5p2h5LqL5a6e77yM6YO96ZyA6KaB55So5YWo6YOoICRSJCDmnaHop4TliJnnmoTmiYDmnInmnaHku7bljrvph43miavlt6XkvZzorrDlv4bjgIJSZXRlIOeul+azleWIqeeUqOS6p+eUn+W8j+ezu+e7n+eahOS4pOWkp+e7k+aehOaAp+i0qOa2iOmZpOWGl+S9meiuoeeul++8mgoxLiAqKue7k+aehOebuOS8vOaAp++8iFN0cnVjdHVyYWwgU2ltaWxhcml0ee+8iSoq77ya5LiN5ZCM6KeE5YiZ5Lit55u45ZCM55qE5Y2V5bGe5oCn5rWL6K+V77yI5aaCIGDnlLXmupDnga8gPT0g5LquYO+8ieWcqOWFqOe9keWPque8luivkeS4uuS4gOS4quWFseS6qyBgQWxwaGFNZW1vcnlg77yM5paw5LqL5a6e5Yiw6L6+5pe25Y+q5q+U6L6D5LiA5qyh77yb5YW35pyJ55u45ZCM5p2h5Lu25YmN57yA55qE5aSa5p2h6KeE5YiZ5YWx5Lqr5ZCM5LiA5p2hIGBCZXRhSm9pbk5vZGVgIOmTvuOAggoyLiAqKuaXtumXtOWGl+S9meaAp++8iFRlbXBvcmFsIFJlZHVuZGFuY3nvvIkqKu+8muavj+S4gOi9ruWPquacieaegeWwkeaVsOS6i+WunuWPkeeUn+WPmOWMlu+8jOS4remXtCBgQmV0YU1lbW9yeWAg5oyB5LmF5L+d5a2Y5bey5Yy56YWN55qE6YOo5YiGIFRva2Vu77yM5pKk5Zue5LqL5a6e77yIYHJldHJhY3RfZmFjdGDvvInml7bnm7TmjqXmsr/mnInlkJHovrnnsr7noa7liaXnprvlhbPogZTorq7nqIvpobnvvIzml6DpnIDmuIXnqbrph43nrpfjgIIKCiMjIOW/q+mAn+W8gOWniwoKIyMjIDEuIOWcqOe6v+S6pOS6kuWunumqjOWupArmiZPlvIAgW2h0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LXJldGUtdml6L10oaHR0cHM6Ly9zb2xjYXQxMDA3LmdpdGh1Yi5pby9zb2xjYXQtcmV0ZS12aXovKe+8jOeCueWHu+W3puS+p+S7u+aEj+W3peS9nOiusOW/huWFg+e0oO+8iFdNRe+8iei/m+ihjOaWreiogOaIluaSpOWbnu+8jOWunuaXtuinguWvnyBgV01FIOKGkiDOsS1NZW1vcnkg4oaSIM6yLUpvaW4g4oaSIFRlcm1pbmFsYCDoioLngrnkuK3nmoTnvJPlrZggVG9rZW4g5pWw6YeP5Y+Y5YyW77yM5Lul5Y+K5LiO5py057Sg57q/5oCn5YWo5omr55qE5p2h5Lu25q+U6L6D5qyh5pWw5beu6Led44CCCgojIyMgMi4gUHl0aG9uIOWRveS7pOihjOS4juWfuuWHhua1i+ivlQoKYGBgYmFzaApwaXAgaW5zdGFsbCAtZSAuCgojIOi/kOihjOWinumHj+aWreiogOS4juS6i+WunuaSpOWbnua8lOekugpzb2xjYXQtcmV0ZSAtLWRlbW8KCiMg6L+Q6KGMIDEyMCDmnaHlhbHkuqvliY3nvIDop4TliJnnmoQgUmV0ZSB2cyDmnLTntKDlhajmiavor4TkvLDmrKHmlbDln7rlh4blr7nmr5QKc29sY2F0LXJldGUgLS1iZW5jaG1hcmsgMTIwCgojIOWvvOWHuue8luivkeWQjiBSZXRlIOe9kee7nOeahCBNZXJtYWlkIERBRyDmi5PmiZHlm74Kc29sY2F0LXJldGUgLS1ncmFwaAoKIyDov5DooYzljZXlhYPmtYvor5UKcHl0aG9uMyAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtcCAidGVzdF8qLnB5IiAtdgoKIyDpmpDol4/nvbLlkI3lvanom4sKc29sY2F0LXJldGUgLS1lYXN0ZXIKYGBgCgojIyDlp4rlprnpobnnm64KCi0gKipbZXhwZXJ0LXN5c3RlbV0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvZXhwZXJ0LXN5c3RlbSkqKiDigJQgU09MQ0FUIOS6p+eUn+W8j+aOqOeQhuW8leaTjuWGheaguO+8iOato+WQkS/lj43lkJHpk74gKyBNWUNJTiBDRu+8iQotICoqW3NvbGNhdC1rYi1hdWRpdF0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LWtiLWF1ZGl0KSoqIOKAlCDkuqfnlJ/lvI/nn6Xor4blupPpnZnmgIHkuIDoh7TmgKflrqHorqHlmagKLSAqKltzb2xjYXQtc2F0LWxhYl0oaHR0cHM6Ly9naXRodWIuY29tL3NvbGNhdDEwMDcvc29sY2F0LXNhdC1sYWIpKiog4oCUIOW4g+WwlOWPr+a7oei2s+aApyAoRFBMTCkg5LiO57qm5p2f5b2S57qm5a6e6aqM5a6kCi0gKipbc29sY2F0LWV4cGVydC1tY3BdKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L3NvbGNhdC1leHBlcnQtbWNwKSoqIOKAlCDkuJPlrrbns7vnu5/pm7bkvp3otZYgTUNQIFNlcnZlcgotICoqW1NPTENBVCDmjqjnkIblt6XlnYrmgLvpl6jmiLddKGh0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vKSoqIOKAlCDlhajpg6jlhazlvIDkvZzlk4HlnKjnur/mgLvop4gKCiMjIOiuuOWPr+WNj+iurgoKTUlUIMKpIDIwMjYgU09MQ0FUIChgc29sY2F0MTAwN2ApCg==
+# SOLCAT Rete Viz — Rete 网络模式匹配与增量推理编译实验室
+
+[![CI](https://github.com/solcat1007/solcat-rete-viz/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-rete-viz/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **在线交互式 Rete 网络实验室**：[https://solcat1007.github.io/solcat-rete-viz/](https://solcat1007.github.io/solcat-rete-viz/)
+
+零依赖双端（Python 标准库包 `solcat-rete` + 浏览器实时 SVG 记忆网可视化台）实现 **Charles Forgy (1979) 经典 Rete 模式匹配算法**。把多条产生式规则编译为共享 **Alpha 记忆节点（α-Memory）**与共享前缀 **Beta 连接节点（β-Join）**的有向无环网络，支持毫秒级增量事实断言（`assert_fact`）与增量事实撤回（`retract_fact`）。
+
+## 为什么需要 Rete 编译网络
+
+在朴素正向链规则引擎中，每当工作记忆新增或修改一条事实，都需要用全部 $R$ 条规则的所有条件去重扫工作记忆。Rete 算法利用产生式系统的两大结构性质消除冗余计算：
+1. **结构相似性（Structural Similarity）**：不同规则中相同的单属性测试（如 `电源灯 == 亮`）在全网只编译为一个共享 `AlphaMemory`，新事实到达时只比较一次；具有相同条件前缀的多条规则共享同一条 `BetaJoinNode` 链。
+2. **时间冗余性（Temporal Redundancy）**：每一轮只有极少数事实发生变化，中间 `BetaMemory` 持久保存已匹配的部分 Token，撤回事实（`retract_fact`）时直接沿有向边精确剥离关联议程项，无需清空重算。
+
+## 快速开始
+
+### 1. 在线交互实验室
+打开 [https://solcat1007.github.io/solcat-rete-viz/](https://solcat1007.github.io/solcat-rete-viz/)，点击左侧任意工作记忆元素（WME）进行断言或撤回，实时观察 `WME → α-Memory → β-Join → Terminal` 节点中的缓存 Token 数量变化，以及与朴素线性全扫的条件比较次数差距。
+
+### 2. Python 命令行与基准测试
+
+```bash
+pip install -e .
+
+# 运行增量断言与事实撤回演示
+solcat-rete --demo
+
+# 运行 120 条共享前缀规则的 Rete vs 朴素全扫评估次数基准对比
+solcat-rete --benchmark 120
+
+# 导出编译后 Rete 网络的 Mermaid DAG 拓扑图
+solcat-rete --graph
+
+# 运行单元测试
+python3 -m unittest discover -s tests -p "test_*.py" -v
+
+# 隐藏署名彩蛋
+solcat-rete --easter
+```
+
+## 姊妹项目
+
+- **[expert-system](https://github.com/solcat1007/expert-system)** — SOLCAT 产生式推理引擎内核（正向/反向链 + MYCIN CF）
+- **[solcat-kb-audit](https://github.com/solcat1007/solcat-kb-audit)** — 产生式知识库静态一致性审计器
+- **[solcat-sat-lab](https://github.com/solcat1007/solcat-sat-lab)** — 布尔可满足性 (DPLL) 与约束归约实验室
+- **[solcat-expert-mcp](https://github.com/solcat1007/solcat-expert-mcp)** — 专家系统零依赖 MCP Server
+- **[SOLCAT 推理工坊总门户](https://solcat1007.github.io/)** — 全部公开作品在线总览
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

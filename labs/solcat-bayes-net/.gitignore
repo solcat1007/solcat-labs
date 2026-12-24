@@ -1,1 +1,8 @@
-X19weWNhY2hlX18vCioucHlbY29kXQoqLmVnZy1pbmZvLwpkaXN0LwpidWlsZC8KLnB5dGVzdF9jYWNoZS8KLkRTX1N0b3JlClRodW1icy5kYgo=
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+Thumbs.db

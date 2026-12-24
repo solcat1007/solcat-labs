@@ -1,1 +1,2 @@
-IiIiU09MQ0FUIEV4cGVydCBNQ1AgcGFja2FnZS4iIiIKX192ZXJzaW9uX18gPSAiMS4wLjAiCg==
+"""SOLCAT Expert MCP package."""
+__version__ = "1.0.0"

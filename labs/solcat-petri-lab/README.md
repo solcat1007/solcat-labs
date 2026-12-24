@@ -1,1 +1,44 @@
-IyBTT0xDQVQgUGV0cmkgTGFiIMK3IFBldHJpIOe9keW5tuWPkeW7uuaooeS4juatu+mUgeWPr+i+vuaAp+mqjOivgeWPsAoKWyFbQ0ldKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L3NvbGNhdC1wZXRyaS1sYWIvYWN0aW9ucy93b3JrZmxvd3MvY2kueW1sL2JhZGdlLnN2ZyldKGh0dHBzOi8vZ2l0aHViLmNvbS9zb2xjYXQxMDA3L3NvbGNhdC1wZXRyaS1sYWIvYWN0aW9ucy93b3JrZmxvd3MvY2kueW1sKQohW1plcm8gRGVwZW5kZW5jaWVzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2RlcGVuZGVuY2llcy16ZXJvLXN1Y2Nlc3MpCiFbUHl0aG9uXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL3B5dGhvbi0zLjEwJTJCLTM3NzZBQikKIVtMaWNlbnNlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2xpY2Vuc2UtTUlULWdyZWVuKQoKPiAqKuWcqOe6v+S6pOS6kumqjOivgeWPsCoq77yaW2h0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LXBldHJpLWxhYi9dKGh0dHBzOi8vc29sY2F0MTAwNy5naXRodWIuaW8vc29sY2F0LXBldHJpLWxhYi8pCgrpm7bnrKzkuInmlrnkvp3otZbnmoQgKirlupPmiYAv5Y+Y6L+BIFBldHJpIOe9ke+8iFBsYWNlL1RyYW5zaXRpb24gTmV077yJKiog5bm25Y+R5qih5ouf5LiO5b2i5byP5YyW5Y+v6L6+54q25oCB56m66Ze06aqM6K+B5byV5pOO77yM5pSv5oyB5bim5p2D5byn44CB6Zu25rWL6K+V5oqR5Yi25byn77yISW5oaWJpdG9yIEFyY3PvvInjgIFCRlMg5Y+v6L6+5Zu+5pCc57Si44CB5pyA55+t5q276ZSB5Y+N5L6L55Sf5oiQ5LiO57q/5oCn5bqT5omA5LiN5Y+Y6YeP77yIUC1JbnZhcmlhbnTvvInmoKHpqozjgIIKCiMjIOaguOW/g+iDveWKmwoKMS4gKirkuozliIbmi5PmiZHkuqTkupLmqKHmi5/kuI7mipHliLblvKfor63kuYkqKgogICAtIOeyvuehruWunueOsOWJjee9rua2iOi0uSAkV14tKHAsIHQpJOOAgeWQjue9ruS6p+WHuiAkV14rKHQsIHApJCDkuI7mipHliLblvKfpm7bku6TniYzpl6jmjqcgJE0ocCkgPSAwJOOAggogICAtIOWcqOe6v+W3peS9nOWPsOWPr+ebtOaOpeeCueWHu+S7u+aEj+S9v+iDveWPmOi/geafsea/gOWPkeS7pOeJjOa1gei9rO+8jOWunuaXtuingua1i+WQhOW6k+aJgOS7pOeJjOa8lOWMluOAggoyLiAqKkJGUyDlj6/ovr7moIfor4blm77vvIhSZWFjaGFiaWxpdHkgR3JhcGjvvInkuI7mnIDnn63mrbvplIHlj43kvosqKgogICAtIOept+S4vuWPr+i+vueKtuaAgeepuumXtCAkUkcoTiwgTV8wKSTvvIzoh6rliqjor4bliKvlhajpg6jml6Dkvb/og73lj5jov4HnmoTmrbvplIHnu4jmgIHvvIhEZWFkbG9jayBNYXJraW5nc++8ie+8jOeUn+aIkOW5tuaUr+aMgSoq5LiA6ZSu6YeN5pS+Kirku47liJ3lp4vmoIfor4YgJE1fMCQg5Yiw5q276ZSB55qE5pyA55+t6Kem5Y+R6Lev5b6EICRcc2lnbWEgPSB0XzEgXHRvIHRfMiBcdG8gXGRvdHMgXHRvIHRfayTjgIIKMy4gKirmnInnlYzmgKfjgIHlh4bmtLvmgKfkuI7nur/mgKcgUC3kuI3lj5jph4/lrqHorqEqKgogICAtIOiuoeeul+WFqOWxgCAkayQt5pyJ55WM57O75pWw5LiOIDEt5a6J5YWo572R77yIU2FmZSBOZXTvvInlsZ7mgKfjgIHor4bliKvku47mnKrlj6/mv4Dlj5HnmoTmrbvlj5jov4HvvIhEZWFkIFRyYW5zaXRpb25z77yJ77yM5bm25Zyo5YWo6YOo5Y+v6L6+54q25oCB5LiK5qCh6aqM5a6I5oGS5b6LICR3XlQgTSA9IHdeVCBNXzAk44CCCjQuICoq5YaF572u57uP5YW45bm25Y+R5qih5Z6L5a+55q+UKioKICAgLSBgZGluaW5nX3BoaWxvc29waGVyc19kZWFkbG9ja2DvvJozIOWTsuWtpuWutuWvueensOWPluWPiee9ke+8iOiHquWKqOajgOWHuiAzIOatpeW/hei+vuW+queOr+etieW+heatu+mUgeWPjeS+i++8iQogICAtIGBkaW5pbmdfcGhpbG9zb3BoZXJzX2ZpeGVkYO+8mui1hOa6kOWIhue6p+mdnuWvueensOegtOeOr+e9ke+8iOWFqOeKtuaAgeepuumXtOmqjOivgSAqKjAg5q276ZSBKiog5LiU5YWo6YOo5Y+Y6L+BICRMXzEkIOWtmOa0u++8iQogICAtIGBib3VuZGVkX3Byb2R1Y2VyX2NvbnN1bWVyYO+8muWuuemHjyAkSz0zJCDmnInnlYznvJPlhrLljLrkupLmlqXlkIzmraXnvZHvvIjpqozor4HkupLmlqXplIHkuI3lj5jph4/kuI7mp73kvY3lrrnph4/lrojmgZLvvIkKCiMjIOW/q+mAn+S4iuaJiwoKYGBgYmFzaAojIOWIl+WHuuWGhee9ruW5tuWPkSBQZXRyaSDnvZHmqKHlnosKcHl0aG9uIHBldHJpX2VuZ2luZS5weSAtLWxpc3QKCiMg6aqM6K+B5a+556ew5ZOy5a2m5a625bCx6aSQ5qih5Z6L5bm25omT5Y2w5pyA55+t5q276ZSB5Y+N5L6L5bqP5YiXCnB5dGhvbiBwZXRyaV9lbmdpbmUucHkgLS1tb2RlbCBkaW5pbmdfcGhpbG9zb3BoZXJzX2RlYWRsb2NrCgojIOmqjOivgei1hOa6kOWIhue6p+S/ruWkjeaooeWei++8iOmbtuatu+mUge+8iQpweXRob24gcGV0cmlfZW5naW5lLnB5IC0tbW9kZWwgZGluaW5nX3BoaWxvc29waGVyc19maXhlZCAtLWpzb24KCiMg6L+Q6KGM5Y2V5YWD5rWL6K+V5aWX5Lu2CnB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtcCAidGVzdF8qLnB5IiAtdgpgYGAKCiMjIOiuuOWPr+WNj+iurgoKTUlUIMKpIDIwMjYgU09MQ0FUIChgc29sY2F0MTAwN2ApCg==
+# SOLCAT Petri Lab · Petri 网并发建模与死锁可达性验证台
+
+[![CI](https://github.com/solcat1007/solcat-petri-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-petri-lab/actions/workflows/ci.yml)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **在线交互验证台**：[https://solcat1007.github.io/solcat-petri-lab/](https://solcat1007.github.io/solcat-petri-lab/)
+
+零第三方依赖的 **库所/变迁 Petri 网（Place/Transition Net）** 并发模拟与形式化可达状态空间验证引擎，支持带权弧、零测试抑制弧（Inhibitor Arcs）、BFS 可达图搜索、最短死锁反例生成与线性库所不变量（P-Invariant）校验。
+
+## 核心能力
+
+1. **二分拓扑交互模拟与抑制弧语义**
+   - 精确实现前置消费 $W^-(p, t)$、后置产出 $W^+(t, p)$ 与抑制弧零令牌门控 $M(p) = 0$。
+   - 在线工作台可直接点击任意使能变迁柱激发令牌流转，实时观测各库所令牌演化。
+2. **BFS 可达标识图（Reachability Graph）与最短死锁反例**
+   - 穷举可达状态空间 $RG(N, M_0)$，自动识别全部无使能变迁的死锁终态（Deadlock Markings），生成并支持**一键重放**从初始标识 $M_0$ 到死锁的最短触发路径 $\sigma = t_1 \to t_2 \to \dots \to t_k$。
+3. **有界性、准活性与线性 P-不变量审计**
+   - 计算全局 $k$-有界系数与 1-安全网（Safe Net）属性、识别从未可激发的死变迁（Dead Transitions），并在全部可达状态上校验守恒律 $w^T M = w^T M_0$。
+4. **内置经典并发模型对比**
+   - `dining_philosophers_deadlock`：3 哲学家对称取叉网（自动检出 3 步必达循环等待死锁反例）
+   - `dining_philosophers_fixed`：资源分级非对称破环网（全状态空间验证 **0 死锁** 且全部变迁 $L_1$ 存活）
+   - `bounded_producer_consumer`：容量 $K=3$ 有界缓冲区互斥同步网（验证互斥锁不变量与槽位容量守恒）
+
+## 快速上手
+
+```bash
+# 列出内置并发 Petri 网模型
+python petri_engine.py --list
+
+# 验证对称哲学家就餐模型并打印最短死锁反例序列
+python petri_engine.py --model dining_philosophers_deadlock
+
+# 验证资源分级修复模型（零死锁）
+python petri_engine.py --model dining_philosophers_fixed --json
+
+# 运行单元测试套件
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

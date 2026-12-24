@@ -1,1 +1,57 @@
-ewogICJuYW1lIjogIue8uumZt+WOi+WKm+a1i+ivleW6k++8iOWQq+eOr+i3ry/nn5vnm77liY3mj5Av6LaK55WMQ0Yv6YGu6JS95Yay56qB77yJIiwKICAidmVyc2lvbiI6ICIxLjAiLAogICJydWxlcyI6IFsKICAgIHsKICAgICAgImlkIjogIkNZQy0wMSIsCiAgICAgICJuYW1lIjogIuW+queOr+inhOWImeeUsiIsCiAgICAgICJjb25kaXRpb25zIjogW3sgImtleSI6ICLnirbmgIHnlLIiLCAib3AiOiAiPT0iLCAidmFsdWUiOiAi5byC5bi4IiB9XSwKICAgICAgImFjdGlvbnMiOiBbeyAia2V5IjogIueKtuaAgeS5mSIsICJ2YWx1ZSI6ICLlvILluLgiLCAiY2YiOiAxLjAgfV0sCiAgICAgICJjZiI6IDAuODUsCiAgICAgICJwcmlvcml0eSI6IDUKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJDWUMtMDIiLAogICAgICAibmFtZSI6ICLlvqrnjq/op4TliJnkuZkiLAogICAgICAiY29uZGl0aW9ucyI6IFt7ICJrZXkiOiAi54q25oCB5LmZIiwgIm9wIjogIj09IiwgInZhbHVlIjogIuW8guW4uCIgfV0sCiAgICAgICJhY3Rpb25zIjogW3sgImtleSI6ICLnirbmgIHnlLIiLCAidmFsdWUiOiAi5byC5bi4IiwgImNmIjogMS4wIH1dLAogICAgICAiY2YiOiAwLjgwLAogICAgICAicHJpb3JpdHkiOiA1CiAgICB9LAogICAgewogICAgICAiaWQiOiAiREVBRC0wMSIsCiAgICAgICJuYW1lIjogIua4qeW6puWMuumXtOS6kuaWpeatu+inhOWImSIsCiAgICAgICJjb25kaXRpb25zIjogWwogICAgICAgIHsgImtleSI6ICJDUFXmuKnluqYiLCAib3AiOiAiPiIsICJ2YWx1ZSI6IDkyIH0sCiAgICAgICAgeyAia2V5IjogIkNQVea4qeW6piIsICJvcCI6ICI8IiwgInZhbHVlIjogNjAgfQogICAgICBdLAogICAgICAiYWN0aW9ucyI6IFt7ICJrZXkiOiAi6K+K5patIiwgInZhbHVlIjogIueDreWkseaOpyIsICJjZiI6IDEuMCB9XSwKICAgICAgImNmIjogMC45MCwKICAgICAgInByaW9yaXR5IjogOAogICAgfSwKICAgIHsKICAgICAgImlkIjogIkJPVU5ELTAxIiwKICAgICAgIm5hbWUiOiAi572u5L+h5bqm6LaK55WM6KeE5YiZIiwKICAgICAgImNvbmRpdGlvbnMiOiBbeyAia2V5IjogIumjjuaJh+WZqumfsyIsICJvcCI6ICI9PSIsICJ2YWx1ZSI6ICLlpKciIH1dLAogICAgICAiYWN0aW9ucyI6IFt7ICJrZXkiOiAi5a2k56uL5Lit6Ze06YePIiwgInZhbHVlIjogIui9tOaJv+ejqOaNnyIsICJjZiI6IDEuMCB9XSwKICAgICAgImNmIjogMS4zNSwKICAgICAgInByaW9yaXR5IjogNAogICAgfSwKICAgIHsKICAgICAgImlkIjogIlNIQUQtMDEiLAogICAgICAibmFtZSI6ICLlkIzliY3mj5DlhrLnqoHnlLIiLAogICAgICAiY29uZGl0aW9ucyI6IFt7ICJrZXkiOiAi6JOd5bGP5Luj56CBIiwgIm9wIjogIj09IiwgInZhbHVlIjogIjB4N0IiIH1dLAogICAgICAiYWN0aW9ucyI6IFt7ICJrZXkiOiAi6K+K5patIiwgInZhbHVlIjogIuejgeebmOaOp+WItuWZqOaooeW8j+S4jeWMuemFjSIsICJjZiI6IDEuMCB9XSwKICAgICAgImNmIjogMC44OCwKICAgICAgInByaW9yaXR5IjogNgogICAgfSwKICAgIHsKICAgICAgImlkIjogIlNIQUQtMDIiLAogICAgICAibmFtZSI6ICLlkIzliY3mj5DlhrLnqoHkuZkiLAogICAgICAiY29uZGl0aW9ucyI6IFt7ICJrZXkiOiAi6JOd5bGP5Luj56CBIiwgIm9wIjogIj09IiwgInZhbHVlIjogIjB4N0IiIH1dLAogICAgICAiYWN0aW9ucyI6IFt7ICJrZXkiOiAi6K+K5patIiwgInZhbHVlIjogIuWGheWtmOadoemHkeaJi+aMh+awp+WMliIsICJjZiI6IDEuMCB9XSwKICAgICAgImNmIjogMC44MiwKICAgICAgInByaW9yaXR5IjogNgogICAgfQogIF0KfQo=
+{
+  "name": "缺陷压力测试库（含环路/矛盾前提/越界CF/遮蔽冲突）",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "CYC-01",
+      "name": "循环规则甲",
+      "conditions": [{ "key": "状态甲", "op": "==", "value": "异常" }],
+      "actions": [{ "key": "状态乙", "value": "异常", "cf": 1.0 }],
+      "cf": 0.85,
+      "priority": 5
+    },
+    {
+      "id": "CYC-02",
+      "name": "循环规则乙",
+      "conditions": [{ "key": "状态乙", "op": "==", "value": "异常" }],
+      "actions": [{ "key": "状态甲", "value": "异常", "cf": 1.0 }],
+      "cf": 0.80,
+      "priority": 5
+    },
+    {
+      "id": "DEAD-01",
+      "name": "温度区间互斥死规则",
+      "conditions": [
+        { "key": "CPU温度", "op": ">", "value": 92 },
+        { "key": "CPU温度", "op": "<", "value": 60 }
+      ],
+      "actions": [{ "key": "诊断", "value": "热失控", "cf": 1.0 }],
+      "cf": 0.90,
+      "priority": 8
+    },
+    {
+      "id": "BOUND-01",
+      "name": "置信度越界规则",
+      "conditions": [{ "key": "风扇噪音", "op": "==", "value": "大" }],
+      "actions": [{ "key": "孤立中间量", "value": "轴承磨损", "cf": 1.0 }],
+      "cf": 1.35,
+      "priority": 4
+    },
+    {
+      "id": "SHAD-01",
+      "name": "同前提冲突甲",
+      "conditions": [{ "key": "蓝屏代码", "op": "==", "value": "0x7B" }],
+      "actions": [{ "key": "诊断", "value": "磁盘控制器模式不匹配", "cf": 1.0 }],
+      "cf": 0.88,
+      "priority": 6
+    },
+    {
+      "id": "SHAD-02",
+      "name": "同前提冲突乙",
+      "conditions": [{ "key": "蓝屏代码", "op": "==", "value": "0x7B" }],
+      "actions": [{ "key": "诊断", "value": "内存条金手指氧化", "cf": 1.0 }],
+      "cf": 0.82,
+      "priority": 6
+    }
+  ]
+}

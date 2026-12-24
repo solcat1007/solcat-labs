@@ -1,1 +1,9 @@
-IyBQUk9KRUNUIEROQSDigJQgc29sY2F0LWJheWVzLW5ldAoKLSAqKuWumuS9jSoq77yaU09MQ0FUIOaOqOeQhuWGheaguOWutuaXj+eahOamgueOh+S4juWboOaenOWPjOeUn+WtkO+8iOS4juehruWumuaApy9NWUNJTiDop4TliJnlvJXmk44gYGV4cGVydC1zeXN0ZW1gIOS6kuihpe+8ieOAggotICoq6Zu25aSW6YOo5L6d6LWW6ZOB5b6LKirvvJpQeXRob24g56uv77yIYGJheWVzX2VuZ2luZS5weWDvvInkuI7mtY/op4jlmajnq6/vvIhgaW5kZXguaHRtbGDvvInlnYfku4Xkvb/nlKjmoIflh4blupPkuI7ljp/nlJ8gV2ViIEFQSe+8jOemgeatouW8leWFpSBgcGdtcHlg44CBYG5ldHdvcmt4YOOAgWBudW1weWAg5oiW5YmN56uv5omT5YyF5Zmo44CCCi0gKirmoLjlv4Pnrpfms5Xkv53or4EqKu+8mgogIDEuIOWPmOmHj+a2iOWFg+azle+8iFZhcmlhYmxlIEVsaW1pbmF0aW9u77yMTWluLURlZ3JlZSDmtojlhYPluo/vvInlv4XpobvkuI7lhajogZTlkIjliIbluIPmmrTlipvmnprkuL7lnKggYDFlLTdgIOeyvuW6puWGheS4peagvOS4gOiHtOOAggogIDIuIFBlYXJsIGBkbyhYPXgpYCDlm77miYvmnK/lv4XpobvnnJ/lrp7liIfmlq3nm67moIfoioLngrnnmoTmiYDmnInlhaXovrnvvIzkuI3lj6/pgIDljJbkuLrmma7pgJrop4LmtYvmnaHku7bljJbjgIIKICAzLiBCYXllcy1CYWxsIEQt5YiG56a75o6i6ZKI5b+F6aG75q2j56Gu5aSE55CG6ZO+77yIQ2hhaW7vvInjgIHliIblj4nvvIhGb3Jr77yJ5LiO5a+55pKe5r+A5rS777yIQ29sbGlkZXIgLyBFeHBsYWluaW5nLUF3YXnvvInjgIIKLSAqKuW9qeibi+WNj+iurioq77ya5L+d55WZIENMSSBgLS1lYXN0ZXJgIOS4jue9kemhteerryBgc29sY2F0YCAvIEtvbmFtaSDnvbLlkI3ljaHjgIIK
+# PROJECT DNA — solcat-bayes-net
+
+- **定位**：SOLCAT 推理内核家族的概率与因果双生子（与确定性/MYCIN 规则引擎 `expert-system` 互补）。
+- **零外部依赖铁律**：Python 端（`bayes_engine.py`）与浏览器端（`index.html`）均仅使用标准库与原生 Web API，禁止引入 `pgmpy`、`networkx`、`numpy` 或前端打包器。
+- **核心算法保证**：
+  1. 变量消元法（Variable Elimination，Min-Degree 消元序）必须与全联合分布暴力枚举在 `1e-7` 精度内严格一致。
+  2. Pearl `do(X=x)` 图手术必须真实切断目标节点的所有入边，不可退化为普通观测条件化。
+  3. Bayes-Ball D-分离探针必须正确处理链（Chain）、分叉（Fork）与对撞激活（Collider / Explaining-Away）。
+- **彩蛋协议**：保留 CLI `--easter` 与网页端 `solcat` / Konami 署名卡。

@@ -1,1 +1,41 @@
-IyBTT0xDQVQgQXV0b21hdGEgU3R1ZGlvIMK3IOato+WImee8luivkeWZqOS4jiBIb3Bjcm9mdCDmnIDnroDoh6rliqjmnLrlt6XkvZzlj7AKClshW0NJXShodHRwczovL2dpdGh1Yi5jb20vc29sY2F0MTAwNy9zb2xjYXQtYXV0b21hdGEtc3R1ZGlvL2FjdGlvbnMvd29ya2Zsb3dzL2NpLnltbC9iYWRnZS5zdmcpXShodHRwczovL2dpdGh1Yi5jb20vc29sY2F0MTAwNy9zb2xjYXQtYXV0b21hdGEtc3R1ZGlvL2FjdGlvbnMvd29ya2Zsb3dzL2NpLnltbCkKIVtaZXJvIERlcGVuZGVuY2llc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9kZXBlbmRlbmNpZXMtemVyby1zdWNjZXNzKQohW1B5dGhvbl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9weXRob24tMy4xMCUyQi0zNzc2QUIpCiFbTGljZW5zZV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9saWNlbnNlLU1JVC1ncmVlbikKCj4gKirlnKjnur/kuqTkupLlt6XkvZzlj7AqKu+8mltodHRwczovL3NvbGNhdDEwMDcuZ2l0aHViLmlvL3NvbGNhdC1hdXRvbWF0YS1zdHVkaW8vXShodHRwczovL3NvbGNhdDEwMDcuZ2l0aHViLmlvL3NvbGNhdC1hdXRvbWF0YS1zdHVkaW8vKQoK6Zu256ys5LiJ5pa55L6d6LWW55qEKirmraPliJnooajovr7lvI/liY3nq6/nvJbor5HlmagqKuS4jioq5q2j5YiZ6K+t6KiA5b2i5byP5YyW562J5Lu36K+B5piO5byV5pOOKirjgILlrozmlbTmiYvlhpnlrp7njrDku47pgJLlvZLkuIvpmY0gQVNUIOino+aekOOAgVRob21wc29uICRcdmFyZXBzaWxvbiQtTkZBIOaehOmAoOOAgeW5gumbhu+8iOWtkOmbhu+8iURGQSDnoa7lrprljJbjgIFIb3Bjcm9mdCDliIbljLrnu4bljJbmnIDnroAgREZBIOWIsOS5mOenr+iHquWKqOacuuWvueensOW3ruacgOefreWPjeS+i+aQnOe0ouOAggoKIyMg5qC45b+D6IO95YqbCgoxLiAqKuS4iemYtuauteivjeazleiHquWKqOacuue8luivkea1geawtOe6vyoqCiAgIC0g5pSv5oyB5YiG57uEIGAoKWDjgIHkuqTmm78gYHxg44CB6L+e5o6l44CB6YeP6K+NIGAqYCAvIGArYCAvIGA/YOOAgei9rOS5ieespiBgXHhgIOS4juWtl+espuWMuumXtCBgW2Etel1g44CCCiAgIC0g6YCQ5q2l57uf6K6h5bm25a+55q+UICoqVGhvbXBzb24gJFx2YXJlcHNpbG9uJC1ORkEg4oaSIOWtkOmbhuaehOmAoCBERkEg4oaSIEhvcGNyb2Z0IOacgOeugCBERkEqKiDnmoTnirbmgIHljovnvKnov4fnqIvvvIjkvovlpoLpvpnkuabnu4/lhbggYChhfGIpKmFiYmAg5LuOIDIyIOeKtuaAgSBORkEg57K+56Gu5pyA5bCP5YyW5Li6IDQg54q25oCB6KeE6IyDIERGQe+8ieOAggoyLiAqKuW9ouW8j+WMluato+WImeetieS7t+aAp+ivgeaYjuS4juacgOefreWPjeS+i+eUn+aIkCoqCiAgIC0g5p6E6YCg5a6M5aSH5LmY56ev6Ieq5Yqo5py6ICRNX0EgXHRpbWVzIE1fQiQg5bm25Zyo5a+556ew5beu54q25oCB6ZuGICQocV9BIFxpbiBGX0EpIFxvcGx1cyAocV9CIFxpbiBGX0IpJCDkuIrov5DooYzlub/luqbkvJjlhYjmkJzntKLjgIIKICAgLSDoi6XkuKTmraPliJnooajovr7lvI/lnKjml6DpmZDlrZfnrKbkuLLpm4blkIjkuIrnrYnku7fvvIjlpoIgS2xlZW5lIOaBkuetieW8jyBgKGF8YikqYCDkuI4gYChhKmIqKSpg77yJ77yM57uZ5Ye657K+56Gu5pWw5a2m6K+B5piO77yb6Iul5LiN562J5Lu377yI5aaCIGBhKGJ8YykqYCDkuI4gYGFiKnxhYypg77yJ77yM6Ieq5Yqo55Sf5oiQKirmnIDnn63ljLrliIblj43kvovlrZfnrKbkuLIqKu+8iOWmgiBgJ2FiYydg77yJ44CCCjMuICoq5rWP6KeI5Zmo56uv5a6e5pe2IFNWRyDoh6rliqjmnLrlm77kuI7nirbmgIHotbDmraXov73ouKoqKgogICAtIOWunuaXtua4suafk+acgOeugCBERkEg5Y+M5ZyI5o6l5Y+X5oCB44CB6Ieq546v5byn5LiO54q25oCB6L2s56e76KGoICRcZGVsdGEocSwgXHNpZ21hKSTvvIzpmo/ovpPlhaXkuLLpgJDlrZfnrKbpq5jkuq7nirbmgIHovaznp7vovajov7njgIIKCiMjIOW/q+mAn+S4iuaJiwoKYGBgYmFzaAojIOe8luivkeato+WImeihqOi+vuW8j+W5tuWcqOacgOeugCBERkEg5LiK6L+96Liq5a2X56ym5Liy5Yy56YWNCnB5dGhvbiBhdXRvbWF0YV9lbmdpbmUucHkgLS1jb21waWxlICIoYXxiKSphYmIiIC0tdGVzdCAiYWJhYmFiYiIKCiMg6K+B5piOIEtsZWVuZSDku6PmlbDmgZLnrYnlvI/lnKjml6DpmZDkuLLpm4bkuIrnrYnku7cKcHl0aG9uIGF1dG9tYXRhX2VuZ2luZS5weSAtLWVxdWl2ICIoYXxiKSoiICIoYSpiKikqIgoKIyDmo4DmtYvkuKTkuKrov5HkvLzmraPliJnnmoTlt67lvILlubbnlJ/miJDmnIDnn63lj43kvovkuLIKcHl0aG9uIGF1dG9tYXRhX2VuZ2luZS5weSAtLWVxdWl2ICJhKGJ8YykqIiAiYWIqfGFjKiIKCiMg6L+Q6KGM5Y2V5YWD5rWL6K+V5aWX5Lu277yI5ZCr5LiOIFB5dGhvbiDmoIflh4bmraPliJnlvJXmk47nmoTkuqTlj4nlr7nmi43vvIkKcHl0aG9uIC1tIHVuaXR0ZXN0IGRpc2NvdmVyIC1zIHRlc3RzIC1wICJ0ZXN0XyoucHkiIC12CmBgYAoKIyMg6K645Y+v5Y2P6K6uCgpNSVQgwqkgMjAyNiBTT0xDQVQgKGBzb2xjYXQxMDA3YCkK
+# SOLCAT Automata Studio · 正则编译器与 Hopcroft 最简自动机工作台
+
+[![CI](https://github.com/solcat1007/solcat-automata-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/solcat-automata-studio/actions/workflows/ci.yml)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+> **在线交互工作台**：[https://solcat1007.github.io/solcat-automata-studio/](https://solcat1007.github.io/solcat-automata-studio/)
+
+零第三方依赖的**正则表达式前端编译器**与**正则语言形式化等价证明引擎**。完整手写实现从递归下降 AST 解析、Thompson $\varepsilon$-NFA 构造、幂集（子集）DFA 确定化、Hopcroft 分区细化最简 DFA 到乘积自动机对称差最短反例搜索。
+
+## 核心能力
+
+1. **三阶段词法自动机编译流水线**
+   - 支持分组 `()`、交替 `|`、连接、量词 `*` / `+` / `?`、转义符 `\x` 与字符区间 `[a-z]`。
+   - 逐步统计并对比 **Thompson $\varepsilon$-NFA → 子集构造 DFA → Hopcroft 最简 DFA** 的状态压缩过程（例如龙书经典 `(a|b)*abb` 从 22 状态 NFA 精确最小化为 4 状态规范 DFA）。
+2. **形式化正则等价性证明与最短反例生成**
+   - 构造完备乘积自动机 $M_A \times M_B$ 并在对称差状态集 $(q_A \in F_A) \oplus (q_B \in F_B)$ 上运行广度优先搜索。
+   - 若两正则表达式在无限字符串集合上等价（如 Kleene 恒等式 `(a|b)*` 与 `(a*b*)*`），给出精确数学证明；若不等价（如 `a(b|c)*` 与 `ab*|ac*`），自动生成**最短区分反例字符串**（如 `'abc'`）。
+3. **浏览器端实时 SVG 自动机图与状态走步追踪**
+   - 实时渲染最简 DFA 双圈接受态、自环弧与状态转移表 $\delta(q, \sigma)$，随输入串逐字符高亮状态转移轨迹。
+
+## 快速上手
+
+```bash
+# 编译正则表达式并在最简 DFA 上追踪字符串匹配
+python automata_engine.py --compile "(a|b)*abb" --test "abababb"
+
+# 证明 Kleene 代数恒等式在无限串集上等价
+python automata_engine.py --equiv "(a|b)*" "(a*b*)*"
+
+# 检测两个近似正则的差异并生成最短反例串
+python automata_engine.py --equiv "a(b|c)*" "ab*|ac*"
+
+# 运行单元测试套件（含与 Python 标准正则引擎的交叉对拍）
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+## 许可协议
+
+MIT © 2026 SOLCAT (`solcat1007`)

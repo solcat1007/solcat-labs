@@ -1,1 +1,48 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIic29sY2F0LXJldGUtdml6IOWNleWFg+a1i+ivlSIiIgppbXBvcnQgdW5pdHRlc3QKZnJvbSByZXRlX2VuZ2luZSBpbXBvcnQgUGF0dGVybiwgUHJvZHVjdGlvblJ1bGUsIFJldGVOZXR3b3JrLCBXTUUsIGJ1aWxkX2RlbW9fbmV0d29yaywgcnVuX2JlbmNobWFyawoKCmNsYXNzIFRlc3RSZXRlTmV0d29yayh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9hbHBoYV9hbmRfYmV0YV9wcmVmaXhfc2hhcmluZyhzZWxmKToKICAgICAgICBuZXQgPSBidWlsZF9kZW1vX25ldHdvcmsoKQogICAgICAgIHN0ID0gbmV0LnN0YXRzKCkKICAgICAgICAjIDQgcnVsZXMgaGF2ZSA0ICsgNCArIDMgKyAyID0gMTMgcmF3IHBhdHRlcm5zLCBidXQgc2hhcmUg55S15rqQ54GvPT3kuq4sIOmjjuaJhz096L2sLCDnlLvpnaI9PeaXoOS/oeWPtyEKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHN0WyJyYXdfcGF0dGVybnMiXSwgMTMpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzdFsic2hhcmVkX2FscGhhX25vZGVzIl0sIDgpCiAgICAgICAgIyBQcmVmaXggKOeUtea6kOeBrz095LquIEFORCDpo47miYc9Pei9rCBBTkQg55S76Z2iPT3ml6Dkv6Hlj7cpIGlzIHNoYXJlZCBhY3Jvc3MgSFctMDEgJiBIVy0wMiEKICAgICAgICBzZWxmLmFzc2VydExlc3Moc3RbInNoYXJlZF9qb2luX25vZGVzIl0sIHN0WyJyYXdfcGF0dGVybnMiXSkKCiAgICBkZWYgdGVzdF9pbmNyZW1lbnRhbF9hc3NlcnRfYW5kX3JldHJhY3Qoc2VsZik6CiAgICAgICAgbmV0ID0gYnVpbGRfZGVtb19uZXR3b3JrKCkKICAgICAgICBmMSA9IFdNRSgi55S15rqQ54GvIiwgIuS6riIpCiAgICAgICAgZjIgPSBXTUUoIumjjuaJhyIsICLovawiKQogICAgICAgIGYzID0gV01FKCLnlLvpnaIiLCAi5peg5L+h5Y+3IikKICAgICAgICBmNCA9IFdNRSgi6JyC6bijIiwgIjHplb8y55+tIikKCiAgICAgICAgZm9yIGYgaW4gKGYxLCBmMiwgZjMpOgogICAgICAgICAgICBuZXQuYXNzZXJ0X2ZhY3QoZikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGxlbihuZXQuYWdlbmRhKSwgMCkKCiAgICAgICAgbmV0LmFzc2VydF9mYWN0KGY0KQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobGVuKG5ldC5hZ2VuZGEpLCAxKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobmV0LmFnZW5kYVswXS5ydWxlLmlkLCAiSFctMDEiKQoKICAgICAgICAjIFJldHJhY3RpbmcgZjIgbXVzdCBpbW1lZGlhdGVseSByZXRyYWN0IEhXLTAxIGZyb20gYWdlbmRhIHdpdGhvdXQgcmVzZXR0aW5nIG5ldHdvcmsKICAgICAgICBuZXQucmV0cmFjdF9mYWN0KGYyKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobGVuKG5ldC5hZ2VuZGEpLCAwKQoKICAgICAgICAjIFJlLWFzc2VydGluZyBmMiByZXN0b3JlcyBIVy0wMSBhY3RpdmF0aW9uIGZyb20gcHJlc2VydmVkIGFscGhhL2JldGEgbWVtb3JpZXMKICAgICAgICBuZXQuYXNzZXJ0X2ZhY3QoZjIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4obmV0LmFnZW5kYSksIDEpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChuZXQuYWdlbmRhWzBdLnJ1bGUuaWQsICJIVy0wMSIpCgogICAgZGVmIHRlc3RfYmVuY2htYXJrX291dHBlcmZvcm1zX25haXZlX3NjYW4oc2VsZik6CiAgICAgICAgcmVzID0gcnVuX2JlbmNobWFyaygxMDApCiAgICAgICAgc2VsZi5hc3NlcnRHcmVhdGVyKHJlc1siZXZhbHVhdGlvbl9yZWR1Y3Rpb25fcmF0aW8iXSwgNS4wKQogICAgICAgIHNlbGYuYXNzZXJ0R3JlYXRlcihyZXNbIm1hdGNoZWRfYWN0aXZhdGlvbnMiXSwgMCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbih2ZXJib3NpdHk9MikK
+# -*- coding: utf-8 -*-
+"""solcat-rete-viz 单元测试"""
+import unittest
+from rete_engine import Pattern, ProductionRule, ReteNetwork, WME, build_demo_network, run_benchmark
+
+
+class TestReteNetwork(unittest.TestCase):
+    def test_alpha_and_beta_prefix_sharing(self):
+        net = build_demo_network()
+        st = net.stats()
+        # 4 rules have 4 + 4 + 3 + 2 = 13 raw patterns, but share 电源灯==亮, 风扇==转, 画面==无信号!
+        self.assertEqual(st["raw_patterns"], 13)
+        self.assertEqual(st["shared_alpha_nodes"], 8)
+        # Prefix (电源灯==亮 AND 风扇==转 AND 画面==无信号) is shared across HW-01 & HW-02!
+        self.assertLess(st["shared_join_nodes"], st["raw_patterns"])
+
+    def test_incremental_assert_and_retract(self):
+        net = build_demo_network()
+        f1 = WME("电源灯", "亮")
+        f2 = WME("风扇", "转")
+        f3 = WME("画面", "无信号")
+        f4 = WME("蜂鸣", "1长2短")
+
+        for f in (f1, f2, f3):
+            net.assert_fact(f)
+        self.assertEqual(len(net.agenda), 0)
+
+        net.assert_fact(f4)
+        self.assertEqual(len(net.agenda), 1)
+        self.assertEqual(net.agenda[0].rule.id, "HW-01")
+
+        # Retracting f2 must immediately retract HW-01 from agenda without resetting network
+        net.retract_fact(f2)
+        self.assertEqual(len(net.agenda), 0)
+
+        # Re-asserting f2 restores HW-01 activation from preserved alpha/beta memories
+        net.assert_fact(f2)
+        self.assertEqual(len(net.agenda), 1)
+        self.assertEqual(net.agenda[0].rule.id, "HW-01")
+
+    def test_benchmark_outperforms_naive_scan(self):
+        res = run_benchmark(100)
+        self.assertGreater(res["evaluation_reduction_ratio"], 5.0)
+        self.assertGreater(res["matched_activations"], 0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
