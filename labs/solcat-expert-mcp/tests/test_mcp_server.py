@@ -73,6 +73,18 @@ class TestSolcatExpertMCP(unittest.TestCase):
         self.assertFalse(bad_rep["passed"])
         self.assertGreaterEqual(bad_rep["error_count"], 1)
 
+    def test_matrix_kb_dir_discovery(self):
+        import os, tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            exp_dir = Path(tmp) / "experts" / "drone"
+            exp_dir.mkdir(parents=True)
+            sample = Path(__file__).resolve().parent.parent / "solcat_mcp" / "kbs" / "devops_triage.json"
+            (exp_dir / "kb.json").write_text(sample.read_text(encoding="utf-8"), encoding="utf-8")
+            res = call_tool("list_knowledge_bases", {"kb_dir": tmp})
+            ids = {x["id"] for x in res["knowledge_bases"]}
+            self.assertIn("drone", ids)
+
     def test_stdio_jsonrpc_handshake_and_tool_call(self):
         messages = [
             {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05"}},

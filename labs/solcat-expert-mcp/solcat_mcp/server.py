@@ -52,6 +52,13 @@ def _builtin_kb_paths(extra_dir: Optional[str] = None) -> Dict[str, Path]:
         elif ed.is_dir():
             for p in sorted(ed.glob("*.json")):
                 found[p.stem] = p
+            # Support solcat-expert-matrix layout: experts/<slug>/kb.json (or root/experts/<slug>/kb.json)
+            for p in sorted(ed.glob("*/kb.json")):
+                found.setdefault(p.parent.name, p)
+            experts_sub = ed / "experts"
+            if experts_sub.is_dir():
+                for p in sorted(experts_sub.glob("*/kb.json")):
+                    found.setdefault(p.parent.name, p)
     return found
 
 
